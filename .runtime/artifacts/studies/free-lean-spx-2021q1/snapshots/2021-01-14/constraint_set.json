@@ -1,0 +1,24 @@
+{
+  "budget_ladder": [
+    250000,
+    500000,
+    1000000,
+    2500000,
+    5000000,
+    10000000
+  ],
+  "constraint_version": "ewr-spx-constraints-v1",
+  "contamination_rho": 0.35,
+  "hard_limits": {
+    "financing_spread_bps": 50.0,
+    "nearest_expiry_gross_gamma": 100000.0,
+    "per_contract_oi_ratio": 0.01,
+    "per_expiry_gross_vega": 250000.0,
+    "per_strike_gross_notional": 5000000.0,
+    "short_credit_haircut": 0.5,
+    "total_gross_margin": 10000000.0,
+    "total_gross_premium": 2000000.0
+  },
+  "nuisance_pair_cap_unit": 0.35,
+  "soft_limits": {}
+}

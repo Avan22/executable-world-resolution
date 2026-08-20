@@ -1,0 +1,18 @@
+{
+  "artifact_id": "6681e3c6c7c5b58455c50c86dfb140102c6344d6c512403be4846c8974fde9ab",
+  "baseline_block_ids": [
+    "10-16:near_atm"
+  ],
+  "ordered_block_ids": [],
+  "outputs": {
+    "baseline_instrument_count": 3.0,
+    "best_block_id": "",
+    "best_block_score": 0.0,
+    "final_accept_count": 1.0,
+    "final_blind_subspace_dimension": 1.0,
+    "final_instrument_count": 3.0,
+    "final_mean_pairwise_cost": 0.0
+  },
+  "snapshot_id": "2023-06-26",
+  "steps": []
+}

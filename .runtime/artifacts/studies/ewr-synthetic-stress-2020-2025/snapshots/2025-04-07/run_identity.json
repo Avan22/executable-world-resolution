@@ -1,0 +1,12 @@
+{
+  "chart_version": "ewr-spx-v1",
+  "code_commit": "stress-study-builder",
+  "constraint_hash": "e5f61ce2182be69b3b003624188839d0dbc7ae882fef4380a56994715b1d1d27",
+  "horizon_trading_days": 5,
+  "market": "SPX",
+  "menu_manifest_hash": "87bc12c29d8fe3c88a327fa08c503a06876767575d17e223073018cf9e55d670",
+  "payoff_engine_version": "ewr-payoff-v1",
+  "quote_snapshot_hash": "9f1ba36f6374f82d9efa1c79c638ed65c679d9966d271786055a9cf532e5e2ae",
+  "solver_config_version": "ewr-solvers-v1",
+  "timestamp": "2025-04-07T19:45:00Z"
+}

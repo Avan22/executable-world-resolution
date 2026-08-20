@@ -1,0 +1,66 @@
+{
+  "artifact_id": "c084cfbb4db091219fef8ec329d849bcfaa23466df7433a5b3431bb64d5d281a",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 1 accept, 1 reroute, 2 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: downside_no_vol_shift",
+    "Budget-rerouted theses: term_steepening_flat_spot_vol",
+    "Killed theses: skew_steepening_flat_atm, vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2026-05-13T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": 0.10133494091132206,
+      "minimum_capital_to_isolation": 3.3874924034651198e-09,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.101335"
+      ],
+      "resolution_score": 999984327634.4939,
+      "status": "ACCEPT",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 2358236558.725824,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 3928084928.850767,
+      "status": "KILL",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3499999999335864,
+      "minimum_capital_to_isolation": 1.0576209895047528,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 3982300756.157699,
+      "status": "REROUTE",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

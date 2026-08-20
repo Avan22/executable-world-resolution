@@ -1,0 +1,70 @@
+{
+  "artifact_id": "16ee27d0996acdfe9bc145f33790beef4e1b8df29db7f7ca1a52bf0b745d0748",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 3 accept, 0 reroute, 1 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: downside_no_vol_shift, term_steepening_flat_spot_vol, vol_repricing_no_spot_crash",
+    "Killed theses: skew_steepening_flat_atm"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2020-03-09T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": 0.017939508496957912,
+      "minimum_capital_to_isolation": 2.014026712111143e-08,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.017940"
+      ],
+      "resolution_score": 91518053282.16676,
+      "status": "ACCEPT",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3500000020896717,
+      "minimum_capital_to_isolation": 0.06579419705272231,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 4451884.705306417,
+      "status": "ACCEPT",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 17407091.67137312,
+      "status": "KILL",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.35000000351221994,
+      "minimum_capital_to_isolation": 0.19653119236791794,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 7598035.976760794,
+      "status": "ACCEPT",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

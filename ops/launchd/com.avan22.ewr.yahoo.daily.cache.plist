@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.avan22.ewr.yahoo.daily.cache</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/usr/local/bin/python3</string>
+      <string>/Users/avan22/Executable World Resolution/ewr_daily_cache.py</string>
+      <string>--artifact-root</string>
+      <string>/Users/avan22/Executable World Resolution/.runtime/artifacts</string>
+      <string>--cache-id</string>
+      <string>yahoo-live-spx-daily</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/avan22/Executable World Resolution</string>
+
+    <key>StartCalendarInterval</key>
+    <array>
+      <dict>
+        <key>Hour</key>
+        <integer>2</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>Hour</key>
+        <integer>3</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+      </dict>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/avan22/Executable World Resolution/.runtime/launchd_yahoo_cache.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/avan22/Executable World Resolution/.runtime/launchd_yahoo_cache.err.log</string>
+  </dict>
+</plist>

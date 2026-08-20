@@ -1,0 +1,80 @@
+{
+  "artifact_id": "3e4bf2d3cf1839ed086d339def241df4761d07c077cfba135e8d7b5115716b35",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 2 accept, 1 reroute, 1 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: skew_steepening_flat_atm, vol_repricing_no_spot_crash",
+    "Budget-rerouted theses: downside_no_vol_shift",
+    "Killed theses: term_steepening_flat_spot_vol"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2021-01-04T21:00:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2021-01-15:C:3200.0000",
+        "short_cap_SPX:2021-01-15:P:4200.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.34999999980649826,
+      "minimum_capital_to_isolation": 1.26223933853242,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 1004736.4218043092,
+      "status": "REROUTE",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2021-01-15:C:3200.0000",
+        "short_cap_SPX:2021-01-15:P:4200.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.34999999897758655,
+      "minimum_capital_to_isolation": 0.003405580099254479,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 5317995.237018782,
+      "status": "ACCEPT",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2021-01-15:C:3200.0000",
+        "short_cap_SPX:2021-01-15:P:4200.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.34999998985321573,
+      "minimum_capital_to_isolation": 0.034728536432616725,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 61292458.19385764,
+      "status": "ACCEPT",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 7810929.310053788,
+      "status": "KILL",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

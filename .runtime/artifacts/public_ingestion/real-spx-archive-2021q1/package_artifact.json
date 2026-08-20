@@ -1,0 +1,20 @@
+{
+  "artifact_id": "9647876f8f740cf8f3ade4c4e621a6f62903a6d62fc4c8da868003f6ece91e53",
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/real-spx-archive-2021q1/study_manifest.json",
+  "market": "SPX",
+  "outputs": {
+    "future_quote_count": 0.0,
+    "option_quote_count": 9.0,
+    "snapshot_count": 2.0,
+    "source_count": 2.0
+  },
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "source_artifact_ids": [
+    "a5e083a39d00dd3b42975c89003a5aa44a325cb600755562682ac675ea700682",
+    "0c9847b4f17a6d8aa2c4b8c8f80ce95e41da07739d927aee59bd6992c5688e8e"
+  ],
+  "study_id": "real-spx-archive-2021q1"
+}

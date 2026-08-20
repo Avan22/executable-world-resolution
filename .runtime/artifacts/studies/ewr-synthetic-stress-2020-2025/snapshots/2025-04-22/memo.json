@@ -1,0 +1,65 @@
+{
+  "artifact_id": "47112f41c4766d6d25f1ed7eaa73a5680c2e912d7f7dabe1ea2433525552429d",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 2 accept, 0 reroute, 2 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: skew_steepening_flat_atm, term_steepening_flat_spot_vol",
+    "Killed theses: downside_no_vol_shift, vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2025-04-22T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 302455017888.01984,
+      "status": "KILL",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 27146234.662337814,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": 0.3236027064695316,
+      "minimum_capital_to_isolation": 5.899626473489086e-07,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.323603"
+      ],
+      "resolution_score": 2889485386376.1606,
+      "status": "ACCEPT",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3500000083951119,
+      "minimum_capital_to_isolation": 0.18602857533305867,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 101027144.21576776,
+      "status": "ACCEPT",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

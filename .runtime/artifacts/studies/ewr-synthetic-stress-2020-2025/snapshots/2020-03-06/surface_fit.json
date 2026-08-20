@@ -1,0 +1,41 @@
+{
+  "arbitrage_checks": {
+    "grid_positive": true,
+    "phi_positive": true,
+    "positive_theta": true,
+    "rho_bounds": true,
+    "theta_monotone": true
+  },
+  "chart_version": "ewr-spx-v1",
+  "fit_status": "SUCCESS",
+  "objective_value": 0.0001945326405896402,
+  "parameter_blob": {
+    "base_forward": 3040.8,
+    "center_a": 0.04662830932956113,
+    "center_s": 0.010205121283833885,
+    "center_tau": 0.013499673439959642,
+    "center_x": 0.0,
+    "phi_14": 1.0000000997697214,
+    "phi_30": 1.0000002094603924,
+    "phi_60": 1.0000002199333238,
+    "rho_14": -0.2500003887447863,
+    "rho_30": -0.25000081583785255,
+    "rho_60": -0.2500008533029693,
+    "theta_14": 0.04196709929168979,
+    "theta_30": 0.04662830932956113,
+    "theta_60": 0.06012798276952077
+  },
+  "residual_summary": {
+    "base_forward": 3040.8,
+    "center_a": 0.04662830932956113,
+    "center_s": 0.010205121283833885,
+    "center_tau": 0.013499673439959642,
+    "center_x": 0.0,
+    "expiry_count": 4.0,
+    "observation_count": 40.0,
+    "rmse_total_variance": 0.0001945326405896402
+  },
+  "snapshot_ts": "2020-03-06T20:45:00Z",
+  "surface_model": "essvi",
+  "underlying": "SPX"
+}

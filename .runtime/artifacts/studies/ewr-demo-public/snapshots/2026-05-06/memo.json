@@ -1,0 +1,108 @@
+{
+  "artifact_id": "8efa46b56c25fb7281c1fb81e8d60d8f0110e30c607dd4be2506b064572bf287",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 2 accept, 1 reroute, 1 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: downside_no_vol_shift, term_steepening_flat_spot_vol",
+    "Budget-rerouted theses: skew_steepening_flat_atm",
+    "Killed theses: vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2026-05-06T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2026-05-06:C:4750.0000",
+        "short_cap_SPX:2026-05-06:C:5250.0000",
+        "short_cap_SPX:2026-05-06:P:4750.0000",
+        "short_cap_SPX:2026-05-06:P:5250.0000",
+        "short_cap_SPX:2026-05-22:C:4750.0000",
+        "short_cap_SPX:2026-05-22:C:5250.0000",
+        "short_cap_SPX:2026-05-22:P:4750.0000",
+        "short_cap_SPX:2026-05-22:P:5250.0000",
+        "short_cap_SPX:2026-06-21:C:4750.0000",
+        "short_cap_SPX:2026-06-21:C:5250.0000",
+        "short_cap_SPX:2026-06-21:P:4750.0000",
+        "short_cap_SPX:2026-06-21:P:5250.0000"
+      ],
+      "contamination_score": 0.1773107498652698,
+      "minimum_capital_to_isolation": 7.482874723412281e-08,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.177311"
+      ],
+      "resolution_score": 999984329004.0049,
+      "status": "ACCEPT",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 948742623.3909327,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2026-05-06:C:4750.0000",
+        "short_cap_SPX:2026-05-06:C:5250.0000",
+        "short_cap_SPX:2026-05-06:P:4750.0000",
+        "short_cap_SPX:2026-05-06:P:5250.0000",
+        "short_cap_SPX:2026-05-22:C:4750.0000",
+        "short_cap_SPX:2026-05-22:C:5250.0000",
+        "short_cap_SPX:2026-05-22:P:4750.0000",
+        "short_cap_SPX:2026-05-22:P:5250.0000",
+        "short_cap_SPX:2026-06-21:C:4750.0000",
+        "short_cap_SPX:2026-06-21:C:5250.0000",
+        "short_cap_SPX:2026-06-21:P:4750.0000",
+        "short_cap_SPX:2026-06-21:P:5250.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3500000212352067,
+      "minimum_capital_to_isolation": 0.784330471524531,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 4595109953.7655735,
+      "status": "REROUTE",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:2026-05-06:C:4750.0000",
+        "short_cap_SPX:2026-05-06:C:5250.0000",
+        "short_cap_SPX:2026-05-06:P:4750.0000",
+        "short_cap_SPX:2026-05-06:P:5250.0000",
+        "short_cap_SPX:2026-05-22:C:4750.0000",
+        "short_cap_SPX:2026-05-22:C:5250.0000",
+        "short_cap_SPX:2026-05-22:P:4750.0000",
+        "short_cap_SPX:2026-05-22:P:5250.0000",
+        "short_cap_SPX:2026-06-21:C:4750.0000",
+        "short_cap_SPX:2026-06-21:C:5250.0000",
+        "short_cap_SPX:2026-06-21:P:4750.0000",
+        "short_cap_SPX:2026-06-21:P:5250.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.349999992534675,
+      "minimum_capital_to_isolation": 0.06482169986841514,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 25894874075.113907,
+      "status": "ACCEPT",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

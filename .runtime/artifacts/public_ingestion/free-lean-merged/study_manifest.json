@@ -1,0 +1,12 @@
+{
+  "code_commit": "free-lean-ingestion",
+  "horizon_trading_days": 5,
+  "market": "SPX",
+  "primary_budget": 0.25,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14",
+    "2023-06-26"
+  ],
+  "study_id": "free-lean-merged"
+}

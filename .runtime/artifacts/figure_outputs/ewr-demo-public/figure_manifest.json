@@ -1,0 +1,154 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "book_pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/book/EWR_figure_book.pdf",
+  "figure_outputs": [
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_1_figure_01_object.txt",
+      "key": "figure_01_object",
+      "number": "Figure 1",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_1_figure_01_object.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_1_figure_01_object.png",
+      "section": "main",
+      "title": "The EWR Object"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_2_figure_02_flagship.txt",
+      "key": "figure_02_flagship",
+      "number": "Figure 2",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_2_figure_02_flagship.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_2_figure_02_flagship.png",
+      "section": "main",
+      "title": "Flagship Matched-Date Plate"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_3_figure_03_decision_consequence.txt",
+      "key": "figure_03_decision_consequence",
+      "number": "Figure 3",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_3_figure_03_decision_consequence.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_3_figure_03_decision_consequence.png",
+      "section": "main",
+      "title": "Decision Consequence of EWR"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_4_figure_04_benchmark_defeat.txt",
+      "key": "figure_04_benchmark_defeat",
+      "number": "Figure 4",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_4_figure_04_benchmark_defeat.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_4_figure_04_benchmark_defeat.png",
+      "section": "main",
+      "title": "Benchmark Defeat"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_5_figure_05_contamination.txt",
+      "key": "figure_05_contamination",
+      "number": "Figure 5",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_5_figure_05_contamination.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_5_figure_05_contamination.png",
+      "section": "main",
+      "title": "Contamination Control Inside the Feasible Set"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_6_figure_06_stress.txt",
+      "key": "figure_06_stress",
+      "number": "Figure 6",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_6_figure_06_stress.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_6_figure_06_stress.png",
+      "section": "main",
+      "title": "Stress Coarsening Without Contract Loss"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_7_figure_07_stability.txt",
+      "key": "figure_07_stability",
+      "number": "Figure 7",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_7_figure_07_stability.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_7_figure_07_stability.png",
+      "section": "main",
+      "title": "Atlas Stability and Identification"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/figure_8_figure_08_governance.txt",
+      "key": "figure_08_governance",
+      "number": "Figure 8",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_8_figure_08_governance.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/main/figure_8_figure_08_governance.png",
+      "section": "main",
+      "title": "Institutional Governance Surface"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a1_figure_a1_matrix_library.txt",
+      "key": "figure_a1_matrix_library",
+      "number": "Appendix Figure A1",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a1_figure_a1_matrix_library.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a1_figure_a1_matrix_library.png",
+      "section": "appendix",
+      "title": "Full Pairwise Matrix Library"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a2_figure_a2_partition_atlas.txt",
+      "key": "figure_a2_partition_atlas",
+      "number": "Appendix Figure A2",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a2_figure_a2_partition_atlas.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a2_figure_a2_partition_atlas.png",
+      "section": "appendix",
+      "title": "Budget Partition Atlas"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a3_figure_a3_matched_gallery.txt",
+      "key": "figure_a3_matched_gallery",
+      "number": "Appendix Figure A3",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a3_figure_a3_matched_gallery.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a3_figure_a3_matched_gallery.png",
+      "section": "appendix",
+      "title": "Matched-Date Gallery"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a4_figure_a4_menu_expansion.txt",
+      "key": "figure_a4_menu_expansion",
+      "number": "Appendix Figure A4",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a4_figure_a4_menu_expansion.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a4_figure_a4_menu_expansion.png",
+      "section": "appendix",
+      "title": "Menu Expansion Value"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a5_figure_a5_failure_rules.txt",
+      "key": "figure_a5_failure_rules",
+      "number": "Appendix Figure A5",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a5_figure_a5_failure_rules.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a5_figure_a5_failure_rules.png",
+      "section": "appendix",
+      "title": "Falsification and Failure Rules"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a6_figure_a6_lineage.txt",
+      "key": "figure_a6_lineage",
+      "number": "Appendix Figure A6",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a6_figure_a6_lineage.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a6_figure_a6_lineage.png",
+      "section": "appendix",
+      "title": "Public Source Lineage and Validation"
+    },
+    {
+      "caption_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/captions/appendix_figure_a7_figure_a7_memo_book.txt",
+      "key": "figure_a7_memo_book",
+      "number": "Appendix Figure A7",
+      "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a7_figure_a7_memo_book.pdf",
+      "png_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/appendix/appendix_figure_a7_figure_a7_memo_book.png",
+      "section": "appendix",
+      "title": "Memo Appendix Set"
+    }
+  ],
+  "manifest_sha256": "cd4cb973d78577e378601faf02ec83bccc6e0d57451fbf2b96527f5a7b32438f",
+  "matched_pair_count": 10,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public",
+  "source_hashes": {
+    "book.py": "8e483086f45d52de8be78d7dc0bbbe65a6fda924ed49ab0b5ef33de4556ee6e3",
+    "builders.py": "ee0da93b26134ab74f6d3ca83fdc2fb1bd0f9dabfea291c2a29d8ce71233a1c4",
+    "captions.py": "dbaae3f575eb3b32450ff7e9da74ff5414110b592bd16f118fdb2ee316f8d329",
+    "style.py": "fb15f3982845d4a1f1d784798203f3ec03de7d2005a7d0fe4a5735920e13b03e",
+    "transforms.py": "02b2374515c097c189222d115781cdf10403501ad12c231a7a06866067350993"
+  },
+  "study_id": "ewr-demo-public",
+  "study_pass_flag": true,
+  "style_hash": "e64bc3f0655c41f0bfb8f46c0e1fe1031fc129db35239fdf9e4a2fd4b43d4f92"
+}

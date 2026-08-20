@@ -1,0 +1,376 @@
+Executable World Resolution
+Taking your uploaded papers as a hard exclusion boundary, the surviving object cannot be another
+admissibility geometry, wedge inversion, flow-to-price operator, belief-manifold curvature, or nonequilibrium covariance or thermodynamic current object. The winning system therefore has to live
+somewhere your stack does not: not in what the market believes, not in how it transmits flow, not in where
+it violates coherence, and not in how it circulates out of equilibrium, but in what distinctions between future
+worlds the market currently makes executable.
+
+Category and primitive
+Category in one sentence. Executable World Resolution is a capital-indexed market metrology system
+whose primitive is the minimum deployable cost required to make two future worlds economically
+distinguishable using the currently tradable payoff basis under actual liquidity, margin, financing, and
+concentration constraints.
+The core primitive is the capital separation function
+
+κt,H (ω, ω ′ ) = inf {Ct (w) : ∣Πw (ω) − Πw (ω ′ )∣ ≥ 1} ,
+w∈At
+
+where t is decision time, H is horizon, ω, ω ′ ∈ ΩH are future worlds, w is a portfolio over the current liquid
+instrument menu, At is the admissible set imposed by liquidity, margin, borrow, concentration, and
+compliance constraints, Ct (w) is total deployable cost, and Πw (ω) is the horizon-H portfolio payoff in
+world ω . By convention, the right-hand-side target is one standardized unit of differential terminal value;
+other thresholds are indexed versions of the same object. Two worlds are budget-equivalent at budget B
+if κt,H (ω, ω ′ ) > B . That induces a budget-indexed partition Πt,H (B) of world space into cells the market
+cannot yet tell apart.
+This is not a forecast, not a pricing model, not a hedge ratio, and not a risk factor. It is a first-class object
+because it answers a question finance keeps evading: what, exactly, can the current market express as a
+distinct bet? Classical completeness and spanning results ask whether claims are attainable in principle,
+and a large literature studies how options and contingent claims can facilitate market completion, but those
+results remain claim-centric or contract-design-centric. They do not produce a time-versioned market-state
+object over pairs of future worlds under real frictions. 1
+The local differential representation of the primitive is a resolution tensor. If a chart z parameterizes a
+neighborhood of the current world and instrument payoffs are differentiable, then with payoff Jacobian
+Jt (z) and local convex cost metric Mt ,
+
+Gt,H (z) = Jt (z)⊤ Mt−1 Jt (z),
+
+1
+
+so that δz ⊤ Gt,H (z)δz is the squared separation power per unit deployable capital in direction δz . The
+kernel of Gt,H is the local blind subspace. Small eigenvalues are aliased directions. Large eigenvalues are
+cheaply expressible distinctions. This is the market’s installed resolution of future-world space, not its
+belief distribution over that space.
+The primitive is sensitive to strike density, expiry structure, payoff nonlinearity, bid-ask width, openingclosing rules, borrowability, margin methodology, concentration caps, and instrument availability. It is
+invariant to duplicate contracts, linear recombinations that do not change the feasible payoff cone after
+costs, and smooth reparameterizations of world coordinates. Most importantly, its dependence on cost is
+not optional decoration. The literature already shows that transaction costs can erase much of the
+economic value of predictability, that traders’ instrument choice depends jointly on signal precision and
+relative transaction costs, and that option prices respond to margin-rule changes. A primitive that leaves
+those forces outside the object is measuring the wrong thing. 2
+
+Why quant finance is blind without it
+Standard quant research asks whether a signal forecasts returns, vol, spreads, or flow. Executable World
+Resolution asks a prior question that is more basic and more brutal: does the current market let that
+predicted distinction be isolated from neighboring worlds at acceptable capital cost? If the answer is
+no, then the signal may be statistically right and still economically trapped inside the same executable cell.
+In that case the “alpha” is not false in an econometric sense; it is non-separable in a decision sense.
+This blindness has been visible for decades in scattered form. Security-design theory explicitly treats the
+form of securities as irrelevant in frictionless complete markets because any payoff can be replicated, while
+incomplete-market work keeps showing that particular risks remain unspanned, partially hedgeable, or
+only expensively tradable. Options can facilitate completion; static hedges can span a chosen payoff more
+robustly than delta hedging; incomplete-market pricing and hedging can be done for selected claims; and
+interest-rate option evidence shows that some volatility risk remains largely unhedgeable with bonds or
+swaps. But these are fragments. They do not give a desk, PM, or allocator a daily object that says: today,
+with this menu and this budget, what distinctions are executable and what distinctions are fiction?
+3
+
+Before this system exists, research triage is downstream of ontology error. Forecast teams evaluate
+expected return, signal t-stats, or cross-validation lift before checking whether the predicted state
+difference is even cleanly tradable. Portfolio teams hedge to deltas, vegas, durations, or factor exposures
+but still carry hidden nuisance exposure because the underlying future worlds are not separable by the
+chosen instrument basis. Execution teams optimize cost on a trade the research layer has already
+misframed. Allocators cannot tell whether a manager’s claimed edge is a true executable distinction or
+merely a descriptive distinction. That is the false confidence the field keeps inheriting.
+After this system exists, whole classes of decisions change. A signal is no longer accepted because it
+forecasts; it is accepted only if its target world-direction has sufficient resolution score and bounded
+contamination against nuisance directions. A hedge is no longer approved because Greeks look neutral; it is
+approved only if the nuisance worlds it is supposed to collapse actually fall into the same budget-equivalent
+cell. A strategy is no longer called “cross-asset” because it trades many instruments; it earns that description
+only if those instruments refine the executable partition of world space rather than duplicate the same cell.
+
+2
+
+The object therefore enters the workflow before forecasting, before optimization, and before capital is
+committed.
+
+Hostile novelty scan
+The closest academic lineage is classical market completeness and spanning. That literature characterizes
+when marketed payoffs span all contingent claims, and it studies how ordinary options can facilitate
+completion. Later work derives static spanning relations for particular options and contingent claims. All of
+that matters. None of it is this. Those papers are about the attainability of a target claim, the completion
+effect of a contract class, or the replication of a selected payoff. Executable World Resolution is a marketstate object over pairs of future worlds, indexed by budget and real frictions, producing a resolution
+hierarchy even when the algebraic span rank stays constant. In a frictionless limit, completeness is the
+degenerate case where all distinct worlds are finitely separable; the new primitive is therefore a strict
+refinement of completeness, not a relabeling of it. 4
+The next lineage is incomplete-market pricing, hedging, cheapest-hedge, and superhedging. These
+frameworks compute bid-ask bounds, risk-minimizing hedges, acceptability sets, or minimal-cost hedges
+for a chosen claim under constraints and frictions. They remain claim-centric. They tell you how to price or
+hedge this exposure. They do not output a time-versioned, market-wide map from future-world space into
+executable equivalence classes, and they do not turn that map into a governance object for accepting or
+rejecting research views before trade construction. That distinction is the difference between a derivativepricing method and a new ontology of what the market makes actionably distinct. 5
+A third close lineage is unspanned risk. Term-structure and derivative papers show that some volatility or
+macro-finance risks are not fully hedgeable with the obvious underlying instruments, and empirical work
+compares hedged and unhedged returns to measure that unspanned component. Again, important, but
+narrower. Unspanned-risk models identify particular latent factors or model features that are not hedgeable
+in a specified market. Executable World Resolution instead asks, for a declared world chart and a real
+instrument menu, what the full capital-separation geometry looks like across all relevant directions, today.
+Unspanned volatility becomes one special case: an eigen-direction with persistently low or infinite
+resolution. 6
+A fourth lineage is security design. That literature is explicitly about designing contracts to overcome
+frictions and, in effect, to complete markets. Its center of gravity is ex ante security issuance and
+mechanism design. Executable World Resolution is the ex post metrology of the installed market. Security
+design asks what contracts should exist. EWR asks what the currently listed and executable menu already
+lets you distinguish, what it still aliases, and what minimum set of new contracts would most sharply refine
+the partition. The former is design; the latter is measurement. 7
+A fifth lineage includes market-state clustering and portfolio controllability. Correlation-based stateidentification work defines states from covariance or correlation structure and tracks transitions. Portfoliocontrol work shows that adding options can make a particular risk objective more controllable. Those are
+legitimate neighbors, and they killed two weaker candidate ideas during this scan. A “Market Legibility
+Field” candidate died because it collapsed into market-state identification and hidden-state classification. A
+“Portfolio Controllability Surface” candidate died because it stayed downstream of a chosen portfolio
+objective, which is already occupied by optioned-portfolio control papers. EWR survives because it is neither
+
+3
+
+a market-state classifier nor a portfolio optimizer. It is a prior market-state object about the executable
+distinctness of worlds themselves. 8
+The strongest adjacent analogues are outside finance: observability and controllability gramians,
+optimal experimental design for model discrimination, and task-based measures of usable
+information. Those fields quantify reachability, output sensitivity, and task-specific information. They are
+the right mathematical cousins, and that is exactly why the final formulation borrows the idea of state
+distinguishability rather than more familiar finance vocabulary. But the hostile scan still came back clean on
+the central claim. I found no equivalent finance system that takes the current tradable payoff menu,
+imposes real institutional trading constraints, and emits a capital-indexed separation object over future
+worlds for research governance and capital allocation. That is an inference from the sampled prior-art map,
+not a claim that incompleteness was unknown. 9
+The industry and tooling scan reinforces the same point. Commercial platforms emphasize option analytics,
+theoretical prices, implied vols, Greeks, trade outlines, and data delivery. Open-source stacks emphasize
+pricing, calibration, IV and Greeks, and strategy backtesting. Patent search turned up contingent-claim
+product design and demand-based payout mechanisms, not a market-state instrument for capital-indexed
+world separation. In other words: the nearest visible industrial objects are contract analytics and data
+products, not ontology-shifting measurement systems. 10
+
+Research and product architecture
+User workflow. A researcher does not begin by asking “What is the expected return?” The researcher
+begins by declaring a view in world space. That view can be directional, such as “broad downside without
+volatility regime shift,” relational, such as “dispersion widening without index crash,” or cross-asset, such as
+“rates-vol repricing without growth shock.” The system translates the thesis into a target world-difference or
+local state direction, computes its resolution score, computes contamination against nuisance views, and
+either accepts the thesis, routes it to a different instrument set or horizon, or rejects it as currently nonseparable.
+World chart. The state space ΩH is not a philosophical object. It is the finite-dimensional set of endpoint
+states and path functionals sufficient to value the chosen liquid menu over horizon H . In the MVP, that
+chart should be deliberately small and explicit: broad equity level, relative growth tech versus broad market,
+realized variance, skew or downside convexity state, front-end versus long-end rate shift, and a creditspread coordinate. Those are not the only possible charts. They are the first sober chart because they are
+publicly observable, economically legible, and tied to liquid contracts.
+Instrument layer. Each admissible contract is represented by a scenario payoff map pi : ΩH → R, a
+
+current acquisition cost, and a convex constraint description. For vanillas, this is direct. For nonlinear
+products, the payoff engine can use exact contract formulas or scenario-valued proxies. For pathdependent products, Monte Carlo can be allowed, but only as a declared extension; the primitive itself
+remains deterministic conditional on the scenario engine and quotes.
+Constraint layer. This is where the system protects originality from collapsing into decorative hedging. The
+admissible set At must encode premium outlay, spread crossing, impact proxy, margin, borrow,
+concentration, minimum open-interest threshold, and compliance limits. A portfolio that separates two
+
+4
+
+worlds only by creating giant uncontrolled exposures elsewhere is not admissible. Contamination caps
+belong in the feasible set, not in the memo after the trade.
+Construction path. The exact global object is built on a scenario graph. First, compute instrument payoffs
+on a pinned scenario lattice or adaptive cloud. Second, solve pairwise convex separation problems for
+neighboring scenario pairs to estimate κt,H locally and on selected long-range pairs. Third, threshold by
+budget B to form the unresolved graph whose connected components are the cells of Πt,H (B). Fourth,
+compute the local tensor Gt,H (z) from Jacobians and the local convex cost metric. Fifth, eigendecompose
+
+G to obtain the cheapest and most expensive separable directions. Sixth, score proposed research views by
+three numbers: resolution, contamination, and minimum capital-to-isolation.
+Institutional outputs. The main artifact is not a dashboard. It is a memo. The memo states, at a declared
+horizon and budget: which world distinctions are cheap, which are expensive, which are presently blind,
+which nuisance couplings make common views impure, which instrument set best expresses the approved
+views, and which research proposals should be rejected because the market currently coarse-grains them
+into the same executable cell. A small dashboard is allowed only as support: one panel for the budgetindexed partition, one for the leading resolution eigenmodes, and one for the current thesis queue with
+accept, reroute, or kill labels.
+The most important derived quantities are straightforward. For a target local direction u, the resolution
+score is Rt (u) = u⊤ Gt u. For two directions u, v , the contamination coefficient is
+
+χt (u, v) =
+
+∣u⊤ Gt v∣
+u⊤ Gt u v ⊤ Gt v
+
+.
+
+For a target local distinction u, the minimum capital-to-isolation scales like 1/
+
+Rt (u) after
+
+normalization. These are memo-ready decision objects. They answer whether a view is tradable, how
+cleanly, and at what cost.
+
+Data, validation, and reproducibility
+An end-of-day public MVP is feasible. Delayed index and ETF option quotes are available from Cboe 11 ,
+contract and series metadata are available from The Options Clearing Corporation 12 , and exchange-grade
+margin logic is available from CME Group 13 through SPAN materials. Macro, rates, and credit series can
+come from the Federal Reserve Bank of St. Louis 14 , official Treasury-curve inputs from the U.S.
+Department of the Treasury 15 , SOFR and related funding information from the Federal Reserve Bank of
+New York 16 , and positioning or open-interest context from the Commodity Futures Trading Commission
+17 . That stack is enough to build a real, auditable first version without gray-zone scraping or proprietary
+surveillance. 18
+Paid extensions should sharpen the primitive, not cosmetically institutionalize it. The right paid adds are live
+options Greeks and theoretical-value feeds from Nasdaq 19 , option-trade and OPRA-style history from
+Cboe’s data products, normalized U.S. options feeds from Polygon, and evaluated pricing or liquidity
+services from Intercontinental Exchange 20 . Those extensions improve timeliness, fill sparse quotes, and
+refine the cost metric, but they are not prerequisites for proving the category. 21
+
+5
+
+The deterministic core should be explicit. Given a pinned scenario chart, quote snapshot, contract-eligibility
+manifest, and constraint file, the system must always produce the same κ, the same G, and the same
+memo. Stochasticity is allowed only in declared path simulation for path-dependent contracts or in optional
+scenario weighting for ranking likely cells; neither may enter the defining object silently. Every run must
+persist: raw source snapshots; contract universe hash; scenario-chart hash; payoff-engine version;
+constraint file; solver logs; partition artifact; resolution tensor; accepted and rejected view list; and final
+memo.
+The null baselines must be adversarial. The first null is the rank-null: classical span rank or Greek-space
+rank ignoring costs. If that null already explains the decision value of the system, the primitive is weaker
+than claimed. The second is the frictionless null: set spreads and margins to zero. If the output barely
+changes, the object is not capturing installed market reality. The third is a menu-preserving
+randomization null: preserve number of contracts, maturity buckets, and rough vega notional, but
+randomize strikes and liquidity weights. If the observed blind directions are not materially different from
+randomized menus, the measured structure is not real. The fourth is a view-label null: scramble targetview labels in the research queue to ensure accept or reject decisions are actually linked to resolution rather
+than researcher priors.
+The falsification program should be severe enough to kill the project. First, chart perturbation: smooth
+reparameterizations of the same world chart should not materially change acceptance decisions. Second,
+duplication invariance: duplicating or splitting an instrument position into perfectly collinear contracts
+should not refine the partition. Third, out-of-family validation: if the system says a view is poorly
+separable, real portfolios built to express that view should exhibit nuisance contamination ex post more
+often than views flagged as clean. Fourth, stress-coarsening check: in known disorder windows, the
+budget-indexed partition should coarsen for some distinctions even when the nominal contract count stays
+high; if it does not, the object is probably just restating listed-contract abundance. Fifth, rank-versusresolution divergence: there must exist dates on which classical span metrics are flat while EWR moves
+materially; without that, the system degenerates into a prettier completeness score.
+Failure artifacts must be first-class. If the scenario chart is too coarse, the memo must say “chart underresolved.” If quotes are too sparse, “cannot identify current resolution.” If contamination caps make no
+feasible isolating portfolio exist, “view not executable under current constraints.” If the result is unstable to
+small chart perturbations, “primitive not identified.” If those messages do not appear and the system
+instead smooths toward a friendly answer, it has already failed the standard you set.
+The breakthrough is not the optimization. The breakthrough is the inversion of the research stack: from
+claim-space pricing to world-space resolution measurement. The hard part is not solving one hedge. It
+is building a declared, stable, auditable chart of future worlds; mapping real contracts into that chart;
+pricing the cost of distinction rather than the value of a claim; and proving that the resulting object changes
+institutional decisions in ways span-rank, Greeks, or forecast scores cannot. That is hard, but it is buildable
+inside a credible horizon: about three months for a sober end-of-day MVP, six months for a strong research
+instrument, and nine to twelve months for a serious institutional version with live feeds, richer cross-asset
+charts, and historical replay.
+What would invalidate the novelty claim is simple: a credible prior source showing an equivalent timeversioned, cost- and constraint-aware market-state object over future-world separability, consumed as a
+pre-trade research governance instrument. What would invalidate the primitive itself is different: if
+
+6
+
+decisions based on EWR can be fully reproduced by span rank, Greeks, or conventional transaction-cost
+screens; if results are unstable under modest chart changes; or if views flagged as non-separable monetize
+just as cleanly as views flagged as high-resolution. Those are kill conditions, not “limitations.”
+
+Institutional defense and incubation case
+What to say to a skeptical PM who says this already exists. No, it does not. What exists are claim-centric
+spanning results, hedge-construction methods, incomplete-market pricing rules, unspanned-risk
+diagnoses, market-state clustering, and portfolio-control frameworks. Those answer whether a claim can be
+hedged, how to price a nonspanned derivative, whether a factor is hedgeable in a given model, or how to
+shape a chosen portfolio objective. This system answers a prior and different question: given the installed
+liquid payoff basis, what distinctions between future worlds does the market currently make
+executable at all, and at what minimum cost? If the PM still says “that is just dynamic spanning,” the
+correct reply is that dynamic spanning is a limiting subproblem inside this system, not the system itself.
+What the ninety-second live demo would show. First panel: today’s 21-day world chart in two
+coordinates, for example broad equity level and variance state, colored by budget needed for local
+separation. The eye should immediately see ridges of cheap distinction and valleys of blindness. Second
+panel: the leading resolution eigenmodes and their current eigenvalues. Third panel: three real research
+theses from the queue, each scored on resolution and contamination, with one accepted, one rerouted to a
+different instrument menu, and one killed as presently non-executable. The shock value of the demo is that
+a statistically sensible thesis gets rejected not because it is false, but because the market currently does not
+let you isolate it.
+What the one-page memo would argue. The market is not made of prices, returns, and signals alone. It is
+made of executable distinctions between future worlds. Our current process treats any forecastable
+distinction as if it were cleanly tradable. That is false. Executable World Resolution measures the installed
+coarse-graining of world space imposed by the live instrument menu and its frictions, tells us which theses
+are cleanly expressible, and prevents capital from being committed to distinctions the market cannot
+currently separate.
+What the working-paper angle would be. The paper title should be blunt: Executable World Resolution:
+Measuring the Market’s Installed Ability to Distinguish Future Worlds. The theory section would show how
+classical completeness is the frictionless limiting case of a more general capital-separation object. The
+empirical section would demonstrate dates on which conventional span metrics are unchanged while
+resolution collapses or improves materially. The institutional section would show research gating and
+contamination control, not just backtests.
+Who cares first. The first natural users are cross-asset macro-vol funds, index-option and dispersion desks,
+systematic multi-asset research teams, allocator-facing platform PMs, and market-structure researchers.
+They care first because they live at the boundary where a view can be statistically right and still be poorly
+expressible. The second wave is allocator due diligence and platform risk committees, because EWR gives
+them a way to distinguish genuine instrumental edge from polished descriptive intelligence.
+Why it deserves incubation rather than dismissal. Because it changes the order of operations. It inserts a
+new compulsory question upstream of forecasting, hedging, execution, and allocation: what does the current
+market actually let us say with capital? If that question is missing, a large share of quant process is
+
+7
+
+downstream of an unmeasured aliasing problem. That is the kind of absence that can sit unnoticed for
+decades because the field has pieces of it in spanning, hedging, security design, and transaction-cost work
+without ever naming the real object. The proposed system names it, defines it, builds it, falsifies it, and
+turns it into a decision-bearing artifact. That is why this is the one.
+
+1
+
+3
+
+7
+
+12
+
+https://adelinabarbalau.com/wp-content/uploads/2025/02/SecurityDesignReview_JFI.pdf
+
+https://adelinabarbalau.com/wp-content/uploads/2025/02/SecurityDesignReview_JFI.pdf
+2
+
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X99000045
+
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X99000045
+4
+
+https://www.sciencedirect.com/science/article/pii/0022053187900147
+
+https://www.sciencedirect.com/science/article/pii/0022053187900147
+5
+
+13
+
+19
+
+20
+
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X01000757
+
+https://www.sciencedirect.com/science/article/abs/pii/S0304405X01000757
+6
+
+11
+
+https://www.mit.edu/~sjoslin/papers/USV_affine.pdf
+
+https://www.mit.edu/~sjoslin/papers/USV_affine.pdf
+8
+
+16
+
+https://www.nature.com/articles/srep00644
+
+https://www.nature.com/articles/srep00644
+9
+
+14
+
+https://arxiv.org/html/2604.01149v1
+
+https://arxiv.org/html/2604.01149v1
+10
+
+15
+
+17
+
+21
+
+https://www.nasdaq.com/solutions/data/options
+
+https://www.nasdaq.com/solutions/data/options
+18
+
+https://www.cboe.com/delayed_quotes/spx/quote_table/
+
+https://www.cboe.com/delayed_quotes/spx/quote_table/
+
+8
+
+

@@ -1,0 +1,21 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "figure_book_path": "",
+  "figure_manifest_path": "",
+  "manifest_sha256": "b4881b9dd39e497c5792a8d5b2cf9264cc33d0e98fa464018bb0f22e4f6ba430",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-merged/EWR_production_report.md",
+  "matched_pair_count": 0,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-merged",
+  "pass_flag": false,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-merged/EWR_production_report.pdf",
+  "report_hash": "8200aebf190c2afba9b91c33139b483aa12db17f291fc0b50a3c3005d3e96385",
+  "study_id": "free-lean-merged",
+  "summary_metrics": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0,
+    "max_benchmark_divergence": 0.0,
+    "max_ewr_divergence": 0.0,
+    "max_excess_divergence": 0.0,
+    "mean_contamination_improvement": 0.0
+  }
+}

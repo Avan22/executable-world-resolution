@@ -1,0 +1,181 @@
+{
+  "artifact_id": "0d3b84091fbb4e5334f114c6fd42a2de982bf6d4e2dc57bb0d6bb43d77910135",
+  "baseline_block_ids": [
+    "future",
+    "46-60:near_atm"
+  ],
+  "ordered_block_ids": [
+    "25-35:downside_wings",
+    "46-60:downside_wings",
+    "46-60:upside_wings",
+    "25-35:upside_wings",
+    "10-16:downside_wings",
+    "10-16:upside_wings",
+    "25-35:near_atm",
+    "10-16:near_atm"
+  ],
+  "outputs": {
+    "baseline_instrument_count": 5.0,
+    "best_block_id": "25-35:downside_wings",
+    "best_block_score": 6.690923062744128,
+    "final_accept_count": 3.0,
+    "final_blind_subspace_dimension": 0.0,
+    "final_instrument_count": 41.0,
+    "final_mean_pairwise_cost": 18970.956375401925
+  },
+  "snapshot_id": "2025-04-16",
+  "steps": [
+    {
+      "accept_count": 2,
+      "added_block_id": "25-35:downside_wings",
+      "artifact_id": "420eaca14f2af66e6112176fd4b98a26c2c7f5248a0a037a337fbd74d93f645e",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 6.690923062744128,
+      "instrument_count": 9,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 0.5752823259409484,
+      "outputs": {
+        "baseline_accept_count": 1.0,
+        "baseline_blind_subspace_dimension": 1.0,
+        "baseline_mean_pairwise_cost": 0.5752823259409484
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.7632670110835592,
+      "snapshot_id": "2025-04-16",
+      "step_index": 1
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "46-60:downside_wings",
+      "artifact_id": "05c6db2bebc06018f78f47a2b9af7689043c1d69d4be0099c7a421230f503280",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 1.9335125288359252,
+      "instrument_count": 17,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 0.5752823259409484,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 0.5752823259409484
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 4.3227974710623185,
+      "snapshot_id": "2025-04-16",
+      "step_index": 2
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "46-60:upside_wings",
+      "artifact_id": "cae55bdddcbe891d7116e799966ac33d0c01347dac3736ceb11e3536b1db7ae0",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.12276602731125838,
+      "instrument_count": 25,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 0.5752823259409484,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 0.5752823259409484
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 7.06368496228179,
+      "snapshot_id": "2025-04-16",
+      "step_index": 3
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "25-35:upside_wings",
+      "artifact_id": "f684132ffef0a82b5dac52d6fb606d0ba699b4701bde7e17da7f647e7a82b538",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.08014354144158362,
+      "instrument_count": 29,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 0.5752823259409484,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 0.5752823259409484
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 9.733183536820508,
+      "snapshot_id": "2025-04-16",
+      "step_index": 4
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "10-16:downside_wings",
+      "artifact_id": "a9fd0d5d2f65deea3bd2403bd90f86cfb982b119c9aaaf94bd3b2d86c6f600d1",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.02413888788019699,
+      "instrument_count": 33,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 19035.93630583563,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 0.5752823259409484
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 10.719843771215308,
+      "snapshot_id": "2025-04-16",
+      "step_index": 5
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "10-16:upside_wings",
+      "artifact_id": "4d57d7344060c0de7f477b760d6a7f3955f1a84e8a04b058609c0c39798937b8",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.03824104786837618,
+      "instrument_count": 37,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 19035.93630583563,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 19035.93630583563
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 12.491654401214511,
+      "snapshot_id": "2025-04-16",
+      "step_index": 6
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "25-35:near_atm",
+      "artifact_id": "770445f905898b0c2012cb017a1b3e71df486b000e675e50228ad004088e2817",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.00645401065429649,
+      "instrument_count": 39,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 18970.956375401925,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 19035.93630583563
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 12.77458227090376,
+      "snapshot_id": "2025-04-16",
+      "step_index": 7
+    },
+    {
+      "accept_count": 3,
+      "added_block_id": "10-16:near_atm",
+      "artifact_id": "9ebb4ab2a8c12da61c2e066f875e21b3247e3cebcd2a13ec80f0e2f4cd40c213",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.0046122758111361226,
+      "instrument_count": 41,
+      "mean_component_count": 3.0,
+      "mean_pairwise_cost": 18970.956375401925,
+      "outputs": {
+        "baseline_accept_count": 3.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 18970.956375401925
+      },
+      "reroute_count": 0,
+      "smallest_positive_eigenvalue": 13.012449328224182,
+      "snapshot_id": "2025-04-16",
+      "step_index": 8
+    }
+  ]
+}

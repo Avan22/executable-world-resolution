@@ -1,0 +1,21 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "figure_book_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/book/EWR_figure_book.pdf",
+  "figure_manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-demo-public/figure_manifest.json",
+  "manifest_sha256": "91049f622c2ebe9a80b61c182d82269f36d72e2be7061403b7a1cedfaeec410d",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-demo-public/EWR_production_report.md",
+  "matched_pair_count": 10,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-demo-public",
+  "pass_flag": true,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-demo-public/EWR_production_report.pdf",
+  "report_hash": "f63d43f01934d93cab9d9054d68c248eff60ec3d56fed573137ca60971f01e75",
+  "study_id": "ewr-demo-public",
+  "summary_metrics": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 10.0,
+    "max_benchmark_divergence": 1.242083177925627,
+    "max_ewr_divergence": 26.8681992849932,
+    "max_excess_divergence": 26.538478063238063,
+    "mean_contamination_improvement": 0.7881680443134589
+  }
+}

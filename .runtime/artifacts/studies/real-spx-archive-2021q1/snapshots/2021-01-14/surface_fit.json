@@ -1,0 +1,21 @@
+{
+  "arbitrage_checks": {
+    "grid_positive": false,
+    "positive_theta": false,
+    "theta_monotone": false
+  },
+  "chart_version": "ewr-spx-v1",
+  "fit_status": "UNDER_RESOLVED",
+  "objective_value": Infinity,
+  "parameter_blob": {},
+  "residual_summary": {
+    "center_a": 0.0,
+    "center_s": 0.0,
+    "center_tau": 0.0,
+    "center_x": 0.0,
+    "observation_count": 0.0
+  },
+  "snapshot_ts": "2021-01-14T21:00:00Z",
+  "surface_model": "essvi",
+  "underlying": "SPX"
+}

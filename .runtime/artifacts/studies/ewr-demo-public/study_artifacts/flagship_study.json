@@ -1,0 +1,719 @@
+{
+  "artifact_id": "8285484010c0f0e8c5291a0d7c5f7a748985471d71fe220dc54d60e8a4827f8d",
+  "benchmark_artifacts": [
+    {
+      "artifact_id": "b74ff4d96b8c786094d1a54616b7cbbcb8ecfaa99f2c517e11547a7d4111731e",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 7.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-04-01"
+      }
+    },
+    {
+      "artifact_id": "effe674e840f8a42232bb187b4cc259549da8350b4b20708778ffacbfcb552e4",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.0200000031457035,
+        "mean_relative_friction": 0.9663158425001417,
+        "snapshot_id": "2026-04-01"
+      }
+    },
+    {
+      "artifact_id": "06b8ffbeeab5f102362a4aa4acc5b05a0b8436a3f9a0d32fa8145d9c8d2d7fa7",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.4773105052229326,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 4.0239094560782594e-08,
+        "snapshot_id": "2026-04-01"
+      }
+    },
+    {
+      "artifact_id": "3e3011d82065f1f5ebf0b896c4145b185da590829ba850908c2f777e3abd34c9",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2026-04-01"
+      }
+    },
+    {
+      "artifact_id": "4351bf2e748a1aae90d004059016eb6acac533b7dff0f30f3b79028504bd583f",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 7.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-04-08"
+      }
+    },
+    {
+      "artifact_id": "dfc0ea7de393ecaf7a7b7a544d66c59a0a85f779568c3acef7cb5205bb6066a8",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.0220000008071648,
+        "mean_relative_friction": 0.9675789997769022,
+        "snapshot_id": "2026-04-08"
+      }
+    },
+    {
+      "artifact_id": "f9c6598f8552b94ccd482149434b207c24b7847af2b5f6228313ad10a9ad5285",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.4773105052229326,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 4.02390945607826e-08,
+        "snapshot_id": "2026-04-08"
+      }
+    },
+    {
+      "artifact_id": "d738b792de00bf8c75fc22960f2282eacb3c2c186792fbad447f6a6ffe95745f",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2026-04-08"
+      }
+    },
+    {
+      "artifact_id": "698bc366c3ce58182192a6514c470979b41457c584a9e386102cbd4e8061fb9c",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 7.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-04-15"
+      }
+    },
+    {
+      "artifact_id": "23bb4e2fa657c758121b24ddadb16bc29c96b38daa9cf5c49046392dac245ede",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.029000001997203,
+        "mean_relative_friction": 0.9720000525193306,
+        "snapshot_id": "2026-04-15"
+      }
+    },
+    {
+      "artifact_id": "e587974f930af2bd828897dcff1513120e44ffffab3a7c3957b594cb17f21691",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.47731059206657017,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 2.000550151291605e-07,
+        "snapshot_id": "2026-04-15"
+      }
+    },
+    {
+      "artifact_id": "eb56b80c2593b14d681ecdec83f50d70dec53ef261a9664921ffff239c41eac3",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2026-04-15"
+      }
+    },
+    {
+      "artifact_id": "250a9f0e9915cc971cb225d1835d5017a7e84876f1c69bfb492ec7a321806317",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-04-22"
+      }
+    },
+    {
+      "artifact_id": "d5ccfc608b742007f0465c3dfa3ddc827951ba4be50c860e59170719f25218df",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.0200000007879566,
+        "mean_relative_friction": 0.9663158414788429,
+        "snapshot_id": "2026-04-22"
+      }
+    },
+    {
+      "artifact_id": "0e1ec0bc23f6cbe3fc92e37f711237c40431c4028e5cbfca95b26c11b1f64b41",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 9523.87521544406,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.5025137613686039,
+        "snapshot_id": "2026-04-22"
+      }
+    },
+    {
+      "artifact_id": "c380db98909c5234f6eb0d6cf9f88a7b3ad1a958795c573be117bbc161754484",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2026-04-22"
+      }
+    },
+    {
+      "artifact_id": "59259169fbb81f2bedf6dc2886cb6f841470809d9b236c697bffe9bdc506e0ab",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 7.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-04-29"
+      }
+    },
+    {
+      "artifact_id": "28dd8aa092fc7e1bee198dee86bfbb4ddf1735384062a9659be02e4124106c31",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.0900000011567605,
+        "mean_relative_friction": 1.0105263687661818,
+        "snapshot_id": "2026-04-29"
+      }
+    },
+    {
+      "artifact_id": "c73fd4290336bd2458456cf3b6d2028e8afdad65ce3d282d9198a6582aba1f66",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1886.903199294616,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 1.0050273227422077,
+        "snapshot_id": "2026-04-29"
+      }
+    },
+    {
+      "artifact_id": "7296dc4e8afc389d4c34e53836cdc22e97257baf62c98a46971dedefd5b454d8",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2026-04-29"
+      }
+    },
+    {
+      "artifact_id": "3dd9b41c3f92f36bdf2e8847923f0b26a82bc72d77c0cceacaa845608d147a1c",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 7.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-05-06"
+      }
+    },
+    {
+      "artifact_id": "403cbc45d170e9fdde08255dcf572a0ea4c8f792930f1582ea8b0bf51b87939a",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.0620000010151653,
+        "mean_relative_friction": 0.9928421574178983,
+        "snapshot_id": "2026-05-06"
+      }
+    },
+    {
+      "artifact_id": "5ebf9a84e0b50d1c7e1037c0842b075d44bcf5144d20df7cf067066f20317260",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1933.0793925242622,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 1.0050273227422077,
+        "snapshot_id": "2026-05-06"
+      }
+    },
+    {
+      "artifact_id": "750bb37883e9a02cbc24b317af59b8406ce0c43bf6391660d571399dc1360b33",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2026-05-06"
+      }
+    },
+    {
+      "artifact_id": "e445d82770419ef0ca9b1d6f5d73878e1678627bf5294ceb0bdc36a924e79d10",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 6.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2026-05-13"
+      }
+    },
+    {
+      "artifact_id": "38ac68c0dfe1c590950abe60ecabbe0634c04478050bf605d95fe8385094aa20",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 19.0,
+        "max_relative_friction": 1.031000002020112,
+        "mean_relative_friction": 0.9732632102366859,
+        "snapshot_id": "2026-05-13"
+      }
+    },
+    {
+      "artifact_id": "fca43bdf1d0069aa0adac106a24fcb4425c7a137f249103cd2099ff22ef9f62d",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 3060.0176246017295,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 1.0050273227422077,
+        "snapshot_id": "2026-05-13"
+      }
+    },
+    {
+      "artifact_id": "8b268cb09e1fc73ceb9c5e61bddaaa6d32445dc61a3e39a84abee86184d5d8c5",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2026-05-13"
+      }
+    }
+  ],
+  "failure_artifacts": [
+    {
+      "artifact_id": "ac3b5f34cdae88ebca2eaa52b85e6a418330a771db45c1f89632cafd8145d160",
+      "message": "benchmark stack matches EWR too closely to justify a new primitive",
+      "metric_value": 26.538478063238063,
+      "rule_id": "benchmark_equivalence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.25,
+      "triggered": false
+    },
+    {
+      "artifact_id": "2c3a5dc64588957e9533a4cf0772d6a2f068b4f1f16249e0ca6beed2b8b99e13",
+      "message": "flat classical-rank dates do not show material EWR movement and thesis-label divergence",
+      "metric_value": 26.8681992849932,
+      "rule_id": "no_flat_rank_divergence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.75,
+      "triggered": false
+    },
+    {
+      "artifact_id": "f1149fb5acb5473372138e91c30f49d7d2663f31f3015f6cd1cf2ae5d763d135",
+      "message": "chart perturbations destabilize labels or partition topology",
+      "metric_value": 1.0,
+      "rule_id": "chart_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.9,
+      "triggered": false
+    },
+    {
+      "artifact_id": "885dda0c11d6697df62b2aef46007ef3ffef6ba4f23a54197188b11766ec5ac5",
+      "message": "one-tick quote perturbations move key pairwise costs too much",
+      "metric_value": 2.720952189278554e-05,
+      "rule_id": "quote_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.2,
+      "triggered": false
+    },
+    {
+      "artifact_id": "eb68ce8201bc7d9b6dce51697e436cc8256a24b005ae528b0e1cdc191e438200",
+      "message": "contamination-constrained portfolios do not improve realized nuisance control enough",
+      "metric_value": 0.7881680443134589,
+      "rule_id": "contamination_cap_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.05,
+      "triggered": false
+    },
+    {
+      "artifact_id": "cc32b75f68bc84b54b27f7101ba9c4d8c07b53dc522fad8e51d3ccb2980f5bc9",
+      "message": "duplicating economically collinear contracts changes materially relevant results",
+      "metric_value": 0.0,
+      "rule_id": "duplication_invariance_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 1e-06,
+      "triggered": false
+    },
+    {
+      "artifact_id": "33576a0b98f1e12cd18f09435293ee4b0bc17f3322b45abf6f59d0a530065269",
+      "message": "friendly thesis outputs were emitted where first-class failure states were required",
+      "metric_value": 0.0,
+      "rule_id": "failure_state_suppression",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+        "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+        "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+        "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+        "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+        "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+        "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+        "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+        "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+        "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+        "d4b59002af5082043a0764946b9c15692aedf6c1f45a8e44fea63ae00b24c288",
+        "44ff25368d1a0afec31af9cfdac4e70679836489e684ed1a2636c7d7170001fd",
+        "67603595ea64cc98b8a3119cda7ae4f31ea585b5d98fb04325a90c1487eb0cbe",
+        "2485f6f1386e2e1b09869351fe2cb240e7c6d1afca91dabc212bbd925c6e84fe",
+        "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+        "1f8a24eb9f5d23cab903fdac48bfb4d9433a56763191b591805b5cd2fb221860",
+        "e722b605cb81866128c6ce6785f43c54af8cd2c58c564753f07d5470299bfcee"
+      ],
+      "threshold_value": 0.0,
+      "triggered": false
+    }
+  ],
+  "matched_pairs": [
+    {
+      "artifact_id": "5bf3736f04c9aadf04b5ba74dcf37a7cfdd35433aa38d0c98a1e32c060667d4c",
+      "benchmark_divergence_score": 0.4221723486967747,
+      "ewr_divergence_score": 26.8681992849932,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-01",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.17775591630782,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 3.268503325642058
+      },
+      "right_snapshot_id": "2026-05-06"
+    },
+    {
+      "artifact_id": "df0548718160478aa19b88d027ab525eb9e0d8c5ceb8f04f8c5ebb8b11f3042d",
+      "benchmark_divergence_score": 0.2274216455607257,
+      "ewr_divergence_score": 26.765899708798788,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-08",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.17775591630782,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 2.9762188222294514
+      },
+      "right_snapshot_id": "2026-05-06"
+    },
+    {
+      "artifact_id": "bf1de06851643a183c441fc309070e1ba0c90bbad39c506233d76be1ac504ed6",
+      "benchmark_divergence_score": 0.41067968713165465,
+      "ewr_divergence_score": 26.659019789075437,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-01",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.183246661838385,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 2.655159810107921
+      },
+      "right_snapshot_id": "2026-04-29"
+    },
+    {
+      "artifact_id": "f76a3766a407a0a41f6174151555c36e76e73efc53504432d7af48edc729bbcf",
+      "benchmark_divergence_score": 0.651690465504005,
+      "ewr_divergence_score": 26.556720212881025,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-08",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.183246661838385,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 2.362875306695314
+      },
+      "right_snapshot_id": "2026-04-29"
+    },
+    {
+      "artifact_id": "1295f1badcefcc2db9db3623b51aad22f15f81c18128dafc908556a7df61244a",
+      "benchmark_divergence_score": 1.0329659796865205,
+      "ewr_divergence_score": 26.526740972923214,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-15",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.17775591630782,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 2.292908148299241
+      },
+      "right_snapshot_id": "2026-05-06"
+    },
+    {
+      "artifact_id": "d0a3c6a9f214a87b65303fd447bdd8f5fdaaf7330d0f621703db6211a10b2ff0",
+      "benchmark_divergence_score": 1.0214733181214004,
+      "ewr_divergence_score": 26.31756147700545,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-15",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 18.183246661838385,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 1.3333333333333333,
+        "tail_eigen_log_ratio": 1.6795646327651037
+      },
+      "right_snapshot_id": "2026-04-29"
+    },
+    {
+      "artifact_id": "99aeb74addaeeaa5a5428b40b8b43067a5636a06f323c3b722de9cf0837bf91c",
+      "benchmark_divergence_score": 0.6107936309897458,
+      "ewr_divergence_score": 14.329119528030562,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-01",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 1.0,
+        "max_cost_log_ratio": 13.876713518495315,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.9755951773428172
+      },
+      "right_snapshot_id": "2026-04-15"
+    },
+    {
+      "artifact_id": "5f4073e39510192e2b5016f1027446aed816974434d9619c00461ae04100829d",
+      "benchmark_divergence_score": 0.6343315704507464,
+      "ewr_divergence_score": 11.01061222476654,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-01",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 1.0,
+        "max_cost_log_ratio": 10.797364806488373,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.2922845034126072
+      },
+      "right_snapshot_id": "2026-04-08"
+    },
+    {
+      "artifact_id": "849f784c6caefb45dd5505bfb672e312699662826f3611d0391dccee409688da",
+      "benchmark_divergence_score": 1.242083177925627,
+      "ewr_divergence_score": 3.3185075925010095,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-08",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 0.0,
+        "max_cost_log_ratio": 3.0793487120069427,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.68331067393021
+      },
+      "right_snapshot_id": "2026-04-15"
+    },
+    {
+      "artifact_id": "3a25c09bfde1a21d5ae1ada2852448e843e47028268c320e032dda19623b349c",
+      "benchmark_divergence_score": 0.42426881994327936,
+      "ewr_divergence_score": 0.5436568840765688,
+      "global_span_rank_left": 7.0,
+      "global_span_rank_right": 7.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2026-04-29",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "label_flip_count": 0.0,
+        "max_cost_log_ratio": 0.32898403002127513,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.6133435155341374
+      },
+      "right_snapshot_id": "2026-05-06"
+    }
+  ],
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2026-04-01",
+    "2026-04-08",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-29",
+    "2026-05-06",
+    "2026-05-13"
+  ],
+  "summary_metrics": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 10.0,
+    "max_benchmark_divergence": 1.242083177925627,
+    "max_ewr_divergence": 26.8681992849932,
+    "max_excess_divergence": 26.538478063238063,
+    "mean_contamination_improvement": 0.7881680443134589
+  }
+}

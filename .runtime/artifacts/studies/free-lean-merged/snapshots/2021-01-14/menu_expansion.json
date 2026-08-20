@@ -1,0 +1,17 @@
+{
+  "artifact_id": "88ae94a3f4acfc66cfee4556916715b8ce5e1746d6b52f3559775eebc7e383f6",
+  "baseline_block_ids": [],
+  "ordered_block_ids": [],
+  "outputs": {
+    "baseline_instrument_count": 4.0,
+    "best_block_id": "",
+    "best_block_score": 0.0,
+    "final_accept_count": 0.0,
+    "final_blind_subspace_dimension": 4.0,
+    "final_instrument_count": 4.0,
+    "final_mean_pairwise_cost": 0.0,
+    "underresolved_snapshot": 1.0
+  },
+  "snapshot_id": "2021-01-14",
+  "steps": []
+}

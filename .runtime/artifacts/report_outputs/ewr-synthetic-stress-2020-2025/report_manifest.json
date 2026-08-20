@@ -1,0 +1,21 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "figure_book_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-synthetic-stress-2020-2025/book/EWR_figure_book.pdf",
+  "figure_manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/figure_outputs/ewr-synthetic-stress-2020-2025/figure_manifest.json",
+  "manifest_sha256": "141da803db3f35fc2e6dd274e833db13aedf88aa4e6e85fb1575b58e76f47d0b",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-synthetic-stress-2020-2025/EWR_production_report.md",
+  "matched_pair_count": 6,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-synthetic-stress-2020-2025",
+  "pass_flag": true,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-synthetic-stress-2020-2025/EWR_production_report.pdf",
+  "report_hash": "5525e967b7fdc3af3a11991c84b71cec9f84c4222a66ea54e8440a3f08e36582",
+  "study_id": "ewr-synthetic-stress-2020-2025",
+  "summary_metrics": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 6.0,
+    "max_benchmark_divergence": 1.368667647014892,
+    "max_ewr_divergence": 25.851918001246485,
+    "max_excess_divergence": 24.868125489469676,
+    "mean_contamination_improvement": 0.37886211041628437
+  }
+}

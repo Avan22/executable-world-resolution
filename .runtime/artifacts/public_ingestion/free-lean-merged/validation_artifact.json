@@ -1,0 +1,23 @@
+{
+  "artifact_id": "f725a16803c421531b599a1cf5226b97126967ec8a2a113e3bed38e742773031",
+  "failure_messages": [],
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/free-lean-merged/study_manifest.json",
+  "outputs": {
+    "failure_count": 0.0,
+    "snapshot_count": 3.0,
+    "source_count": 4.0
+  },
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14",
+    "2023-06-26"
+  ],
+  "source_artifact_ids": [
+    "0a3da461ce3875932ff1ad9700de0b0a39a889f4bbc68b9e12dc1836c5902198",
+    "0ab5d269f7444225aa6dcb7bea2c3b8bfca3688c903876f5a2bb7866b2dd9b41",
+    "1a27f02c58ddd58d27a5e65d9ed0711b0d510c296db43404cb4551f91901ea47",
+    "8be008e4cb1e58ed262b5e694b9a514b29d44bbf23681556ac81c8a4821311ec"
+  ],
+  "study_id": "free-lean-merged"
+}

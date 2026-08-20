@@ -1,0 +1,25 @@
+phases:
+  - id: phase_0
+    name: deterministic_harness
+    go_no_go: bit_identical_replay
+  - id: phase_1
+    name: local_tensor
+    go_no_go: tensor_stability
+  - id: phase_2
+    name: pairwise_partition
+    go_no_go: duplication_and_quote_stability
+  - id: phase_3
+    name: contamination_gating
+    go_no_go: feasible_set_contamination_control
+  - id: phase_4
+    name: flagship_empirical_proof
+    go_no_go: flat_rank_divergence_and_realized_cleanliness
+  - id: phase_5
+    name: menu_expansion_value
+    go_no_go: expansion_refines_resolution
+  - id: phase_6
+    name: public_spx_ingestion
+    go_no_go: public_file_replay_and_lineage
+  - id: phase_7
+    name: free_source_bridge
+    go_no_go: honest_free_source_lineage_without_false_equivalence

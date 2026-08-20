@@ -1,0 +1,3 @@
+Appendix Figure A2 shows executable partitions across the budget ladder for every snapshot. Colors indicate component membership within a snapshot rather
+than persistent world identity across snapshots. The result is a compact view of how budget opens or fails to open distinctions. This matters because
+budget-indexed refinement is one of the primitive’s main emitted objects.

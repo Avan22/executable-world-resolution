@@ -1,0 +1,15 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "manifest_sha256": "cc721064a876f75b35587e65fea536ef3dcefc5ffeed145dcbf9a947c3e221e8",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/mvp_report/EWR_MVP_report.md",
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/mvp_report",
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/mvp_report/EWR_MVP_report.pdf",
+  "report_hash": "768082011bb0236aeed0591ea420c7e028a00c2a3a46e5f6976e66509a3cc346",
+  "study_ids": [
+    "ewr-demo-public",
+    "ewr-synthetic-stress-2020-2025",
+    "free-lean-merged",
+    "free-lean-spx-2021q1",
+    "real-spx-archive-2021q1"
+  ]
+}

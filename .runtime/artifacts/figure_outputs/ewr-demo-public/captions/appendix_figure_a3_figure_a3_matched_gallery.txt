@@ -1,0 +1,3 @@
+Appendix Figure A3 summarizes the full matched-date gallery. Each point is a matched pair satisfying the flat-rank criterion, with annotations for the most
+divergent examples. The result is that the flagship pair sits inside a broader matched-pair distribution rather than standing alone. This matters because
+the claim is about a class of regimes, not a single anecdote.

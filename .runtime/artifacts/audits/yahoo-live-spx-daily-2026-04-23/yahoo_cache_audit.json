@@ -1,0 +1,57 @@
+{
+  "artifact_id": "a478e42e64653b05f876a39833d5896a6f2580e39ad3877411507628c1430449",
+  "audit_id": "yahoo-live-spx-daily-2026-04-23",
+  "audit_type": "yahoo_cache_audit",
+  "cache_id": "yahoo-live-spx-daily",
+  "json_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/yahoo-live-spx-daily-2026-04-23/yahoo_cache_audit.json",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/yahoo-live-spx-daily-2026-04-23/yahoo_cache_audit.md",
+  "requested_snapshot_ids": [
+    "2026-04-23"
+  ],
+  "snapshot_summaries": [
+    {
+      "archive_count": 1,
+      "cache_snapshot_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23",
+      "dropped_reason_counts": {
+        "ineligible_after_normalization": 2172
+      },
+      "fit_status": "SUCCESS",
+      "ineligible_count": 2172,
+      "long_eligible_count": 16973,
+      "long_expiry_bucket_counts": {
+        "10-16": 3863,
+        "17-24": 1630,
+        "25-35": 962,
+        "36-45": 1066,
+        "46-60": 9452
+      },
+      "menu_instrument_count": 16973,
+      "quality_flag_counts": {
+        "insufficient_open_interest_for_shorts": 15074,
+        "insufficient_volume_for_shorts": 15853,
+        "non_positive_bid": 903,
+        "width_rejected": 2172
+      },
+      "raw_quote_count": 19145,
+      "root_counts": {
+        "SPX": 6158,
+        "SPXW": 12987
+      },
+      "short_eligible_count": 1153,
+      "snapshot_id": "2026-04-23",
+      "snapshot_ts": "2026-04-23T20:28:24Z",
+      "source_artifact_count": 1,
+      "under_resolved": false
+    }
+  ],
+  "study_candidate_ready": false,
+  "thresholds": {
+    "allow_long_only_wings": true,
+    "hard_dte_window": null,
+    "max_mid_width_pct_atm": 0.15,
+    "max_mid_width_pct_wings": 0.25,
+    "max_snapshot_deviation_seconds": 180,
+    "min_daily_volume_for_shorts": 50,
+    "min_open_interest_for_shorts": 500
+  }
+}

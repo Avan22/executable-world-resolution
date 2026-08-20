@@ -1,0 +1,4 @@
+Figure 4 compares EWR divergence against the strongest available substitutes on the same matched-date pairs. Points above the 45-degree line indicate that
+EWR changes more than the benchmark stack; the dot plot shows how often benchmark families recover the same governance flips. The result is benchmark
+substitution failure in the regime that matters. This matters because a new primitive is only justified if simpler substitutes do not reproduce its
+decisions.

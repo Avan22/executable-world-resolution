@@ -1,0 +1,217 @@
+[
+  {
+    "chart_point": {
+      "a": 0.05660509087320647,
+      "s": 0.011243987415496703,
+      "tau": 0.008301758965982502,
+      "x": 0.0
+    },
+    "construction_method": "atlas_center",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "center",
+      "radius": "0.0"
+    },
+    "node_id": "5560661bb559c58e6e9ecb37275ee4bd4adccd581f644d689e4580c9018f7fcf",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008346071209330877,
+      "x": -0.0008857888275015348
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qx",
+      "radius": "0.2500",
+      "sign": "-1"
+    },
+    "node_id": "0d9d0badef7794f81c623111f731825b377cac94597f9a6c4c73e0195ccb6989",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.480524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008346071209330877,
+      "x": 0.0011031000613873547
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qx",
+      "radius": "0.2500",
+      "sign": "+1"
+    },
+    "node_id": "464874752fac0a859094b436a44dd13f924807a34ce647be340ca88aef0e9a9b",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.530524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04929222222222222,
+      "s": 0.014139222222222221,
+      "tau": 0.008346071209330877,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qa",
+      "radius": "0.2500",
+      "sign": "-1"
+    },
+    "node_id": "ebe6959b49eb06360840dd346ab20b20a98989a96dea177938341b43318d5cea",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.97,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008346071209330877,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qa",
+      "radius": "0.2500",
+      "sign": "+1"
+    },
+    "node_id": "30e356438f0218308d2420b18d01b36223ff5dd4590f0653a09e143e24f9e06b",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008346071209330877,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qs",
+      "radius": "0.2500",
+      "sign": "-1"
+    },
+    "node_id": "26fdf7e2fa6a35c7808831cd9a5327f78b3cc7c519239ec252a95ca4549be2c6",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.13535911602209943,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014835333333333334,
+      "tau": 0.008346071209330877,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qs",
+      "radius": "0.2500",
+      "sign": "+1"
+    },
+    "node_id": "dd90c6cef155b123e4ba48ffbd29f809003f191041ba6275d218baf8b17ff902",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.030000000000000002,
+      "qtau": 0.13535911602209943,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008097460098219766,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qtau",
+      "radius": "0.2500",
+      "sign": "-1"
+    },
+    "node_id": "4cf9f8d77cad7205e363f61b579cbc013303bd0b7003c40136f3bf3ec9dccc2e",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.11035911602209944,
+      "qx": 0.505524861878453
+    }
+  },
+  {
+    "chart_point": {
+      "a": 0.04978944444444445,
+      "s": 0.014139222222222221,
+      "tau": 0.008594682320441988,
+      "x": 0.00010865561694290844
+    },
+    "construction_method": "sparse_symmetric_cross_polytope",
+    "horizon_trading_days": 5,
+    "layer": "local",
+    "metadata": {
+      "axis": "qtau",
+      "radius": "0.2500",
+      "sign": "+1"
+    },
+    "node_id": "9a2e31bb69c223ae3ac70c4833d0084fa9351259b3d3cc40670e53e228f6ca54",
+    "parent_snapshot_ts": "2026-05-06T19:45:00Z",
+    "quantile_chart_point": {
+      "qa": 0.995,
+      "qs": 0.005,
+      "qtau": 0.16035911602209943,
+      "qx": 0.505524861878453
+    }
+  }
+]

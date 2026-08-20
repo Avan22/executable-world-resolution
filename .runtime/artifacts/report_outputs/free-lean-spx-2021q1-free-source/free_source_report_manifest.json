@@ -1,0 +1,13 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "cache_id": "yahoo-live-spx-daily",
+  "manifest_sha256": "eba135fafda0b475eb61e12af1933d8db5963913dd53fb9b867a11864daadeaf",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-spx-2021q1-free-source/EWR_free_source_structural_report.md",
+  "matched_pair_count": 0,
+  "pass_flag": false,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-spx-2021q1-free-source/EWR_free_source_structural_report.pdf",
+  "report_hash": "ced0493d581c76cbf124bcc3f153927c8beadfb0c20f7a362249a24b81fcf172",
+  "source_artifact_count": 2,
+  "study_id": "free-lean-spx-2021q1",
+  "yahoo_cache_count": 1
+}

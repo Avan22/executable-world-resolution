@@ -1,0 +1,35 @@
+chart_version: ewr-spx-v1
+surface_model: essvi
+horizon_trading_days: 5
+coordinates:
+  - id: x
+    label: spx_forward_log_return
+    extraction: forward_log_return_5d
+  - id: a
+    label: atm_total_variance_30d
+    extraction: atm_total_variance_30d
+  - id: s
+    label: downside_skew_25d_minus_atm
+    extraction: put_25d_iv_minus_atm_iv
+  - id: tau
+    label: term_slope_60d_minus_30d_total_variance
+    extraction: total_variance_60d_minus_30d
+quantile_normalization:
+  lookback_days: 1260
+  clipping_quantile: 0.005
+local_atlas:
+  design: sparse_symmetric_cross_polytope
+  radial_levels: [0.25, 0.5, 0.75, 1.0]
+  tangent_probe_count: 24
+historical_cloud:
+  lookback_days: 1260
+  medoid_count: 48
+completion:
+  objective: minimum_curvature_plus_residual_anchor
+  anchor: conditional_median_residual_surface
+perturbation_suite:
+  - id: affine_chart_reparameterization
+  - id: quantile_bandwidth_shift
+  - id: alternative_skew_extraction
+  - id: local_node_resampling
+

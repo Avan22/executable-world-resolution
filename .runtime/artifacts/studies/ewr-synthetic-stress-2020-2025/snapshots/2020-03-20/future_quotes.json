@@ -1,0 +1,13 @@
+[
+  {
+    "ask": 3030.5,
+    "bid": 3030.0,
+    "expiry": "2020-06",
+    "instrument_id": "ES:2020-06",
+    "mid": 3030.25,
+    "snapshot_ts": "2020-03-20T19:45:00Z",
+    "source": "future_sidecar:es_sidecar.csv",
+    "symbol": "ES",
+    "volume": 150000
+  }
+]

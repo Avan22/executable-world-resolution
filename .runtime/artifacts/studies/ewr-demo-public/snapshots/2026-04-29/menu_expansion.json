@@ -1,0 +1,121 @@
+{
+  "artifact_id": "5f3648f4ddfcde4fe930fe5fef8e3d0da28212f189fb5391f828aacf1d5de2aa",
+  "baseline_block_ids": [
+    "future",
+    "46-60:near_atm"
+  ],
+  "ordered_block_ids": [
+    "17-24:near_atm",
+    "17-24:downside_wings",
+    "46-60:downside_wings",
+    "10-16:near_atm",
+    "10-16:downside_wings"
+  ],
+  "outputs": {
+    "baseline_instrument_count": 5.0,
+    "best_block_id": "17-24:near_atm",
+    "best_block_score": 4.659637211605749,
+    "final_accept_count": 2.0,
+    "final_blind_subspace_dimension": 0.0,
+    "final_instrument_count": 19.0,
+    "final_mean_pairwise_cost": 1886.903199294616
+  },
+  "snapshot_id": "2026-04-29",
+  "steps": [
+    {
+      "accept_count": 2,
+      "added_block_id": "17-24:near_atm",
+      "artifact_id": "c293d2d5443a9745b8488d2ec8c8d473c43e0bd70dc38e8d5d1dd78f3d78fcf8",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 4.659637211605749,
+      "instrument_count": 9,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 2682.6960775926073,
+      "outputs": {
+        "baseline_accept_count": 1.0,
+        "baseline_blind_subspace_dimension": 1.0,
+        "baseline_mean_pairwise_cost": 0.47731059198125814
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.030698653634210274,
+      "snapshot_id": "2026-04-29",
+      "step_index": 1
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "17-24:downside_wings",
+      "artifact_id": "f92cd9992991a132c90c17ffefd102ad938e6ae9e25e7c4962a3dafc3965e714",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.5197126909694684,
+      "instrument_count": 11,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 2682.6960775926073,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 2682.6960775926073
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.2454441832578872,
+      "snapshot_id": "2026-04-29",
+      "step_index": 2
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "46-60:downside_wings",
+      "artifact_id": "fb19f0176f216ac31ce37f9b3923d7cad4619f6ee555865ada70ac8a2c178672",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.1425753597218797,
+      "instrument_count": 13,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 2682.6960775926073,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 2682.6960775926073
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.43414170969273186,
+      "snapshot_id": "2026-04-29",
+      "step_index": 3
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "10-16:near_atm",
+      "artifact_id": "7083bce3695eec3b5b4fdd0a8d5d79639814404db30e1e4b55da53ae934fa0a5",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.10098572043414196,
+      "instrument_count": 17,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 1886.903199294616,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 2682.6960775926073
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.45734066963423814,
+      "snapshot_id": "2026-04-29",
+      "step_index": 4
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "10-16:downside_wings",
+      "artifact_id": "0eac8eb7cb6f0da5299a840253e15107cea4bf23cce14c78f49815c832c4daf4",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.010876071241338157,
+      "instrument_count": 19,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 1886.903199294616,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 1886.903199294616
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.477676080025902,
+      "snapshot_id": "2026-04-29",
+      "step_index": 5
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "figure_book_path": "",
+  "figure_manifest_path": "",
+  "manifest_sha256": "91d083153b9c1bcd7dd6711aec416bbd5ff1e75d573ac84999549d86faea22d8",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-spx-2021q1/EWR_production_report.md",
+  "matched_pair_count": 0,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-spx-2021q1",
+  "pass_flag": false,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/free-lean-spx-2021q1/EWR_production_report.pdf",
+  "report_hash": "88f9eaabd03643133661b4697161d84beb7201511b3be272eaeba4fcb78aea47",
+  "study_id": "free-lean-spx-2021q1",
+  "summary_metrics": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0,
+    "max_benchmark_divergence": 0.0,
+    "max_ewr_divergence": 0.0,
+    "max_excess_divergence": 0.0,
+    "mean_contamination_improvement": 0.0
+  }
+}

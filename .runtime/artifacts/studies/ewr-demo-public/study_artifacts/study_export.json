@@ -1,0 +1,29 @@
+{
+  "artifact_id": "f1798ab77f184f3f866cd98ad94826a4a3adcf6bebfa85e4c9a3a68be85afe4e",
+  "failure_appendix_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/failure_appendix.md",
+  "flagship_artifact_id": "8285484010c0f0e8c5291a0d7c5f7a748985471d71fe220dc54d60e8a4827f8d",
+  "outputs": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 10.0
+  },
+  "snapshot_ids": [
+    "2026-04-01",
+    "2026-04-08",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-29",
+    "2026-05-06",
+    "2026-05-13"
+  ],
+  "snapshot_memo_paths": {
+    "2026-04-01": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-04-01.md",
+    "2026-04-08": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-04-08.md",
+    "2026-04-15": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-04-15.md",
+    "2026-04-22": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-04-22.md",
+    "2026-04-29": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-04-29.md",
+    "2026-05-06": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-05-06.md",
+    "2026-05-13": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/memos/2026-05-13.md"
+  },
+  "study_id": "ewr-demo-public",
+  "summary_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/ewr-demo-public/exports/study_summary.md"
+}

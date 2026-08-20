@@ -1,0 +1,33 @@
+# --- Python build / cache ---
+.pytest_cache/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# --- OS cruft ---
+.DS_Store
+
+# --- Scratch trees (ANCHORED to repo root only) ---
+# NOTE: these patterns are intentionally anchored with a leading slash.
+# An unanchored "artifacts/" would also match .runtime/artifacts/, which holds
+# the hashed reproducibility artifacts cited in the paper. Do not un-anchor.
+/artifacts/
+/data/
+/tmp/
+
+# --- Runtime run-residue (NOT the artifact tree) ---
+/.runtime/*.log
+/.runtime/*.exit
+/.runtime/*.jsonl
+
+# --- Uncited duplicate ingestion iterations (~45MB, no cited hashes) ---
+# Only yahoo-live-spx-daily is referenced by the paper and docs.
+/.runtime/artifacts/free_ingestion/yahoo-live-spx/
+/.runtime/artifacts/free_ingestion/yahoo-live-spx-validated/

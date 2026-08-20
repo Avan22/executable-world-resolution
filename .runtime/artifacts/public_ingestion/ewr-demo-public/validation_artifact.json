@@ -1,0 +1,31 @@
+{
+  "artifact_id": "fef10316ab648f8f446f13d4c78d237f78e6db2b54909ff134b7d3a41ae7e22d",
+  "failure_messages": [],
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/ewr-demo-public/study_manifest.json",
+  "outputs": {
+    "failure_count": 0.0,
+    "snapshot_count": 7.0,
+    "source_count": 8.0
+  },
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2026-04-01",
+    "2026-04-08",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-29",
+    "2026-05-06",
+    "2026-05-13"
+  ],
+  "source_artifact_ids": [
+    "4976fdc7339e8218e8e6196f73d7b8507ab34845fa6cd75315a2441b075a767a",
+    "86efee5039d3ab696d0c27b137d96420e54c40ba9436aab384fc88f2fb850aa6",
+    "9e3568351a7abda01ae7858237b7067d196adeda8396e8e7b2201854a88d5750",
+    "d3f1ee6ad11f0621600d41671c1d5c5b763da9c2bdb9e0c90c5b658fa30e8627",
+    "dd6014c62cb1c02ab6639990cf8a594a7c03a2ef600f082609022082c9fec4dd",
+    "f0c92dbfb2f3f14b7b2332d218bb7256987670ac50265c345497fce6a974e1ed",
+    "f33de7153eaa4c1a47e3293c358a6c8fbfa4223ec146a47875aa2c9aed20fa72",
+    "fbc701498d43449995fa6772e10eaf1740edaf4216fb9e130d27d8b1196566ba"
+  ],
+  "study_id": "ewr-demo-public"
+}

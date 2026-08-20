@@ -1,0 +1,50 @@
+{
+  "artifact_id": "afa98aae45541b9c0d3677be65d68ffb0e0aeb44ef71ee81de010befed32b825",
+  "center_world_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+  "records": [
+    {
+      "derivatives": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0,
+        "xx": 0.0
+      },
+      "instrument_id": "SPX:2021-01-15:C:3200.0000",
+      "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+    },
+    {
+      "derivatives": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0,
+        "xx": 0.0
+      },
+      "instrument_id": "SPX:2021-01-15:C:3700.0000",
+      "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+    },
+    {
+      "derivatives": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0,
+        "xx": 0.0
+      },
+      "instrument_id": "SPX:2021-01-15:C:3800.0000",
+      "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+    },
+    {
+      "derivatives": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0,
+        "xx": 0.0
+      },
+      "instrument_id": "SPX:2021-01-15:P:4200.0000",
+      "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+    }
+  ]
+}

@@ -1,0 +1,1409 @@
+{
+  "artifact_id": "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2",
+  "benchmark_artifact_ids": [
+    "39ba083060f3cca556f659df499caec6af41cdaa3b7344949ac0fa24e36ecf64",
+    "bdd83fc2c941be83586d6aa87af2167c37a1255b535fe29acf9a85f91177908b",
+    "e3b4557949692f6fe7678c5b2d1b295a34769ee0ebb387b961ecd2898f6bd3f7",
+    "e64f24e258579061cfb16628b71a289041611e49c5f2c65c079cfc92d789a490"
+  ],
+  "jacobian_cube": {
+    "artifact_id": "afa98aae45541b9c0d3677be65d68ffb0e0aeb44ef71ee81de010befed32b825",
+    "center_world_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+    "records": [
+      {
+        "derivatives": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0,
+          "xx": 0.0
+        },
+        "instrument_id": "SPX:2021-01-15:C:3200.0000",
+        "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+      },
+      {
+        "derivatives": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0,
+          "xx": 0.0
+        },
+        "instrument_id": "SPX:2021-01-15:C:3700.0000",
+        "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+      },
+      {
+        "derivatives": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0,
+          "xx": 0.0
+        },
+        "instrument_id": "SPX:2021-01-15:C:3800.0000",
+        "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+      },
+      {
+        "derivatives": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0,
+          "xx": 0.0
+        },
+        "instrument_id": "SPX:2021-01-15:P:4200.0000",
+        "node_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38"
+      }
+    ]
+  },
+  "market": "SPX",
+  "menu_instrument_ids": [
+    "SPX:2021-01-15:C:3200.0000",
+    "SPX:2021-01-15:C:3700.0000",
+    "SPX:2021-01-15:C:3800.0000",
+    "SPX:2021-01-15:P:4200.0000"
+  ],
+  "no_cone_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "fbbf057769002ecf7e972455b47001f459a284cd8092b195106a82dbe0d3302e",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "849031b7389f3b7372f6fe25c61f1ad4f3cf1d1c5dd313e72b4246d089005d4e",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "54981afd28c2d9a379bd153dc5ca9a041dbe8865300959f4d7107dd87024f6e7",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "c98cdb27f9c22357a625c23bce31e372a00b03e910a30436c87214bd30ef4e21",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  },
+  "pairwise": {
+    "artifact_id": "6c49afd7b81d7785a47b9d0c3b6e9d76eab4765adde907c32ccee4289be04e6d",
+    "feasibility_mask": [
+      [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    ],
+    "values": [
+      [
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0
+      ]
+    ],
+    "world_ids": [
+      "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+      "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+      "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+      "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+      "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+      "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+      "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+      "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+      "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+    ]
+  },
+  "partition": {
+    "artifact_id": "5a586949c1f92acabb877c8049736d2c3b4b64f77d82d371877ffd9f9565effc",
+    "budgets": [
+      250000,
+      500000,
+      1000000,
+      2500000,
+      5000000,
+      10000000
+    ],
+    "components_by_budget": {
+      "1000000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ],
+      "10000000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ],
+      "250000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ],
+      "2500000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ],
+      "500000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ],
+      "5000000": [
+        [
+          "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+          "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+          "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+          "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+          "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+          "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+          "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+          "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+          "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+        ]
+      ]
+    },
+    "topology_summary": {
+      "mean_component_count": 1.0,
+      "underresolved_snapshot": 1.0
+    }
+  },
+  "payoff_cube": {
+    "artifact_id": "bddca35c3002f7a070a7ff251471a8ab1ee03624ecf7f322d029b01e4b5302a8",
+    "center_world_id": "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+    "instrument_ids": [
+      "SPX:2021-01-15:C:3200.0000",
+      "SPX:2021-01-15:C:3700.0000",
+      "SPX:2021-01-15:C:3800.0000",
+      "SPX:2021-01-15:P:4200.0000"
+    ],
+    "values": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "world_ids": [
+      "abd6e299ae2384cefcd4507674128f18455693b83aad0a4bf7ba5acac3766c38",
+      "90d0283183d625ba6daa0e164adecac8a9df9e9d88f3fe6f2face178b512ef78",
+      "69fb85a0a93aa27c998b59334323bdec49a09539b204896ee46263fd3902e114",
+      "fc0383ac179d2e4ea0e0bb2bfb2dd3de947973b83985d99e6c0b810188afbee2",
+      "b0c5ebb3f701d493b8ff9a5452c22802a1e4ca395f1c933d2a1663395d41cad8",
+      "16373d5de0d446e46e04a6f99a91ca6512fa0208f2cf36758a5b898fe71c6ce5",
+      "ded087e5725f57151300fc806d6b7d89a7a15729d501fa3f105ddda86f127cc3",
+      "1d146ee49f7625a7f3f57a3f6d52882ce62e6c6382eceabeb75bc3f752f8875f",
+      "2c45a187c2333edad779ba530772bcffde10be0f5d086636b2995af31394d80d"
+    ]
+  },
+  "snapshot_id": "2021-01-14",
+  "snapshot_ts": "2021-01-14T21:00:00Z",
+  "tensor": {
+    "artifact_id": "ce89a770f5157187d4d1f0512f5defce22697c823412c69d391fb2df0b8f7232",
+    "chart_point": {
+      "a": 0.0,
+      "s": 0.0,
+      "tau": 0.0,
+      "x": 0.0
+    },
+    "eigenvalues": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "eigenvectors": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "identified": false,
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "probe_disagreement": 1.0
+  },
+  "thesis_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "fbbf057769002ecf7e972455b47001f459a284cd8092b195106a82dbe0d3302e",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "849031b7389f3b7372f6fe25c61f1ad4f3cf1d1c5dd313e72b4246d089005d4e",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "54981afd28c2d9a379bd153dc5ca9a041dbe8865300959f4d7107dd87024f6e7",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "tensor_not_identified"
+        ],
+        "resolution_score": 0.0,
+        "status": "UNIDENTIFIED",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "chart_under_resolved",
+            "fit_status=UNDER_RESOLVED"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "c98cdb27f9c22357a625c23bce31e372a00b03e910a30436c87214bd30ef4e21",
+        "solver_name": "underresolved",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        }
+      ],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  }
+}

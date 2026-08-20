@@ -1,0 +1,103 @@
+[
+  {
+    "ask": 611.5,
+    "bid": 583.3,
+    "contract_root": "SPX",
+    "delta_proxy": null,
+    "expiry": "2021-01-15",
+    "expiry_bucket": "10-16",
+    "instrument_id": "SPX:SPX:2021-01-15:C:3200.0000",
+    "long_eligible": true,
+    "mid": 597.4,
+    "open_interest": 11749,
+    "option_type": "C",
+    "quality_flags": [
+      "insufficient_volume_for_shorts"
+    ],
+    "short_eligible": false,
+    "snapshot_ts": "2021-01-14T20:59:00Z",
+    "stale": false,
+    "strike": 3200.0,
+    "underlying": "SPX",
+    "volume": 0,
+    "width": 28.200000000000045,
+    "width_pct_mid": 0.047204553063274264,
+    "wing_bucket": "deep_downside_wing"
+  },
+  {
+    "ask": 100.1,
+    "bid": 86.4,
+    "contract_root": "SPX",
+    "delta_proxy": null,
+    "expiry": "2021-01-15",
+    "expiry_bucket": "10-16",
+    "instrument_id": "SPX:SPX:2021-01-15:C:3700.0000",
+    "long_eligible": true,
+    "mid": 93.25,
+    "open_interest": 48028,
+    "option_type": "C",
+    "quality_flags": [
+      "insufficient_volume_for_shorts"
+    ],
+    "short_eligible": false,
+    "snapshot_ts": "2021-01-14T20:59:00Z",
+    "stale": false,
+    "strike": 3700.0,
+    "underlying": "SPX",
+    "volume": 0,
+    "width": 13.699999999999989,
+    "width_pct_mid": 0.14691689008042882,
+    "wing_bucket": "near_atm"
+  },
+  {
+    "ask": 8.9,
+    "bid": 8.3,
+    "contract_root": "SPX",
+    "delta_proxy": null,
+    "expiry": "2021-01-15",
+    "expiry_bucket": "10-16",
+    "instrument_id": "SPX:SPX:2021-01-15:C:3800.0000",
+    "long_eligible": true,
+    "mid": 8.600000000000001,
+    "open_interest": 46997,
+    "option_type": "C",
+    "quality_flags": [
+      "insufficient_volume_for_shorts"
+    ],
+    "short_eligible": false,
+    "snapshot_ts": "2021-01-14T20:59:00Z",
+    "stale": false,
+    "strike": 3800.0,
+    "underlying": "SPX",
+    "volume": 0,
+    "width": 0.5999999999999996,
+    "width_pct_mid": 0.06976744186046506,
+    "wing_bucket": "near_atm"
+  },
+  {
+    "ask": 415.7,
+    "bid": 387.4,
+    "contract_root": "SPX",
+    "delta_proxy": null,
+    "expiry": "2021-01-15",
+    "expiry_bucket": "10-16",
+    "instrument_id": "SPX:SPX:2021-01-15:P:4200.0000",
+    "long_eligible": true,
+    "mid": 401.54999999999995,
+    "open_interest": 30,
+    "option_type": "P",
+    "quality_flags": [
+      "insufficient_open_interest_for_shorts",
+      "insufficient_volume_for_shorts"
+    ],
+    "short_eligible": false,
+    "snapshot_ts": "2021-01-14T20:59:00Z",
+    "stale": false,
+    "strike": 4200.0,
+    "underlying": "SPX",
+    "volume": 0,
+    "width": 28.30000000000001,
+    "width_pct_mid": 0.0704769020047317,
+    "wing_bucket": "upside_wing"
+  }
+]

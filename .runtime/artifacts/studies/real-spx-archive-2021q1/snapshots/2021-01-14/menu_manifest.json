@@ -1,0 +1,97 @@
+{
+  "chart_version": "ewr-spx-v1",
+  "dropped_instruments": {},
+  "instruments": [
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 3200.0,
+      "current_mid": 59904.99999999999,
+      "days_to_expiry": 1,
+      "entry_cost": 61050.0,
+      "exit_cost_reserve": 1144.9999999999989,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "deep_downside_wing",
+      "instrument_id": "SPX:2021-01-15:C:3200.0000",
+      "long_eligible": true,
+      "metadata": {
+        "expiry": "2021-01-15",
+        "option_type": "C",
+        "strike": "3200.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 11749.0,
+      "short_eligible": false,
+      "strike_bucket": "deep_downside_wing"
+    },
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 3700.0,
+      "current_mid": 9885.0,
+      "days_to_expiry": 1,
+      "entry_cost": 10150.0,
+      "exit_cost_reserve": 264.9999999999999,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "near_atm",
+      "instrument_id": "SPX:2021-01-15:C:3700.0000",
+      "long_eligible": true,
+      "metadata": {
+        "expiry": "2021-01-15",
+        "option_type": "C",
+        "strike": "3700.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 48028.0,
+      "short_eligible": false,
+      "strike_bucket": "near_atm"
+    },
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 3800.0,
+      "current_mid": 875.0,
+      "days_to_expiry": 1,
+      "entry_cost": 910.0,
+      "exit_cost_reserve": 34.999999999999964,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "near_atm",
+      "instrument_id": "SPX:2021-01-15:C:3800.0000",
+      "long_eligible": true,
+      "metadata": {
+        "expiry": "2021-01-15",
+        "option_type": "C",
+        "strike": "3800.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 46997.0,
+      "short_eligible": false,
+      "strike_bucket": "near_atm"
+    },
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 4200.0,
+      "current_mid": 39950.0,
+      "days_to_expiry": 1,
+      "entry_cost": 40770.0,
+      "exit_cost_reserve": 819.9999999999989,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "upside_wing",
+      "instrument_id": "SPX:2021-01-15:P:4200.0000",
+      "long_eligible": true,
+      "metadata": {
+        "expiry": "2021-01-15",
+        "option_type": "P",
+        "strike": "4200.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 30.0,
+      "short_eligible": false,
+      "strike_bucket": "upside_wing"
+    }
+  ],
+  "manifest_id": "18548b1deb46f9ac70d9de9a364336cfe5f5a0d549576336979b45e4d6dd57df",
+  "market": "SPX",
+  "snapshot_ts": "2021-01-14T21:00:00Z"
+}

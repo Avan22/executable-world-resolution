@@ -1,0 +1,137 @@
+{
+  "archive_details": [
+    {
+      "emitted_raw_quotes": 5,
+      "invalid_selected_quotes": 0,
+      "member_count": 6,
+      "regex_match_count": 6,
+      "selector_row_count": 5,
+      "snapshot_id": "2021-01-04",
+      "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210104_quote_european.zip"
+    },
+    {
+      "emitted_raw_quotes": 4,
+      "invalid_selected_quotes": 0,
+      "member_count": 6,
+      "regex_match_count": 6,
+      "selector_row_count": 4,
+      "snapshot_id": "2021-01-14",
+      "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210114_quote_european.zip"
+    },
+    {
+      "emitted_raw_quotes": 12,
+      "invalid_selected_quotes": 0,
+      "member_count": 12,
+      "regex_match_count": 12,
+      "selector_row_count": 12,
+      "snapshot_id": "2021-01-04",
+      "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spxw/20210104_quote_european.zip"
+    },
+    {
+      "emitted_raw_quotes": 4,
+      "invalid_selected_quotes": 0,
+      "member_count": 4,
+      "regex_match_count": 4,
+      "selector_row_count": 4,
+      "snapshot_id": "2023-06-26",
+      "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spxw/20230626_quote_european.zip"
+    }
+  ],
+  "artifact_id": "803377c3e09d353121e1a0f7b13ba3bb9cfbf73257e7b30f2090cf0579281644",
+  "audit_id": "free-data-gap-20260423",
+  "audit_type": "lean_filter_audit",
+  "json_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/free-data-gap-20260423/lean_filter_audit.json",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/free-data-gap-20260423/lean_filter_audit.md",
+  "selector": "15:59",
+  "snapshot_summaries": [
+    {
+      "archive_count": 2,
+      "dropped_reason_counts": {
+        "ineligible_after_normalization": 5
+      },
+      "fit_status": "SUCCESS",
+      "ineligible_count": 5,
+      "long_eligible_count": 12,
+      "long_expiry_bucket_counts": {
+        "10-16": 12
+      },
+      "menu_instrument_count": 12,
+      "quality_flag_counts": {
+        "insufficient_open_interest_for_shorts": 13,
+        "insufficient_volume_for_shorts": 14,
+        "stale_quote": 1,
+        "width_rejected": 4
+      },
+      "raw_quote_count": 17,
+      "root_counts": {
+        "SPX": 5,
+        "SPXW": 12
+      },
+      "short_eligible_count": 2,
+      "snapshot_id": "2021-01-04",
+      "snapshot_ts": "2021-01-04T20:59:00Z",
+      "source_artifact_count": 0,
+      "under_resolved": false
+    },
+    {
+      "archive_count": 1,
+      "dropped_reason_counts": {},
+      "fit_status": "UNDER_RESOLVED",
+      "ineligible_count": 0,
+      "long_eligible_count": 4,
+      "long_expiry_bucket_counts": {
+        "10-16": 4
+      },
+      "menu_instrument_count": 4,
+      "quality_flag_counts": {
+        "insufficient_open_interest_for_shorts": 1,
+        "insufficient_volume_for_shorts": 4
+      },
+      "raw_quote_count": 4,
+      "root_counts": {
+        "SPX": 4
+      },
+      "short_eligible_count": 0,
+      "snapshot_id": "2021-01-14",
+      "snapshot_ts": "2021-01-14T20:59:00Z",
+      "source_artifact_count": 0,
+      "under_resolved": true
+    },
+    {
+      "archive_count": 1,
+      "dropped_reason_counts": {
+        "ineligible_after_normalization": 1
+      },
+      "fit_status": "SUCCESS",
+      "ineligible_count": 1,
+      "long_eligible_count": 3,
+      "long_expiry_bucket_counts": {
+        "10-16": 3
+      },
+      "menu_instrument_count": 3,
+      "quality_flag_counts": {
+        "insufficient_open_interest_for_shorts": 4,
+        "insufficient_volume_for_shorts": 4,
+        "width_rejected": 1
+      },
+      "raw_quote_count": 4,
+      "root_counts": {
+        "SPXW": 4
+      },
+      "short_eligible_count": 0,
+      "snapshot_id": "2023-06-26",
+      "snapshot_ts": "2023-06-26T19:59:00Z",
+      "source_artifact_count": 0,
+      "under_resolved": false
+    }
+  ],
+  "thresholds": {
+    "allow_long_only_wings": true,
+    "hard_dte_window": null,
+    "max_mid_width_pct_atm": 0.15,
+    "max_mid_width_pct_wings": 0.25,
+    "max_snapshot_deviation_seconds": 180,
+    "min_daily_volume_for_shorts": 50,
+    "min_open_interest_for_shorts": 500
+  }
+}

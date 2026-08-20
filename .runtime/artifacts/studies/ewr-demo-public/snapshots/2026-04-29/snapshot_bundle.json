@@ -1,0 +1,2194 @@
+{
+  "artifact_id": "faea96374dfbcb626d3fa14f36d3a960094f6b5000df998babaa767b22b0ec51",
+  "benchmark_artifact_ids": [
+    "59259169fbb81f2bedf6dc2886cb6f841470809d9b236c697bffe9bdc506e0ab",
+    "28dd8aa092fc7e1bee198dee86bfbb4ddf1735384062a9659be02e4124106c31",
+    "c73fd4290336bd2458456cf3b6d2028e8afdad65ce3d282d9198a6582aba1f66",
+    "7296dc4e8afc389d4c34e53836cdc22e97257baf62c98a46971dedefd5b454d8"
+  ],
+  "jacobian_cube": {
+    "artifact_id": "49c30d620957877db56e819b5daaf216c9996432df5658be2a9dff97035ac6d9",
+    "center_world_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359",
+    "records": [
+      {
+        "derivatives": {
+          "a": -9704.679347187339,
+          "s": 16203.753902837663,
+          "tau": 36966.16324874014,
+          "x": 250000.04071524512,
+          "xx": 250018.13075135433
+        },
+        "instrument_id": "ES:2026-06",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 161288.574223449,
+          "s": -572690.3013947732,
+          "tau": -1394705.8480943441,
+          "x": 587296.0338914291,
+          "xx": -2023297543.983854
+        },
+        "instrument_id": "SPX:2026-05-06:C:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 206519.98247066716,
+          "s": -702853.1196487094,
+          "tau": -1726727.48274374,
+          "x": 529038.1112433131,
+          "xx": -2467315007.1112447
+        },
+        "instrument_id": "SPX:2026-05-06:C:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 192230.0601696614,
+          "s": -635567.2653787397,
+          "tau": -1564052.2827756405,
+          "x": 396471.23667171865,
+          "xx": -2220693509.0465894
+        },
+        "instrument_id": "SPX:2026-05-06:C:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 180697.93291791875,
+          "s": -605097.8092006051,
+          "tau": -1468638.174591899,
+          "x": 87295.9524608372,
+          "xx": -2023797580.245093
+        },
+        "instrument_id": "SPX:2026-05-06:P:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 225929.34116509234,
+          "s": -735260.6274544261,
+          "tau": -1800659.8092411757,
+          "x": 29038.029812715515,
+          "xx": -2467815043.372376
+        },
+        "instrument_id": "SPX:2026-05-06:P:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 211639.41886405277,
+          "s": -667974.7731844606,
+          "tau": -1637984.6092732549,
+          "x": -103528.8447588401,
+          "xx": -2221193545.307853
+        },
+        "instrument_id": "SPX:2026-05-06:P:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 396075.5790400251,
+          "s": -1379857.547910967,
+          "tau": -3283823.176748395,
+          "x": 842366.6608117095,
+          "xx": -4751613639.78249
+        },
+        "instrument_id": "SPX:2026-05-22:C:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 442650.23489980464,
+          "s": -1483030.9411983592,
+          "tau": -3565521.1704010963,
+          "x": 833672.3134036361,
+          "xx": -5148608616.658261
+        },
+        "instrument_id": "SPX:2026-05-22:C:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 451522.6762267759,
+          "s": -1489251.4201962957,
+          "tau": -3591429.1350398064,
+          "x": 785478.985298595,
+          "xx": -5177332573.439758
+        },
+        "instrument_id": "SPX:2026-05-22:C:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 415484.93773437134,
+          "s": -1412265.0557166832,
+          "tau": -3357755.503245473,
+          "x": 342366.5793811328,
+          "xx": -4752113676.043626
+        },
+        "instrument_id": "SPX:2026-05-22:P:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 462059.5935943171,
+          "s": -1515438.4490041276,
+          "tau": -3639453.496898651,
+          "x": 333672.2319730499,
+          "xx": -5149108652.919251
+        },
+        "instrument_id": "SPX:2026-05-22:P:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 470932.03492119524,
+          "s": -1521658.9280019905,
+          "tau": -3665361.4615375996,
+          "x": 285478.9038680449,
+          "xx": -5177832609.7009945
+        },
+        "instrument_id": "SPX:2026-05-22:P:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 339762.9440303021,
+          "s": -1183507.5382762994,
+          "tau": -2394009.678943038,
+          "x": 765600.3386994979,
+          "xx": -4068034942.5047007
+        },
+        "instrument_id": "SPX:2026-06-21:C:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 384042.23674034304,
+          "s": -1268308.8760666554,
+          "tau": -2616957.7768079042,
+          "x": 758026.1637888047,
+          "xx": -4412867560.850712
+        },
+        "instrument_id": "SPX:2026-06-21:C:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 396513.35198744794,
+          "s": -1285254.7011531745,
+          "tau": -2669061.5469521284,
+          "x": 721079.7389078523,
+          "xx": -4483076864.352024
+        },
+        "instrument_id": "SPX:2026-06-21:C:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 359172.30272453814,
+          "s": -1215915.046081874,
+          "tau": -2467942.005440712,
+          "x": 265600.25726893905,
+          "xx": -4068534978.765902
+        },
+        "instrument_id": "SPX:2026-06-21:P:4750.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 403451.5954346478,
+          "s": -1300716.3838722762,
+          "tau": -2690890.1033052206,
+          "x": 258026.0823581979,
+          "xx": -4413367597.111842
+        },
+        "instrument_id": "SPX:2026-06-21:P:5000.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      },
+      {
+        "derivatives": {
+          "a": 415922.71068192954,
+          "s": -1317662.208958921,
+          "tau": -2742993.8734499216,
+          "x": 221079.65747726161,
+          "xx": -4483576900.613174
+        },
+        "instrument_id": "SPX:2026-06-21:P:5250.0000",
+        "node_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+      }
+    ]
+  },
+  "market": "SPX",
+  "menu_instrument_ids": [
+    "ES:2026-06",
+    "SPX:2026-05-06:C:4750.0000",
+    "SPX:2026-05-06:C:5000.0000",
+    "SPX:2026-05-06:C:5250.0000",
+    "SPX:2026-05-06:P:4750.0000",
+    "SPX:2026-05-06:P:5000.0000",
+    "SPX:2026-05-06:P:5250.0000",
+    "SPX:2026-05-22:C:4750.0000",
+    "SPX:2026-05-22:C:5000.0000",
+    "SPX:2026-05-22:C:5250.0000",
+    "SPX:2026-05-22:P:4750.0000",
+    "SPX:2026-05-22:P:5000.0000",
+    "SPX:2026-05-22:P:5250.0000",
+    "SPX:2026-06-21:C:4750.0000",
+    "SPX:2026-06-21:C:5000.0000",
+    "SPX:2026-06-21:C:5250.0000",
+    "SPX:2026-06-21:P:4750.0000",
+    "SPX:2026-06-21:P:5000.0000",
+    "SPX:2026-06-21:P:5250.0000"
+  ],
+  "no_cone_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000"
+        ],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 7.285567469762442e-08,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 999984328231.5249,
+        "status": "ACCEPT",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1819145.52642225",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 1.593428204191352e-18,
+          "gross_notional_future": 2.8272733111106133e-18,
+          "gross_notional_near_atm": 1.5933692353984428e-18,
+          "gross_vega_10-16": 3.2782986649602155e-17,
+          "gross_vega_17-24": 3.179695752793271e-17,
+          "gross_vega_2026-06": 4.903587275006585e-17,
+          "gross_vega_46-60": 3.4059581393964903e-17,
+          "long_cap_ES:2026-06": 8.198661189624622e-14,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 5.0954878365046324e-12,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 1.3584040812035794e-13,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 5.08875517079203e-12,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 5.093664669737276e-12,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 1.3610763496934614e-13,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 5.087525844271092e-12,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 4.913575602518249e-12,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 1.3705775939466623e-13,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 4.73478521481934e-12,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 4.9126178152386254e-12,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 1.3676009106000018e-13,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 4.944591456657422e-12,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 4.9454262553798835e-12,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 1.3691969726669432e-13,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 4.8857570638395866e-12,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 5.008870956388534e-12,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 1.3678507184228108e-13,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 4.9819782539614576e-12,
+          "nearest_expiry_gross_gamma": 2.2332730968580337e-16,
+          "short_cap_ES:2026-06": 8.983391477171076e-14,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 526302.258900294,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 1.3575204663219661e-13,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 549488.5929276651,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 537218.7850630025,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 1.3624792305127346e-13,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 543183.1697324099,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 9103.24716126456,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 1.369006548232676e-13,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 8602.893336697145,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 3589.7114778534064,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 1.366242863264699e-13,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 282.7351841534005,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 5608.749871428039,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 1.3680637603701547e-13,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 5751.333249602376,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 3029.077702026106,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 1.3661195310902742e-13,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 61.13678244537319,
+          "target_separation": 4.2590856384907566e-18,
+          "total_gross_margin": 8.269039681628088e-19,
+          "total_gross_premium": 4.036168236735145e-18
+        },
+        "feasible": true,
+        "objective_value": 7.285567469762442e-08,
+        "portfolio_weights": {
+          "ES:2026-06": -7.276580920617913
+        },
+        "request_id": "e4c5981ad8340233ffd1800ad2ab5dae6c51fb1f57f2842ff6a7b042c6bf5b4b",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000",
+          "target_separation"
+        ],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 1.5430479287109773e-05,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 4200930638.383929,
+        "status": "ACCEPT",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000",
+            "target_separation"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1.00000716",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 2.6182722290498324e-17,
+          "gross_notional_future": 2.357575507929843e-17,
+          "gross_notional_near_atm": 2.6454500632782914e-17,
+          "gross_vega_10-16": 5.230405002052815e-16,
+          "gross_vega_17-24": 5.262982584489033e-16,
+          "gross_vega_2026-06": 4.648836685055088e-16,
+          "gross_vega_46-60": 5.311971419509719e-16,
+          "long_cap_ES:2026-06": 1.2671929276315752e-12,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 8.105521885260813e-11,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 2.178849173134356e-12,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 8.103215277603211e-11,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 8.098104619300074e-11,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 2.1821565720018177e-12,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 8.106800932273491e-11,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 8.163597986081964e-11,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 2.1613856870711726e-12,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 8.159799668567003e-11,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 8.164713357690805e-11,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 2.161218068182584e-12,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 8.157206419528312e-11,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 8.161128448185236e-11,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 2.1621815609927877e-12,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 8.160553612087395e-11,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 8.163474460927086e-11,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 2.1620926393974946e-12,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 8.153842651610032e-11,
+          "nearest_expiry_gross_gamma": 3.5172494478694514e-15,
+          "short_cap_ES:2026-06": 1.272844468961273e-12,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 410619.223183502,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 2.1724376603363716e-12,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 421464.80442088563,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 421133.3004860778,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 2.177752515755084e-12,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 413401.11698763643,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 27551.35208492277,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 2.160323355470593e-12,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 30705.00038336328,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 29430.748464057448,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 2.1600801392619148e-12,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 30396.10288161397,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 22946.73013562893,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 2.162079704183368e-12,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 25450.995129404888,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 24104.761173926465,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 2.162016728197297e-12,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 25349.628560759436,
+          "target_separation": 1.5429102816765834e-05,
+          "total_gross_margin": 1.2965517508343551e-17,
+          "total_gross_premium": 1.0994629392908052e-16
+        },
+        "feasible": true,
+        "objective_value": 1.5430479287109773e-05,
+        "portfolio_weights": {
+          "ES:2026-06": 6.171453668178063e-05
+        },
+        "request_id": "8ad13c4400790019d569039023375b4213d68208413b280f2c330b26472fcc11",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000",
+          "target_separation"
+        ],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 6.764811985871295e-06,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 21863667823.198807,
+        "status": "ACCEPT",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000",
+            "target_separation"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1.00002375",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 3.3378558454383016e-17,
+          "gross_notional_future": 3.078096139518604e-17,
+          "gross_notional_near_atm": 3.3614256715156736e-17,
+          "gross_vega_10-16": 6.660822500296533e-16,
+          "gross_vega_17-24": 6.749015681458419e-16,
+          "gross_vega_2026-06": 6.069185783269797e-16,
+          "gross_vega_46-60": 6.842920238204409e-16,
+          "long_cap_ES:2026-06": 1.6328327321450704e-12,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 1.0309187873904144e-10,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 2.7657253432174222e-12,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 1.031212065644997e-10,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 1.029601472689395e-10,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 2.769596827338304e-12,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 1.0316158022098117e-10,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 1.0410064010107402e-10,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 2.7496164461292282e-12,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 1.0422304256969282e-10,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 1.0421125180129137e-10,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 2.7496579940293848e-12,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 1.0408655691971466e-10,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 1.0397863554813112e-10,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 2.7491264133858983e-12,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 1.040976835400794e-10,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 1.040252021333731e-10,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 2.7490827630974633e-12,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 1.0395919643170344e-10,
+          "nearest_expiry_gross_gamma": 4.1034068541884064e-15,
+          "short_cap_ES:2026-06": 1.6230226310269417e-12,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 294255.36489567853,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 2.7590290778813577e-12,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 301597.32530613354,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 303423.96501139394,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 2.7648557061259117e-12,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 294768.39978668414,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 33175.62339573882,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 2.7476276699386853e-12,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 37389.28189948121,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 35211.39051183428,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 2.747478078382091e-12,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 37063.26301231088,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 22909.08090480256,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 2.7493725256553882e-12,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 26083.51814347626,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 23782.314907807973,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 2.7492500750149202e-12,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 26051.401313403065,
+          "target_separation": 6.763220481755223e-06,
+          "total_gross_margin": 1.650677639920283e-17,
+          "total_gross_premium": 1.680558348199891e-16
+        },
+        "feasible": true,
+        "objective_value": 6.764811985871295e-06,
+        "portfolio_weights": {
+          "ES:2026-06": 2.7052409588957248e-05
+        },
+        "request_id": "165dd560af78f890adbcc6775feb318a0ae2bd6b954be2e8ed283187e04dfb78",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000"
+        ],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 9.080221604000055e-08,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 1506869762.539411,
+        "status": "ACCEPT",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=87953.64412299",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 4.8889993008397795e-18,
+          "gross_notional_future": 1.0127673716635327e-17,
+          "gross_notional_near_atm": 4.890889242556582e-18,
+          "gross_vega_10-16": 9.770560412354365e-17,
+          "gross_vega_17-24": 9.792205541354053e-17,
+          "gross_vega_2026-06": 1.4676043605365206e-16,
+          "gross_vega_46-60": 9.793071538103059e-17,
+          "long_cap_ES:2026-06": 2.441413534692338e-13,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 1.5259912932902688e-11,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 4.071091170278841e-13,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 1.5260621554686753e-11,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 1.5259510444037253e-11,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 4.0723458816842903e-13,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 1.526012268076584e-11,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 1.5273027424101867e-11,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 4.06912128639117e-13,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 1.526320516466693e-11,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 1.5264555992761663e-11,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 4.0691215556896965e-13,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 1.527269327007708e-11,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 1.5274316859867507e-11,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 4.0693051543516963e-13,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 1.5270427810738447e-11,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 1.5271123731741523e-11,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 4.0693212366766106e-13,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 1.5274192590525127e-11,
+          "nearest_expiry_gross_gamma": 2.48714670460834e-16,
+          "short_cap_ES:2026-06": 2.6346354055917936e-13,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 479105.6134370007,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 4.070912725003783e-13,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 501147.61691677565,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 498436.9722815032,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 4.072212074436321e-13,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 498631.9421337069,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 876.0050424278907,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 4.0692608642196276e-13,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 3592.644458684705,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 4024.6772180512294,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 4.0692753841142097e-13,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 618.318490602865,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 256.57274164952946,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 4.069345887077961e-13,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 3082.683501029152,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 3365.974729245285,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 4.0693669429902426e-13,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 241.8977618619405,
+          "target_separation": 3.811553457102782e-16,
+          "total_gross_margin": 2.463879082360429e-18,
+          "total_gross_premium": 1.2206126977813722e-17
+        },
+        "feasible": true,
+        "objective_value": 9.080221604000055e-08,
+        "portfolio_weights": {
+          "ES:2026-06": -9.063013931365516
+        },
+        "request_id": "d947666db4d888851cfa93303886d91ee9114e455c1cfa4c176fee36bd01cb00",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  },
+  "pairwise": {
+    "artifact_id": "b0ed36102ea20fc5e31e844fe35ab27133dc67b58bb6566d28ebc0d53534783d",
+    "feasibility_mask": [
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    ],
+    "values": [
+      [
+        0.0,
+        1.1294933441051842,
+        1.9989505509607455e-07,
+        6114.2418963719965,
+        6702.439173953698,
+        6702.439173953698,
+        6690.022043726692,
+        6818.702298887871,
+        6589.962939413274
+      ],
+      [
+        1.1294933441051842,
+        0.0,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        1.9989505509607455e-07
+      ],
+      [
+        1.9989505509607455e-07,
+        1.9989505509607455e-07,
+        0.0,
+        1.0050273227422077,
+        1.0050273227422077,
+        1.0050273227422077,
+        1.0050273227422077,
+        1.0050273227422077,
+        1.0050273227422077
+      ],
+      [
+        6114.2418963719965,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        0.0,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        6702.439173953698,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        null,
+        0.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        6702.439173953698,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null
+      ],
+      [
+        6690.022043726692,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null
+      ],
+      [
+        6818.702298887871,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null
+      ],
+      [
+        6589.962939413274,
+        1.9989505509607455e-07,
+        1.0050273227422077,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0
+      ]
+    ],
+    "world_ids": [
+      "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359",
+      "22dfdc11f2ef8a07e70cc3599ad28634bbf2e943f7d244a5436dcb3a34a58c53",
+      "36f12dd1dc31aacded3ce375530ae12680be72a246a0697783564a9864abf5a4",
+      "de853ce28252cee07e04d6fc2be4e8a0a17fa31d620b810822eea6d9072ec143",
+      "e9be19feed6d782622fa2e8c1783904e3b7e27a04ca1b74d7b4f9f1583b1e991",
+      "d1441772217b44da2ecff82abfffd0bfabff1dd28b51c29d6e1aae074f22ee56",
+      "08db0656874399c3180f649d1b8f012beb449ba32c42de72cf4a0a455b34242e",
+      "c2e108c5919f095f8e7485cdc399fd2898b13a3ef9ddc748ed2f42bab1ec279a",
+      "6d6a069597abec60b66e8eec374ffa9b48c02bda23dd5ad278a7f6e3ae0cdcc5"
+    ]
+  },
+  "partition": {
+    "artifact_id": "555e510e3b2f1c16bdcc94dcd98b235b56bf0ce4269301275e3736e6cf0eda11",
+    "budgets": [
+      250000,
+      500000
+    ],
+    "components_by_budget": {
+      "250000": [
+        [
+          "22dfdc11f2ef8a07e70cc3599ad28634bbf2e943f7d244a5436dcb3a34a58c53"
+        ],
+        [
+          "36f12dd1dc31aacded3ce375530ae12680be72a246a0697783564a9864abf5a4"
+        ],
+        [
+          "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+        ],
+        [
+          "08db0656874399c3180f649d1b8f012beb449ba32c42de72cf4a0a455b34242e",
+          "6d6a069597abec60b66e8eec374ffa9b48c02bda23dd5ad278a7f6e3ae0cdcc5",
+          "c2e108c5919f095f8e7485cdc399fd2898b13a3ef9ddc748ed2f42bab1ec279a",
+          "d1441772217b44da2ecff82abfffd0bfabff1dd28b51c29d6e1aae074f22ee56",
+          "de853ce28252cee07e04d6fc2be4e8a0a17fa31d620b810822eea6d9072ec143",
+          "e9be19feed6d782622fa2e8c1783904e3b7e27a04ca1b74d7b4f9f1583b1e991"
+        ]
+      ],
+      "500000": [
+        [
+          "22dfdc11f2ef8a07e70cc3599ad28634bbf2e943f7d244a5436dcb3a34a58c53"
+        ],
+        [
+          "36f12dd1dc31aacded3ce375530ae12680be72a246a0697783564a9864abf5a4"
+        ],
+        [
+          "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359"
+        ],
+        [
+          "08db0656874399c3180f649d1b8f012beb449ba32c42de72cf4a0a455b34242e",
+          "6d6a069597abec60b66e8eec374ffa9b48c02bda23dd5ad278a7f6e3ae0cdcc5",
+          "c2e108c5919f095f8e7485cdc399fd2898b13a3ef9ddc748ed2f42bab1ec279a",
+          "d1441772217b44da2ecff82abfffd0bfabff1dd28b51c29d6e1aae074f22ee56",
+          "de853ce28252cee07e04d6fc2be4e8a0a17fa31d620b810822eea6d9072ec143",
+          "e9be19feed6d782622fa2e8c1783904e3b7e27a04ca1b74d7b4f9f1583b1e991"
+        ]
+      ]
+    },
+    "topology_summary": {
+      "budget_count": 2.0,
+      "max_component_count": 4.0,
+      "mean_component_count": 4.0,
+      "min_component_count": 4.0
+    }
+  },
+  "payoff_cube": {
+    "artifact_id": "aa7b57b4334a6f7bb421323ca3b52e0ddaa899a26c6007864197ad9352680285",
+    "center_world_id": "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359",
+    "instrument_ids": [
+      "ES:2026-06",
+      "SPX:2026-05-06:C:4750.0000",
+      "SPX:2026-05-06:C:5000.0000",
+      "SPX:2026-05-06:C:5250.0000",
+      "SPX:2026-05-06:P:4750.0000",
+      "SPX:2026-05-06:P:5000.0000",
+      "SPX:2026-05-06:P:5250.0000",
+      "SPX:2026-05-22:C:4750.0000",
+      "SPX:2026-05-22:C:5000.0000",
+      "SPX:2026-05-22:C:5250.0000",
+      "SPX:2026-05-22:P:4750.0000",
+      "SPX:2026-05-22:P:5000.0000",
+      "SPX:2026-05-22:P:5250.0000",
+      "SPX:2026-06-21:C:4750.0000",
+      "SPX:2026-06-21:C:5000.0000",
+      "SPX:2026-06-21:C:5250.0000",
+      "SPX:2026-06-21:P:4750.0000",
+      "SPX:2026-06-21:P:5000.0000",
+      "SPX:2026-06-21:P:5250.0000"
+    ],
+    "values": [
+      [
+        250000.0,
+        33912.95320700606,
+        19217.692551052733,
+        9637.49711153912,
+        8912.953207006103,
+        19217.692551052733,
+        34637.49711153914,
+        56019.910834484384,
+        43219.12675100452,
+        32835.681442490815,
+        31019.91083448438,
+        43219.12675100448,
+        57835.68144249084,
+        62766.61344505346,
+        50270.60198020072,
+        39893.79640852633,
+        37766.61344505346,
+        50270.60198020072,
+        64893.79640852631
+      ],
+      [
+        249778.65084190317,
+        32598.971213827783,
+        17781.121873876284,
+        8415.104998406627,
+        8041.6695300215,
+        18223.82019007,
+        33857.80331460028,
+        53409.641922713854,
+        40460.81372904205,
+        30108.788810113445,
+        28852.340238907527,
+        40903.512045235766,
+        55551.487126307075,
+        60492.51867372718,
+        47867.93472544428,
+        37496.31200745325,
+        35935.21698992081,
+        48310.63304163799,
+        62939.01032364693
+      ],
+      [
+        250275.92717500898,
+        33329.7951803539,
+        18300.123378038643,
+        8723.741598401306,
+        7777.940830335956,
+        17748.269028020695,
+        33171.88724838334,
+        54058.173141890715,
+        41006.26067492635,
+        30552.177220712383,
+        28506.318791872764,
+        40454.40632490845,
+        55000.322870694436,
+        61136.09426392122,
+        48421.926432660075,
+        37961.64887297821,
+        35584.23991390328,
+        47870.07208264213,
+        62409.794522960234
+      ],
+      [
+        250027.16538004455,
+        32866.608257388085,
+        17922.881472404013,
+        8465.285192802708,
+        7812.277497298965,
+        17868.550712314936,
+        33410.95443271361,
+        53504.62534812705,
+        40490.80173021416,
+        30088.793130372913,
+        28450.294588037923,
+        40436.47097012508,
+        55034.462370283836,
+        60619.27235791227,
+        47940.29299652343,
+        37523.54329511477,
+        35564.94159782314,
+        47885.96223643435,
+        62469.21253502569
+      ],
+      [
+        250027.16538004455,
+        32963.30531465442,
+        18039.386275587913,
+        8568.363332617719,
+        7908.974554565248,
+        17985.05551549879,
+        33514.032572528595,
+        53733.27042801411,
+        40732.88465871642,
+        30329.85644853561,
+        28678.939667924988,
+        40678.55389862725,
+        55275.52568844649,
+        60813.73032166598,
+        48144.345011038466,
+        37728.413752013534,
+        35759.3995615769,
+        48090.01425094939,
+        62674.082991924384
+      ],
+      [
+        250027.16538004455,
+        32963.30531465442,
+        18039.386275587913,
+        8568.363332617719,
+        7908.974554565248,
+        17985.05551549879,
+        33514.032572528595,
+        53733.27042801411,
+        40732.88465871642,
+        30329.85644853561,
+        28678.939667924988,
+        40678.55389862725,
+        55275.52568844649,
+        60813.73032166598,
+        48144.345011038466,
+        37728.413752013534,
+        35759.3995615769,
+        48090.01425094939,
+        62674.082991924384
+      ],
+      [
+        250027.16538004455,
+        32968.642749727675,
+        18039.395319932282,
+        8566.519377753684,
+        7914.311989638554,
+        17985.06455984316,
+        33512.188617664564,
+        53746.880871089525,
+        40732.90494321045,
+        30325.205469051,
+        28692.5501110004,
+        40678.57418312132,
+        55270.874708961856,
+        60829.67736739606,
+        48144.368565611694,
+        37722.9690474127,
+        35775.34660730689,
+        48090.037805522574,
+        62668.63828732357
+      ],
+      [
+        250027.16538004455,
+        32987.41276152509,
+        18068.394602642955,
+        8594.05908330084,
+        7933.082001436014,
+        18014.06384255388,
+        33539.72832321169,
+        53773.79737493934,
+        40775.78296510605,
+        30372.58232680008,
+        28719.46661485017,
+        40721.452205016976,
+        55318.25156671093,
+        60751.63638238751,
+        48079.19016650471,
+        37662.9931733544,
+        35697.305622298336,
+        48024.859406415635,
+        62608.6624132653
+      ],
+      [
+        250027.16538004455,
+        32939.17121684412,
+        18010.331027763685,
+        8542.638157614216,
+        7884.840456755046,
+        17956.000267674608,
+        33488.30739752512,
+        53692.702621649005,
+        40689.94046191933,
+        30287.087503954717,
+        28638.37186155988,
+        40635.60970183025,
+        55232.7567438656,
+        60875.74212452532,
+        48209.41002596692,
+        37793.747847047096,
+        35821.411364436244,
+        48155.079265877794,
+        62739.41708695802
+      ]
+    ],
+    "world_ids": [
+      "e64f7a5a99549e20c3b2050cde6befa8675578ca129ad1b934cccd76fd5cd359",
+      "22dfdc11f2ef8a07e70cc3599ad28634bbf2e943f7d244a5436dcb3a34a58c53",
+      "36f12dd1dc31aacded3ce375530ae12680be72a246a0697783564a9864abf5a4",
+      "de853ce28252cee07e04d6fc2be4e8a0a17fa31d620b810822eea6d9072ec143",
+      "e9be19feed6d782622fa2e8c1783904e3b7e27a04ca1b74d7b4f9f1583b1e991",
+      "d1441772217b44da2ecff82abfffd0bfabff1dd28b51c29d6e1aae074f22ee56",
+      "08db0656874399c3180f649d1b8f012beb449ba32c42de72cf4a0a455b34242e",
+      "c2e108c5919f095f8e7485cdc399fd2898b13a3ef9ddc748ed2f42bab1ec279a",
+      "6d6a069597abec60b66e8eec374ffa9b48c02bda23dd5ad278a7f6e3ae0cdcc5"
+    ]
+  },
+  "snapshot_id": "2026-04-29",
+  "snapshot_ts": "2026-04-29T19:45:00Z",
+  "tensor": {
+    "artifact_id": "86addf57b8e8b0ea0fc53bf6b3704d0e3238aba49b2354a7ef4ab483c6668267",
+    "chart_point": {
+      "a": 0.05515026041200181,
+      "s": 0.011098555340915528,
+      "tau": 0.013606445299412857,
+      "x": 0.0
+    },
+    "eigenvalues": [
+      1027555720026.665,
+      76376.93909092566,
+      51.565162116208505,
+      0.477676080025902
+    ],
+    "eigenvectors": [
+      [
+        0.9864927682275062,
+        -0.038294377833035714,
+        0.06393953407576097,
+        0.14586738786784115
+      ],
+      [
+        0.16270494137662123,
+        0.11671133505048037,
+        -0.3884236719309875,
+        -0.8994624046651499
+      ],
+      [
+        0.006258969112648469,
+        0.2849629302206715,
+        -0.8655160935240117,
+        0.41187236561419066
+      ],
+      [
+        0.017887023008568852,
+        0.9506356469737308,
+        0.3097106373968403,
+        -0.0071583653140806095
+      ]
+    ],
+    "identified": true,
+    "matrix": [
+      [
+        999984328231.5249,
+        -38818101275.004684,
+        64813984651.71635,
+        147862300915.4314
+      ],
+      [
+        -38818101275.004684,
+        1506869762.539411,
+        -2515999011.832946,
+        -5739832396.656805
+      ],
+      [
+        64813984651.71635,
+        -2515999011.832946,
+        4200930638.383929,
+        9583723218.77955
+      ],
+      [
+        147862300915.4314,
+        -5739832396.656805,
+        9583723218.77955,
+        21863667823.198807
+      ]
+    ],
+    "probe_disagreement": 0.0
+  },
+  "thesis_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": 0.16604766090787745,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000"
+        ],
+        "contamination_score": 0.16604766090787745,
+        "minimum_capital_to_isolation": 7.908851881766667e-08,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.166048"
+        ],
+        "resolution_score": 999984328231.5249,
+        "status": "ACCEPT",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1976210.77654372",
+            "nuisance_norm=328145.17690603"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 2.0977395515886098e-17,
+          "gross_notional_downside_wing": 1.4152666309216876e-18,
+          "gross_notional_future": 2.1947303952779388e-18,
+          "gross_notional_near_atm": 1.4167556811964546e-18,
+          "gross_vega_10-16": 2.8301374541934903e-17,
+          "gross_vega_17-24": 2.843809855060599e-17,
+          "gross_vega_2026-06": 4.1249679386321153e-17,
+          "gross_vega_46-60": 2.86519931842812e-17,
+          "long_cap_ES:2026-06": 7.070246824072803e-14,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 4.413061726806281e-12,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 1.1783668389432386e-13,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 4.412686969823937e-12,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 4.410813950365911e-12,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 1.179010282546788e-13,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 4.41261577395494e-12,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 4.4208053506963e-12,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 1.1773444006441995e-13,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 4.421973237821254e-12,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 4.421688537351896e-12,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 1.1771600623698386e-13,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 4.419692578578181e-12,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 4.4182978255779454e-12,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 1.1772338263992893e-13,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 4.41899508648697e-12,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 4.4191640782670474e-12,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 1.177074562251868e-13,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 4.417790212391478e-12,
+          "nearest_expiry_gross_gamma": 1.6880634804246865e-16,
+          "nuisance_pair_a_0_neg": 2.0729136417483633e-11,
+          "nuisance_pair_a_0_pos": 2.2037281951550894e-11,
+          "nuisance_pair_s_1_neg": 2.088386734309726e-11,
+          "nuisance_pair_s_1_pos": 2.1394150435545277e-11,
+          "nuisance_pair_tau_2_neg": 2.0857134444831615e-11,
+          "nuisance_pair_tau_2_pos": 2.0681478545916308e-11,
+          "short_cap_ES:2026-06": 7.714809839929249e-14,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 173009.11478748266,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 1.1777027931556733e-13,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 176243.57914242186,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 180125.3136311027,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 1.1783118764508398e-13,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 170321.62505632456,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 6984.6911118910575,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 1.1770576665017588e-13,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 10268.69723652461,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 10184.35267206403,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 1.1773619342943978e-13,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 8103.2968513374135,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 27.31022598271861,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 1.1770923788827708e-13,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 2344.1025188322187,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 2898.61547515789,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 1.1772807288674414e-13,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 617.8416352668874,
+          "target_separation": 3.219611650500908e-18,
+          "total_gross_margin": 7.144294325767659e-19,
+          "total_gross_premium": 3.6059730850236394e-18
+        },
+        "feasible": true,
+        "objective_value": 7.908851881766667e-08,
+        "portfolio_weights": {
+          "ES:2026-06": -7.90484181878458
+        },
+        "request_id": "b627aa515b1303b586b1ebc7ec2f68cea2c5033e9e017af487165be5e8c2ae40",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": 0.35000001022382426,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000",
+          "target_separation",
+          "contamination_cone"
+        ],
+        "contamination_score": 0.35000001022382426,
+        "minimum_capital_to_isolation": 0.7886488753343825,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.350000"
+        ],
+        "resolution_score": 4200930638.383929,
+        "status": "REROUTE",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000",
+            "target_separation",
+            "contamination_cone"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1.00000000",
+            "nuisance_norm=0.35000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 0.8762021185143364,
+          "gross_notional_downside_wing": 5.08819877141959e-18,
+          "gross_notional_future": 5.105003064507588e-18,
+          "gross_notional_near_atm": 5.091693837479247e-18,
+          "gross_vega_10-16": 1.0175483620720932e-16,
+          "gross_vega_17-24": 1.0294939104149816e-16,
+          "gross_vega_2026-06": 1.0190597929784246e-16,
+          "gross_vega_46-60": 1.0363078565475031e-16,
+          "long_cap_ES:2026-06": 2.5434424368508746e-13,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 1.589178448827974e-11,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 4.241714525493417e-13,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 1.5894515116225172e-11,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 1.5890638170491223e-11,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 4.242720302029123e-13,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 1.589426286689092e-11,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 1.5900857925060392e-11,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 4.2379010192944115e-13,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 1.5899217300527016e-11,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 1.5897699716395513e-11,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 4.2379127181426183e-13,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 1.589765631957558e-11,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 1.5902077892393285e-11,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 4.2376140395472734e-13,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 1.5898940373736854e-11,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 1.5897744464745118e-11,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 4.237591000945296e-13,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 1.5897024565646213e-11,
+          "nearest_expiry_gross_gamma": 2.410122925089978e-16,
+          "nuisance_pair_a_1_neg": 7.367584298766514e-11,
+          "nuisance_pair_a_1_pos": 7.375285900734328e-11,
+          "nuisance_pair_tau_2_neg": 7.344247277735128e-11,
+          "nuisance_pair_tau_2_pos": 7.435001471397045e-11,
+          "nuisance_pair_x_0_neg": 7.305207375578978e-11,
+          "nuisance_pair_x_0_pos": 7.319891261485049e-11,
+          "short_cap_ES:2026-06": 2.5435022390233163e-13,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 299532.84928396996,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 4.2401636786422974e-13,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 300966.05344371626,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 310652.8152572249,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 4.2414087234797494e-13,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 295536.40549012396,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 29296.7949415271,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 4.2378002072945335e-13,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 30478.28039733225,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 32475.80551420811,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 4.2377956343682257e-13,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 29580.566813185706,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 51700.71064047796,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 4.2375552011300487e-13,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 44509.56688919838,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 62441.99269022717,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 4.2375542208544864e-13,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 39356.09922556105,
+          "target_separation": 0.7886488738777262,
+          "total_gross_margin": 2.543379777420995e-18,
+          "total_gross_premium": 1.2773763014255596e-17
+        },
+        "feasible": true,
+        "objective_value": 0.7886488753343825,
+        "portfolio_weights": {
+          "ES:2026-06": -2.7602479569095856e-06,
+          "SPX:2026-05-22:C:5250.0000": 3.7262973464553964e-06,
+          "SPX:2026-06-21:C:5000.0000": -1.8445324711799812e-06,
+          "SPX:2026-06-21:P:5000.0000": -3.2710306053775747e-06
+        },
+        "request_id": "5210aef5b6b618cbef3af8899cb67419342082297dc56d47d16aeb50c710e0dd",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": 0.3499973689262187,
+      "decision": {
+        "blocking_constraints": [
+          "short_cap_SPX:2026-05-06:C:4750.0000",
+          "short_cap_SPX:2026-05-06:C:5250.0000",
+          "short_cap_SPX:2026-05-06:P:4750.0000",
+          "short_cap_SPX:2026-05-06:P:5250.0000",
+          "short_cap_SPX:2026-05-22:C:4750.0000",
+          "short_cap_SPX:2026-05-22:C:5250.0000",
+          "short_cap_SPX:2026-05-22:P:4750.0000",
+          "short_cap_SPX:2026-05-22:P:5250.0000",
+          "short_cap_SPX:2026-06-21:C:4750.0000",
+          "short_cap_SPX:2026-06-21:C:5250.0000",
+          "short_cap_SPX:2026-06-21:P:4750.0000",
+          "short_cap_SPX:2026-06-21:P:5250.0000",
+          "target_separation",
+          "contamination_cone"
+        ],
+        "contamination_score": 0.3499973689262187,
+        "minimum_capital_to_isolation": 0.09007336021756343,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.349997"
+        ],
+        "resolution_score": 21863667823.198807,
+        "status": "ACCEPT",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "short_cap_SPX:2026-05-06:C:4750.0000",
+            "short_cap_SPX:2026-05-06:C:5250.0000",
+            "short_cap_SPX:2026-05-06:P:4750.0000",
+            "short_cap_SPX:2026-05-06:P:5250.0000",
+            "short_cap_SPX:2026-05-22:C:4750.0000",
+            "short_cap_SPX:2026-05-22:C:5250.0000",
+            "short_cap_SPX:2026-05-22:P:4750.0000",
+            "short_cap_SPX:2026-05-22:P:5250.0000",
+            "short_cap_SPX:2026-06-21:C:4750.0000",
+            "short_cap_SPX:2026-06-21:C:5250.0000",
+            "short_cap_SPX:2026-06-21:P:4750.0000",
+            "short_cap_SPX:2026-06-21:P:5250.0000",
+            "target_separation",
+            "contamination_cone"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=1.00000000",
+            "nuisance_norm=0.35000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 0.6583254549371617,
+          "gross_notional_downside_wing": 3.1730412869060273e-18,
+          "gross_notional_future": 3.2019681451697997e-18,
+          "gross_notional_near_atm": 3.183071012467533e-18,
+          "gross_vega_10-16": 6.342091261203306e-17,
+          "gross_vega_17-24": 6.669912232457364e-17,
+          "gross_vega_2026-06": 6.35825181797107e-17,
+          "gross_vega_46-60": 6.905298580756279e-17,
+          "long_cap_ES:2026-06": 1.5819433964935378e-13,
+          "long_cap_SPX:2026-05-06:C:4750.0000": 9.876347180238845e-12,
+          "long_cap_SPX:2026-05-06:C:5000.0000": 2.6468566597736095e-13,
+          "long_cap_SPX:2026-05-06:C:5250.0000": 9.884526985612534e-12,
+          "long_cap_SPX:2026-05-06:P:4750.0000": 9.871954690912934e-12,
+          "long_cap_SPX:2026-05-06:P:5000.0000": 2.6497925010649094e-13,
+          "long_cap_SPX:2026-05-06:P:5250.0000": 9.884768999019876e-12,
+          "long_cap_SPX:2026-05-22:C:4750.0000": 9.912559326640882e-12,
+          "long_cap_SPX:2026-05-22:C:5000.0000": 2.6340749019598013e-13,
+          "long_cap_SPX:2026-05-22:C:5250.0000": 9.910383143436598e-12,
+          "long_cap_SPX:2026-05-22:P:4750.0000": 9.907624779436515e-12,
+          "long_cap_SPX:2026-05-22:P:5000.0000": 2.634098845924365e-13,
+          "long_cap_SPX:2026-05-22:P:5250.0000": 9.903572970430817e-12,
+          "long_cap_SPX:2026-06-21:C:4750.0000": 9.915987903986452e-12,
+          "long_cap_SPX:2026-06-21:C:5000.0000": 2.6328703526652216e-13,
+          "long_cap_SPX:2026-06-21:C:5250.0000": 9.904572468861148e-12,
+          "long_cap_SPX:2026-06-21:P:4750.0000": 9.904033359521753e-12,
+          "long_cap_SPX:2026-06-21:P:5000.0000": 2.6329131164573955e-13,
+          "long_cap_SPX:2026-06-21:P:5250.0000": 9.899623182396522e-12,
+          "nearest_expiry_gross_gamma": 1.575692402423942e-16,
+          "nuisance_pair_a_1_neg": 4.632172631829214e-11,
+          "nuisance_pair_a_1_pos": 4.936780888302341e-11,
+          "nuisance_pair_s_2_neg": 4.743449171223156e-11,
+          "nuisance_pair_s_2_pos": 4.824884797038073e-11,
+          "nuisance_pair_x_0_neg": 4.686979101741074e-11,
+          "nuisance_pair_x_0_pos": 4.679212895625573e-11,
+          "short_cap_ES:2026-06": 1.5821376759930235e-13,
+          "short_cap_SPX:2026-05-06:C:4750.0000": 377310.3867406676,
+          "short_cap_SPX:2026-05-06:C:5000.0000": 2.6411101669638065e-13,
+          "short_cap_SPX:2026-05-06:C:5250.0000": 389212.6247380154,
+          "short_cap_SPX:2026-05-06:P:4750.0000": 389199.93817869195,
+          "short_cap_SPX:2026-05-06:P:5000.0000": 2.645109102451427e-13,
+          "short_cap_SPX:2026-05-06:P:5250.0000": 383025.09704406053,
+          "short_cap_SPX:2026-05-22:C:4750.0000": 58941.12207076861,
+          "short_cap_SPX:2026-05-22:C:5000.0000": 2.6339167083293934e-13,
+          "short_cap_SPX:2026-05-22:C:5250.0000": 76093.46591808634,
+          "short_cap_SPX:2026-05-22:P:4750.0000": 66427.5115660154,
+          "short_cap_SPX:2026-05-22:P:5000.0000": 2.6338084468600103e-13,
+          "short_cap_SPX:2026-05-22:P:5250.0000": 69750.8340104835,
+          "short_cap_SPX:2026-06-21:C:4750.0000": 35210.91111778986,
+          "short_cap_SPX:2026-06-21:C:5000.0000": 2.6335580132772353e-13,
+          "short_cap_SPX:2026-06-21:C:5250.0000": 38171.0880951073,
+          "short_cap_SPX:2026-06-21:P:4750.0000": 35909.58801737915,
+          "short_cap_SPX:2026-06-21:P:5000.0000": 2.6335728667524105e-13,
+          "short_cap_SPX:2026-06-21:P:5250.0000": 39009.449011436605,
+          "target_separation": 0.0900733604851599,
+          "total_gross_margin": 1.5826916324775841e-18,
+          "total_gross_premium": 8.08415381165737e-18
+        },
+        "feasible": true,
+        "objective_value": 0.09007336021756343,
+        "portfolio_weights": {
+          "ES:2026-06": 2.905093456314377e-07,
+          "SPX:2026-05-22:P:5000.0000": -5.735448334372416e-07,
+          "SPX:2026-06-21:P:4750.0000": 4.449699410052101e-07
+        },
+        "request_id": "f894e63eafd3022a7344ccabb237b778345ff1436d4fd9857e6e419f27022003",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "solver_status:infeasible"
+        ],
+        "resolution_score": 1506869762.539411,
+        "status": "KILL",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "solver_status:infeasible"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "eae0838dde5e1bb6163c6f71f7cd5ce1f50439ca5f5ed7b1a8cb2b3209cd313e",
+        "solver_name": "clarabel",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.9506356469737309,
+          "s": 0.30971063739684035,
+          "tau": -0.00715836531408061,
+          "x": 0.017887023008568856
+        }
+      ],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  }
+}

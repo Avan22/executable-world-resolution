@@ -1,0 +1,74 @@
+[
+  {
+    "artifact_id": "1a27f02c58ddd58d27a5e65d9ed0711b0d510c296db43404cb4551f91901ea47",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 5,
+    "selected_row_count": 5,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2021-01-04"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210104_quote_european.zip",
+    "source_sha256": "d2be3c003b8ed81ed7b2b3d0f3e944a97b73f5704d7562fed3ba21f702586e33",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-merged"
+  },
+  {
+    "artifact_id": "0ab5d269f7444225aa6dcb7bea2c3b8bfca3688c903876f5a2bb7866b2dd9b41",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 4,
+    "selected_row_count": 4,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2021-01-14"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210114_quote_european.zip",
+    "source_sha256": "c8c15e40e4143450a69d2ecb0bd6c56518eddea573b746499d000ba99dc8b12a",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-merged"
+  },
+  {
+    "artifact_id": "8be008e4cb1e58ed262b5e694b9a514b29d44bbf23681556ac81c8a4821311ec",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 12,
+    "selected_row_count": 12,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2021-01-04"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spxw/20210104_quote_european.zip",
+    "source_sha256": "e76b81c17defeaeffd4770135f78884200b55ed75a4cd084f723f93303954f8a",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-merged"
+  },
+  {
+    "artifact_id": "0a3da461ce3875932ff1ad9700de0b0a39a889f4bbc68b9e12dc1836c5902198",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 4,
+    "selected_row_count": 4,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2023-06-26"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spxw/20230626_quote_european.zip",
+    "source_sha256": "1ce9a41ad33863d7ff83d1c37da032f1e6debc299ad3cdc2bf610acd373293c9",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-merged"
+  }
+]

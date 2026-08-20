@@ -1,0 +1,4 @@
+Figure 6 tracks menu richness, classical rank, tensor tail strength, and partition coarsening through the study dates. The upper panel should be read as
+the usual menu diagnostic; the lower panel as executable resolution under the same menu. The result is stress coarsening without contract loss: installed
+resolution can collapse while contract counts and rank remain comparatively stable. This matters because it separates abundance of contracts from
+separability of worlds.

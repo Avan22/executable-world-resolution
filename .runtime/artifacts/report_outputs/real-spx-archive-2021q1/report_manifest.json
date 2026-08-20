@@ -1,0 +1,21 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "figure_book_path": "",
+  "figure_manifest_path": "",
+  "manifest_sha256": "9a73d7e15084a80d6a7e22cd5e67cd37c6abd403683618fe46d4b32d6cd9a602",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/real-spx-archive-2021q1/EWR_production_report.md",
+  "matched_pair_count": 0,
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/real-spx-archive-2021q1",
+  "pass_flag": false,
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/real-spx-archive-2021q1/EWR_production_report.pdf",
+  "report_hash": "58ce9f43e7bb9a5f13fbdd432d3bb8fb291831f028c9d8c23ea88f1f3c627524",
+  "study_id": "real-spx-archive-2021q1",
+  "summary_metrics": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0,
+    "max_benchmark_divergence": 0.0,
+    "max_ewr_divergence": 0.0,
+    "max_excess_divergence": 0.0,
+    "mean_contamination_improvement": 0.0
+  }
+}

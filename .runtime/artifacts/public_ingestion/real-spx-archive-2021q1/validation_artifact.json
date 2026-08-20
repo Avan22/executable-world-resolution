@@ -1,0 +1,20 @@
+{
+  "artifact_id": "c62dda71eb8bf60643e0bd4a3738f412c51c2795f22bf1c50faeca92b4a89972",
+  "failure_messages": [],
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/real-spx-archive-2021q1/study_manifest.json",
+  "outputs": {
+    "failure_count": 0.0,
+    "snapshot_count": 2.0,
+    "source_count": 2.0
+  },
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "source_artifact_ids": [
+    "0c9847b4f17a6d8aa2c4b8c8f80ce95e41da07739d927aee59bd6992c5688e8e",
+    "a5e083a39d00dd3b42975c89003a5aa44a325cb600755562682ac675ea700682"
+  ],
+  "study_id": "real-spx-archive-2021q1"
+}

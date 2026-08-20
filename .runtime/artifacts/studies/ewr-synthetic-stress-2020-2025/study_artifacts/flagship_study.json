@@ -1,0 +1,1657 @@
+{
+  "artifact_id": "992e4999fc3559c065a9e892d4000f9f22d0bdeaf2638fefdccc36f9da5e3074",
+  "benchmark_artifacts": [
+    {
+      "artifact_id": "e97413e2c6505d877f3cee78370a8e1b605ec46eb6aab958a1d14fd5e04d70bb",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-02"
+      }
+    },
+    {
+      "artifact_id": "0172c4a9ab7a3818cb67ecd121dd2f806fb0b0c933c845296e553116d7f1d9df",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0360000026169678,
+        "mean_relative_friction": 1.0107317872092496,
+        "snapshot_id": "2020-03-02"
+      }
+    },
+    {
+      "artifact_id": "c09af451a3e5b1a614f1d7b63209ef69c75e4386924471e4ad0c12032f876710",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1.0346297774236846,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 3.2894195819147713e-07,
+        "snapshot_id": "2020-03-02"
+      }
+    },
+    {
+      "artifact_id": "31698d0b826b7c94698e13f961e4345e78f6a1b7fec2463f64fa4e1e126cfd00",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-02"
+      }
+    },
+    {
+      "artifact_id": "6b52337d8713fbd9f871e4b50acd301a2b365660faa1a1d72d244f9b3f03cc3b",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-03"
+      }
+    },
+    {
+      "artifact_id": "cb2f492d3372ffedc8f8a3fa6759cbe68e2fba07744d4e11bb23b4da0d27b9d0",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0387500056862247,
+        "mean_relative_friction": 1.0107317878363018,
+        "snapshot_id": "2020-03-03"
+      }
+    },
+    {
+      "artifact_id": "25ea57083260bed0413772d0fb86a33428c414af73ced3ef5bed1c248def3e08",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 17046.290521754185,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 2.197374622858407,
+        "snapshot_id": "2020-03-03"
+      }
+    },
+    {
+      "artifact_id": "0e763c3c6ae26939fe6891cf45264649e00bd82e381113ee0c7863ebcfecabb0",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-03"
+      }
+    },
+    {
+      "artifact_id": "dffa18162e58a11859569d3e57bb30513b314c0ea896072e97348cb58bff5512",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-04"
+      }
+    },
+    {
+      "artifact_id": "d05ce9aad5aa914f3e4cde733ac59d268ad61ed43364dae83472c5960a45ee37",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0415000037975577,
+        "mean_relative_friction": 1.0160976410045,
+        "snapshot_id": "2020-03-04"
+      }
+    },
+    {
+      "artifact_id": "76e2dfe6700a6fbbf8b0b3e1cbbde8ef1d7e5205dfda314ac127cb61fe8d2b3f",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 18300.55228918052,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 2.19650758039238,
+        "snapshot_id": "2020-03-04"
+      }
+    },
+    {
+      "artifact_id": "e339658c441779af9d383f8594bfff59e8484393ce561eee59ed96899ecc4834",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-04"
+      }
+    },
+    {
+      "artifact_id": "dd473e6765142d2e621d5ffffc012dda92203391eb36ae802d16e4feb638f9b3",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-05"
+      }
+    },
+    {
+      "artifact_id": "d1314f1982a9ab620048eb064102faa47501549d52c59f35fd824fa52625568b",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.045625002711907,
+        "mean_relative_friction": 1.01609764144863,
+        "snapshot_id": "2020-03-05"
+      }
+    },
+    {
+      "artifact_id": "468e96dc9ea0ec3692bc1646a1a8465e2030bee52c4df6469daffaf256981473",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 18306.31710138421,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 2.196652039950366,
+        "snapshot_id": "2020-03-05"
+      }
+    },
+    {
+      "artifact_id": "52657af23ba125163944cbb14fb1ba5febd55245c822bd472974a09c8427b112",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-05"
+      }
+    },
+    {
+      "artifact_id": "d3f086c4fafb52faa3d60bcbeec4b1c66403a4d486d4fe070ee89887a8fc6033",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-06"
+      }
+    },
+    {
+      "artifact_id": "44a99b11af1c2898a882660902494ebb650e476e0ac8613a8614b5b7898a68f7",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.049750002912104,
+        "mean_relative_friction": 1.0193171537075352,
+        "snapshot_id": "2020-03-06"
+      }
+    },
+    {
+      "artifact_id": "13a36804342914817459e4ee59704e4d516af392f57d744098fecccd5e759c6d",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8954.135070096589,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.098398423618722,
+        "snapshot_id": "2020-03-06"
+      }
+    },
+    {
+      "artifact_id": "af7a2595042e47d8e49b3f9379ed7742e40aec6dc0cb8ef16d316e849c12303f",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-06"
+      }
+    },
+    {
+      "artifact_id": "be1070a1c7da8b62958b8ed65dc30075af997bbf53934300f8c12d547f040d01",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-09"
+      }
+    },
+    {
+      "artifact_id": "b4315b2c77056f0630e49a94ac66d613a00b853561a948336625f83f561c8585",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0690000023147164,
+        "mean_relative_friction": 1.0343415439983987,
+        "snapshot_id": "2020-03-09"
+      }
+    },
+    {
+      "artifact_id": "e76ec77958842021905717b8dc0208397def25a6a7a71cbd30a6dade52914066",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 9790.327856936714,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.1040625170364566,
+        "snapshot_id": "2020-03-09"
+      }
+    },
+    {
+      "artifact_id": "7d92473505711e948ed0ac3bdefb12f534eb350ef3a95a52476ab029701e3bde",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-09"
+      }
+    },
+    {
+      "artifact_id": "a7fef0b36ce3b1bbe0454c7ff1ae3b4ccfb6201c4ef30163861c297173dad4e4",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-10"
+      }
+    },
+    {
+      "artifact_id": "c9703770fabc18b4742a7ae2065dac445fccfd7ba0138df319f3682c76c692a7",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.077250003759719,
+        "mean_relative_friction": 1.0407805690918885,
+        "snapshot_id": "2020-03-10"
+      }
+    },
+    {
+      "artifact_id": "1e9643d41b101d8cd422ba2e5d6376dcdc80e03090f27ac51175c854b55ac67f",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 14600.04015549617,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 2.211340986986954,
+        "snapshot_id": "2020-03-10"
+      }
+    },
+    {
+      "artifact_id": "07bb47698a10146c7475f6dd1fee918a74a6bc3e94bf18f28e6bb6cadcc3d14a",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-10"
+      }
+    },
+    {
+      "artifact_id": "d77c944a2d70a9ffc9384c7186266dbef3df53380b4a23077804861334872e9a",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-11"
+      }
+    },
+    {
+      "artifact_id": "277414b0a0cf50514aa9f084a40a6e43e43adb4ecdadf89f711bbc1fc0711ca8",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.086875003338123,
+        "mean_relative_friction": 1.0482927640249826,
+        "snapshot_id": "2020-03-11"
+      }
+    },
+    {
+      "artifact_id": "b52d82273c73bb1d5008f646c8e3d34edb38adb27601339d123dec8b6b3af017",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 10533.180232067645,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.1077976539097123,
+        "snapshot_id": "2020-03-11"
+      }
+    },
+    {
+      "artifact_id": "f85131861c2612af45feb3dd773d1d5b6d78963ec37d0c2a470b96168cd27740",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2020-03-11"
+      }
+    },
+    {
+      "artifact_id": "ff350be395b13e5f6fafc011c53eeb91bdfc92fb9d0f5c8273b8e50a1eb4e8e1",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-12"
+      }
+    },
+    {
+      "artifact_id": "4f1610c9146901bd49df8624e72b889a68d6fd8eac2a00ff642037cb985cf2b2",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1102500035670053,
+        "mean_relative_friction": 1.0665366666774245,
+        "snapshot_id": "2020-03-12"
+      }
+    },
+    {
+      "artifact_id": "d9a01be61cc99ff604fe128003a33a85228b0c87442b1ec2c4b432cc05fce880",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 2268.3763002021383,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.230241337302981,
+        "snapshot_id": "2020-03-12"
+      }
+    },
+    {
+      "artifact_id": "37adb7b5a21cec20f82562c57b99a49b876b111621b829efd908ad71b20b2498",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2020-03-12"
+      }
+    },
+    {
+      "artifact_id": "f2c1246a41842f00e5a0d64f0dbb6e7b250dc3b7d3d89e254948bc470e2f7d65",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-13"
+      }
+    },
+    {
+      "artifact_id": "209f4c5887d3745049af10dae23589a65006ee71c3bffb5ab3d0844dbd4624f7",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1047500038830786,
+        "mean_relative_friction": 1.0622439837027227,
+        "snapshot_id": "2020-03-13"
+      }
+    },
+    {
+      "artifact_id": "c731cba9f2ac8fbbb17c47e19b7a22046349940036a63d27ef158961207d2f93",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 2698.6539994081622,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.223115965618201,
+        "snapshot_id": "2020-03-13"
+      }
+    },
+    {
+      "artifact_id": "4b585ddd2620b9d13d95a027e67e78ddd106e5fc519bb8fa469c89a454ac3a41",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2020-03-13"
+      }
+    },
+    {
+      "artifact_id": "5020cfbf205c50ffc33248e7dedd55c587e760337e8770142ed9ba7252483bdf",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-16"
+      }
+    },
+    {
+      "artifact_id": "44d8fa3247fe115b2d52d6072b7d8bc31c4d7822a6da813f714c44b15d98695a",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1432500025130554,
+        "mean_relative_friction": 1.0922927651973555,
+        "snapshot_id": "2020-03-16"
+      }
+    },
+    {
+      "artifact_id": "dee8e4169b4532e1e5c8289584fcf58e0b6ec973acbc91899f57c3c32cd7f5ae",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 907.7447037644183,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.2494675557281982,
+        "snapshot_id": "2020-03-16"
+      }
+    },
+    {
+      "artifact_id": "be009179094887c5added4ac6773539b22d79c45b611624aed439deb2559d49e",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2020-03-16"
+      }
+    },
+    {
+      "artifact_id": "ec503aa8cfee908e38d8421a69b7f1fcba5a2c22ceb9f82d7feb72e52fe06a39",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-17"
+      }
+    },
+    {
+      "artifact_id": "6c82d268c95068c9e0c0e71c7b1c42005fce414d81efba5bb88b0f1fff8b9089",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1363750021408656,
+        "mean_relative_friction": 1.0869269112200903,
+        "snapshot_id": "2020-03-17"
+      }
+    },
+    {
+      "artifact_id": "b88fb644ea0bfe7ca869e185cd3df548dee48e490da809eef607e5c0703c29dc",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 955.5863008108512,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.2411658234883083,
+        "snapshot_id": "2020-03-17"
+      }
+    },
+    {
+      "artifact_id": "752087e494875240616143c5499380b1539fe9672c6d00b9d3617032e52fe6ad",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2020-03-17"
+      }
+    },
+    {
+      "artifact_id": "2854b2e5b126a4361311433158a0f8d06e8c995abf3ebe4477fe89582236b152",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-18"
+      }
+    },
+    {
+      "artifact_id": "b443b236a7e295dea37b264e4a734baf0b01e08b53cd56ecb8d8025f6ce33d17",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1267500011782636,
+        "mean_relative_friction": 1.0794147153496476,
+        "snapshot_id": "2020-03-18"
+      }
+    },
+    {
+      "artifact_id": "ca7d3dae7577e5a91eefc3c95551ea979ed589bcd4b9b91845a13d9069a98736",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1068.7678484788537,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.230837180566982,
+        "snapshot_id": "2020-03-18"
+      }
+    },
+    {
+      "artifact_id": "94649dfd23033ce8426e815092e3641566d890ffe61568de60bb5bb2f4195ed4",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2020-03-18"
+      }
+    },
+    {
+      "artifact_id": "0957c1652f64a58b0b66481fd96d2251a2ad4437b4d62a476aaea0fec1bcd7d8",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-19"
+      }
+    },
+    {
+      "artifact_id": "8ffe545db28d4505788f9aab6cf15c08fa6332a083a6a39523c33ee2c001c4df",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.115750003082046,
+        "mean_relative_friction": 1.0708293495282863,
+        "snapshot_id": "2020-03-19"
+      }
+    },
+    {
+      "artifact_id": "bb06f2613791d520fcf5ae65f6bedfbbfb30d73f2d252d1de49c30224600c70d",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1257.5642456183305,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.2195703261198414,
+        "snapshot_id": "2020-03-19"
+      }
+    },
+    {
+      "artifact_id": "8532222368ea09523eeaf7d1db3c58b649c25891cd90e234f9ba41e452e9ec09",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2020-03-19"
+      }
+    },
+    {
+      "artifact_id": "cb3a5487f17c6d70e25911cb28b4ad190cdc95e569d0c9ca3febb2701a620be9",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2020-03-20"
+      }
+    },
+    {
+      "artifact_id": "6224664d1fbfae78bea2a632b83235d477161e7b10e436ac0571fcb3528d03d5",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.1006250039333292,
+        "mean_relative_friction": 1.0590244708903687,
+        "snapshot_id": "2020-03-20"
+      }
+    },
+    {
+      "artifact_id": "ceba838fdead56a36a03e9153c9f2b7202abebeefa968cbc3751fb7068fa3af1",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 1835.9441635196226,
+        "mean_partition_component_count": 4.0,
+        "median_pairwise_cost": 2.2053545240970234,
+        "snapshot_id": "2020-03-20"
+      }
+    },
+    {
+      "artifact_id": "fd2ef82d2b97370cc9b9d6382778afc3c812a6599a35a451a3bca616809c46c5",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2020-03-20"
+      }
+    },
+    {
+      "artifact_id": "006fd6b2d5664ef02903e38821a9c1dc3053f37a5cf0c889eb3d17073d5a7496",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-02"
+      }
+    },
+    {
+      "artifact_id": "6b7f8d7a2934f7855a378391af851faf1d936706648ad0c49caabde0af225427",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0340000026429703,
+        "mean_relative_friction": 1.0087805327937018,
+        "snapshot_id": "2025-04-02"
+      }
+    },
+    {
+      "artifact_id": "cb5b1b217802d394b37de7f96a6612c708231f654a499e5a8351a3ca5a76c842",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 14357.658170836423,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2283962584571,
+        "snapshot_id": "2025-04-02"
+      }
+    },
+    {
+      "artifact_id": "93edefde7391185b15e0fa7f2c5c05bdecb54876ed871cae3929ee4b75b8c39b",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-02"
+      }
+    },
+    {
+      "artifact_id": "b030108512a0521f759da4f676046397a3656cec9b88d850f0a67575309d1cd9",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-03"
+      }
+    },
+    {
+      "artifact_id": "5134d5855bc3871d0ecb028226f70511fdc0315ab0fe3b2b1b1063bea21949ed",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.035800003587542,
+        "mean_relative_friction": 1.0084293134932818,
+        "snapshot_id": "2025-04-03"
+      }
+    },
+    {
+      "artifact_id": "9ea603e513fdcee5431152e043a1cfd91d874818b260ae2e6317977f40fcc408",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 14498.914286201158,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2278092220508843,
+        "snapshot_id": "2025-04-03"
+      }
+    },
+    {
+      "artifact_id": "558afcaed1b8635ed61af72499861fa86d49c148c3912b9792e5f79bf0f932a4",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-03"
+      }
+    },
+    {
+      "artifact_id": "ff2dba131e49a816e44eb74f15356c4a7322f4ce23be3450aef7edaaf68e8a37",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-04"
+      }
+    },
+    {
+      "artifact_id": "17b902cbe28ffe987dd686f4da5d2303cfb5320b0ea873079b70ab2870fcfa4b",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0394000016926215,
+        "mean_relative_friction": 1.011239069497944,
+        "snapshot_id": "2025-04-04"
+      }
+    },
+    {
+      "artifact_id": "a6aa2a3bc81e0f44dcacce64a438de9b1c28e688f7060a92769f847248804b28",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 15434.163494998178,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.227764088643159,
+        "snapshot_id": "2025-04-04"
+      }
+    },
+    {
+      "artifact_id": "1413d2344ff97767ec304d66a27bfb125976415c2280ae6e97d6197b658fcf1d",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-04"
+      }
+    },
+    {
+      "artifact_id": "d35a1dbbcf94fbb9fef7abd2c35bcf1d135e654b38341250d6ff455aa4878697",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-07"
+      }
+    },
+    {
+      "artifact_id": "34303e607218a40758dcab5ffa60ee30f6700b2c5758a4ed3daa70f199b9e43b",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.044800003784564,
+        "mean_relative_friction": 1.0193171180637122,
+        "snapshot_id": "2025-04-07"
+      }
+    },
+    {
+      "artifact_id": "860e06799ad0fc2dda4896c01a81ff9860e0057907be7ef9d0bd5ef8feeeebc3",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 17075.813118659815,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2282607386992315,
+        "snapshot_id": "2025-04-07"
+      }
+    },
+    {
+      "artifact_id": "0f8de4dc8bcb136a3cc780612aafee5fcedf2187f63b21169acbae7081ec2063",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2025-04-07"
+      }
+    },
+    {
+      "artifact_id": "28fd53808bfcbf75d66a4fc23ac103ee505af205e339211d5d97420144169ec7",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-08"
+      }
+    },
+    {
+      "artifact_id": "265df19657bb1262115a78bf8dcb35d1b95a20d2a14bcf642ada27cebcb7d1d5",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.050200003340072,
+        "mean_relative_friction": 1.024585410659444,
+        "snapshot_id": "2025-04-08"
+      }
+    },
+    {
+      "artifact_id": "367479c80fb72a9094dcfbef8d01a1689affddf78e8597ce060e443ed108306b",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 17141.72244495027,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2287577907237393,
+        "snapshot_id": "2025-04-08"
+      }
+    },
+    {
+      "artifact_id": "725fec09e9e17aad1ec4ead804d8aa810da2ee50f8f5f5924fc0887331655c71",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-08"
+      }
+    },
+    {
+      "artifact_id": "99de6f9633b48130d1292433d637d178a7f9568e7acd7cca5d14b65dd6d8f586",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-09"
+      }
+    },
+    {
+      "artifact_id": "6405dadad450b6da6299611d3d94de5d252cb88913ea33634836812016178975",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0556000032630037,
+        "mean_relative_friction": 1.0238829714166424,
+        "snapshot_id": "2025-04-09"
+      }
+    },
+    {
+      "artifact_id": "9c0135f1a696a9e275dbe0838a2a70c615c2c4eca556d1a323978a1b42e345d7",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8751.643968106153,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6146277145908826,
+        "snapshot_id": "2025-04-09"
+      }
+    },
+    {
+      "artifact_id": "f19680ad2c5c71cc79db8bcfa0087e9cdcbfda703d781d0f5f1a4356fb8f17a3",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2025-04-09"
+      }
+    },
+    {
+      "artifact_id": "01df2ad30f4e8c5d6fccf1fa423a5e60d1f08012a8dbef62d30c68dd6751ed3c",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-10"
+      }
+    },
+    {
+      "artifact_id": "12c753b04b884236959f9636e676892eed25326171a4e47a47f6ea9dd3677bd2",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0610000023106239,
+        "mean_relative_friction": 1.0351219962186589,
+        "snapshot_id": "2025-04-10"
+      }
+    },
+    {
+      "artifact_id": "4d104ddcc8839327d99721ca7425dd03fdfa8827c02162f6744531fab69c88bb",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8980.03020681159,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6148766433413433,
+        "snapshot_id": "2025-04-10"
+      }
+    },
+    {
+      "artifact_id": "d43ba66ff579c3b66e3e8e7d9502ad61dabd30371465c2506c9112a3e3dce05f",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-10"
+      }
+    },
+    {
+      "artifact_id": "6dcc909d84bc4361ca8a9b3d2569befae99277d0764dc144292fec3faf7af415",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-11"
+      }
+    },
+    {
+      "artifact_id": "86b90eef08f2db80c29b760ae7a12c2a3dab405d34d0c7d79eea33b90bb87d42",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.059200002326108,
+        "mean_relative_friction": 1.0266927277933724,
+        "snapshot_id": "2025-04-11"
+      }
+    },
+    {
+      "artifact_id": "7ad503cb4ebe5d4adf6abf69ca956a10f1869fb80df5708d8d4b0a5d96ed2a66",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8939.110140594219,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.614040137998628,
+        "snapshot_id": "2025-04-11"
+      }
+    },
+    {
+      "artifact_id": "d782017e9a6bd36ef6b5a69b490cf3ae689ed9ca946665778569d9f75e8c2450",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-11"
+      }
+    },
+    {
+      "artifact_id": "9539c40b273e88d0e86517c84e5347e11bf72bbcb392429b1d22a48965860cce",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-14"
+      }
+    },
+    {
+      "artifact_id": "c00137510172b22aefb0a25e9639eb1ef16cf58fde5c97c7fb9ceb42037f3ceb",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0565000016955703,
+        "mean_relative_friction": 1.0307317523948702,
+        "snapshot_id": "2025-04-14"
+      }
+    },
+    {
+      "artifact_id": "0cff4ae087b2cd435fdbf1ea34723af0a649277474d895877a031cc7cf8efe44",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8873.40902572783,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6130708382214038,
+        "snapshot_id": "2025-04-14"
+      }
+    },
+    {
+      "artifact_id": "a2ad94a84cb4698016cda92e050a75990cc5d20d18353f9a7a5552aec2315c43",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-14"
+      }
+    },
+    {
+      "artifact_id": "59d3d95759658bc89738a7cfe493be70484d22d27cdb750a079428a190116062",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-15"
+      }
+    },
+    {
+      "artifact_id": "2607f0289452e97fd593872fdbe6c7897b11268fb37005f63b1a1edda1bbde1e",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.053800003098906,
+        "mean_relative_friction": 1.0280976057585844,
+        "snapshot_id": "2025-04-15"
+      }
+    },
+    {
+      "artifact_id": "8b1376e16050e40ee69435bb3ff496c6c5f1077e952aac6023112807015edab6",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8753.54596376551,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.612104593818619,
+        "snapshot_id": "2025-04-15"
+      }
+    },
+    {
+      "artifact_id": "db57bca2bd94129471e79ea1f321e520505ec585a522b6af89f4d6face069d01",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-15"
+      }
+    },
+    {
+      "artifact_id": "d0891bc5635d835888923dff9d3adef5ddb022e04af09a289bc6013f75fc54a4",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-16"
+      }
+    },
+    {
+      "artifact_id": "5f5b782529e5a864b7a6d67a2ec1924729e96e13668c910dc3278bc395551547",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.051100002554765,
+        "mean_relative_friction": 1.0203707765731496,
+        "snapshot_id": "2025-04-16"
+      }
+    },
+    {
+      "artifact_id": "1d53e0baee48381101f1f041c46262cd3956565fc6282210584b46cdc44f0c5b",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 18970.956375401925,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2222825977988008,
+        "snapshot_id": "2025-04-16"
+      }
+    },
+    {
+      "artifact_id": "7f69fd56f4d6473b75d4804339f8521a03bf59054e7a23a1f3350f1d55740c2e",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.75,
+        "snapshot_id": "2025-04-16"
+      }
+    },
+    {
+      "artifact_id": "b3b2089aef3fa7d865927583e57defa15b8b0e90375ccef7daa557385b9d3a49",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-17"
+      }
+    },
+    {
+      "artifact_id": "f6c98b3821cac1a3a094e95d6d9db6a3497058ffac8cf4a2fed145936c94de11",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0484000025620739,
+        "mean_relative_friction": 1.0228293131306598,
+        "snapshot_id": "2025-04-17"
+      }
+    },
+    {
+      "artifact_id": "129b85f74e85c7704680d8fd9881bb5ff961a4f90603eca08dd7931f70106180",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 18460.06186249353,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 1.2203622444169742,
+        "snapshot_id": "2025-04-17"
+      }
+    },
+    {
+      "artifact_id": "d5269ce197f05bb58eeede763e793b70e556abbe92d622cacf4bb41768ef6349",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2025-04-17"
+      }
+    },
+    {
+      "artifact_id": "8735804852f0fc0bc517ef4ead46fda5cead16817610b1fc92a3b3bf042995b0",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-18"
+      }
+    },
+    {
+      "artifact_id": "01e2f2f6d29489c13be042756807e41caeec2ef2b285dc26551c48cecad80327",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.0457000021342493,
+        "mean_relative_friction": 1.0201951668106797,
+        "snapshot_id": "2025-04-18"
+      }
+    },
+    {
+      "artifact_id": "3532c024f02674a730e5b8906e8a76ae1a9abfad218f0db16c7e0614df8300a8",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8412.596197387882,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6092240490717804,
+        "snapshot_id": "2025-04-18"
+      }
+    },
+    {
+      "artifact_id": "239cd651c26286cd9994bafb166912c6df557bfc06775079048ca0d7adaf730f",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2025-04-18"
+      }
+    },
+    {
+      "artifact_id": "993d4ea9497aa6b8361ea713ee20c67b60fa64d59370ce68bdea16e77842669e",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-21"
+      }
+    },
+    {
+      "artifact_id": "1c28cfcb87a0e6553ac7692f050b28adad103bbbb74a358e75defd62fffbe87c",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.043000002493836,
+        "mean_relative_friction": 1.014048824729675,
+        "snapshot_id": "2025-04-21"
+      }
+    },
+    {
+      "artifact_id": "8fb1defb5a5aab30be7bab772f265b92df57f827eff7ce57d62186af5105bffc",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8288.66029341863,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6082698828321107,
+        "snapshot_id": "2025-04-21"
+      }
+    },
+    {
+      "artifact_id": "e72a68a64912f81d65569aea96042bc7877a29f743f6f28d4aaafed3c8878f65",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2025-04-21"
+      }
+    },
+    {
+      "artifact_id": "65df735ef52e594749f9732ee7c75531be8cebfe5df5a53983259c8480a33adf",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 8.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2025-04-22"
+      }
+    },
+    {
+      "artifact_id": "8a47c1f3f4329fb5952453e47ea41807d51bf098e0ba21e69e2ca252eee81faf",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 41.0,
+        "max_relative_friction": 1.040300002477644,
+        "mean_relative_friction": 1.0119415076841731,
+        "snapshot_id": "2025-04-22"
+      }
+    },
+    {
+      "artifact_id": "5a1ad85196728fe9024753ddbaa5d4f71977818fca6b3fa81225351964c9af60",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 8171.769436959613,
+        "mean_partition_component_count": 3.0,
+        "median_pairwise_cost": 0.6073187007475292,
+        "snapshot_id": "2025-04-22"
+      }
+    },
+    {
+      "artifact_id": "3c565418a7c7c2b7bd9c6c9d584c2dc6ee35e800af66a3900e3b7c4d4c535465",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2025-04-22"
+      }
+    }
+  ],
+  "failure_artifacts": [
+    {
+      "artifact_id": "f512920eaffc2ea311ff189213c0d9649146c4b4bd05287160ccbb03a359062e",
+      "message": "benchmark stack matches EWR too closely to justify a new primitive",
+      "metric_value": 24.868125489469676,
+      "rule_id": "benchmark_equivalence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.25,
+      "triggered": false
+    },
+    {
+      "artifact_id": "1a795a5549dc6ff1bd4183cb9d3d497246fa9f66d0ba4bf306f67de0fe8d8ab9",
+      "message": "flat classical-rank dates do not show material EWR movement and thesis-label divergence",
+      "metric_value": 25.851918001246485,
+      "rule_id": "no_flat_rank_divergence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.75,
+      "triggered": false
+    },
+    {
+      "artifact_id": "47b1b6fefbea485b8f99759b96a20c17d20d2a24842438ff5b9f20810c1f1a20",
+      "message": "chart perturbations destabilize labels or partition topology",
+      "metric_value": 1.0,
+      "rule_id": "chart_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.9,
+      "triggered": false
+    },
+    {
+      "artifact_id": "d2ba0ebaf63dbca9f3a4137cca6f00e2b3535813d684ff016382b7120299a48e",
+      "message": "one-tick quote perturbations move key pairwise costs too much",
+      "metric_value": 6.064174773609043e-05,
+      "rule_id": "quote_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.2,
+      "triggered": false
+    },
+    {
+      "artifact_id": "5aba2a5de923049d42d32a884723eeed01d8f148514f03e9716aeca658f5f756",
+      "message": "contamination-constrained portfolios do not improve realized nuisance control enough",
+      "metric_value": 0.37886211041628437,
+      "rule_id": "contamination_cap_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.05,
+      "triggered": false
+    },
+    {
+      "artifact_id": "4c9f89ecf7052655b9f963417b85181aeba4d15cd81951079bc265bc4ac170ca",
+      "message": "duplicating economically collinear contracts changes materially relevant results",
+      "metric_value": 0.0,
+      "rule_id": "duplication_invariance_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 1e-06,
+      "triggered": false
+    },
+    {
+      "artifact_id": "086639d7de75b7bb9abf7fb74f5ab82521eeac03c527a6e2166838ab49432b29",
+      "message": "friendly thesis outputs were emitted where first-class failure states were required",
+      "metric_value": 0.0,
+      "rule_id": "failure_state_suppression",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+        "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+        "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+        "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+        "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+        "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+        "6bc8d0f79942ad44ff87c062f9fabe68623321ad2e1e41496d84a6b1930b95e2",
+        "fe948d5e652dfbd1a8c436d86e51cf12056a041a24544f262f37171bfc89879e",
+        "8c179ad433b0bd7f4c5acb15b4ba2688968e04dc42777b804545a4d7f735b560",
+        "c3f2d1a43499b82f6c2f8f97e63728e517e7d1b0926ad697d1998e4cfb2e748f",
+        "4cdd8f964bb1ad2af3a91480f791ec2f1e38fc0b795abb0461fa8b7cd73a98a9",
+        "812a946289fe0c126e581e32b60595b2df4c4066da67ed11ee8b2d8717e39354",
+        "d356e7e27c849cbcdec70db89ba5dfcd4b31919b11441b6c4ea3c716d26d3f47",
+        "e8a6e33c764f6ac96dca9bf6798db2204b292155ab510fb3cc577dcf6c434b01",
+        "90df8e26a775e1c5a859e5a963f975af72c150d9338171beb4df3fc04401295f",
+        "c4dd7739f52ac178d26eb4e741485902fba2a7eaa1a23f9d2063f39bdecdbec7",
+        "c3f471c3188d375cbe90474ff42435f0d8b35e951a45630770c1953a1bf17f3d",
+        "bbd93b6ddc796d30a77d52637fa3a8831bdf7535241f8fbadc82f104c6bb86fa",
+        "e3dd892010dbb4a1cba3d3581e354b9ab3ed519fccf2177c1af06f95c69ae196",
+        "f3b6cf651dd22b539b81d15ae9050fae68315124d5b437115914c96624cca7be",
+        "7b47d16ffaa8dffcdaf98a705fa985dd9b6d0458d17b25ccc130abb4c27c5905",
+        "13e7b442d3bcd442779c8af21a550fb0b2200f3136aed747d1a160632a92526a",
+        "24e714867dd845368448562cc23b2e82dadc5ca03344db48dde0fbf4286815b3",
+        "20515af688cfff75eb5667473d075d9a24c6bff89d855e215885d3e2f04ac218",
+        "115d81f20742415e18a2678e55a9920ba6767eb3398d553e1315f284141ca33a",
+        "81d590215163c0a1fc05b49cb8bd2fad75e7980dffdcefe231fe97d06eb74ac9",
+        "6c30105f2077798735ebdf3e6b5d67d3b2aa354adf813764f16f2d9a18a61660",
+        "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+        "7bf25ae61314cd3f530e5e2cc6b05ddcf6656b9dc4e183ea726b61eb59a785f7",
+        "e19ebd4f25d9fd0bba13b1d44968cd9c92824c0836de132ca96d814dca97e47a",
+        "ed9fe5cdfc77fe6174973a24b1eb11b0fbedab4afb214499940b6a58c6a61a76",
+        "0d11fe9aaaefc3cb20be92b7917c8a4fc804ff876117042554baeb7a64c6ec17",
+        "7ccf236183a130f68a7a3f5bf4459fb890a59ca87888e3027b6f5b10ba445548",
+        "d7c8a49f15168191f5895346af0e8736fd4077e96285c6a89492442fcb0fbf4c",
+        "1822f76caabad153f39d6deb77c015d0b0d5c517d73dced733b1ba5f86a3fafb",
+        "f83c2754e06973bee61be3a367101dbd52aaa6785837e3c00825fe140bfae8ef"
+      ],
+      "threshold_value": 0.0,
+      "triggered": false
+    }
+  ],
+  "matched_pairs": [
+    {
+      "artifact_id": "56bfd82707e1bc743ebf85d53f86f893436d4554f4231ee2e8663eed44f39fd5",
+      "benchmark_divergence_score": 1.122546768079842,
+      "ewr_divergence_score": 25.851918001246485,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2020-03-05",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "vol_repricing_no_spot_crash",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 16.829248296246487,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 5.551054823849304
+      },
+      "right_snapshot_id": "2020-03-06"
+    },
+    {
+      "artifact_id": "359f4c82499ec26483f0df4315aaeab1406a1853cf9a09913648cc5522f47414",
+      "benchmark_divergence_score": 0.18421001178881788,
+      "ewr_divergence_score": 25.052335501258494,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2020-03-12",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "skew_steepening_flat_atm",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 17.20638699616561,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 2.188993106004133
+      },
+      "right_snapshot_id": "2020-03-18"
+    },
+    {
+      "artifact_id": "63921204b4deb94efbfc1057e7dcf62992466c36fdb45e3e24ca25b85ca4b8df",
+      "benchmark_divergence_score": 1.3370494835067528,
+      "ewr_divergence_score": 15.757980514836502,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2020-03-04",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 0.0,
+        "max_cost_log_ratio": 15.55194896633008,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.2544256023527439
+      },
+      "right_snapshot_id": "2020-03-05"
+    },
+    {
+      "artifact_id": "5024cf12c462a849c1cad0d8821cdf940e3887584c8ebb269728c6688c1bfab5",
+      "benchmark_divergence_score": 1.368667647014892,
+      "ewr_divergence_score": 10.272035408056903,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2020-03-04",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 2.0,
+        "max_cost_log_ratio": 1.2772993299164082,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 5.805480426202047
+      },
+      "right_snapshot_id": "2020-03-06"
+    },
+    {
+      "artifact_id": "c378d2b47adb7fc862384efe84c3509dab43118ef586c6c7414fd80df617a712",
+      "benchmark_divergence_score": 1.0367681688962702,
+      "ewr_divergence_score": 1.7676186589581124,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2025-04-02",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 1.0,
+        "max_cost_log_ratio": 1.4415400896192019,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.24865140829320392
+      },
+      "right_snapshot_id": "2025-04-07"
+    },
+    {
+      "artifact_id": "46b3c20728f9130bf915b2e1bd5e2df937422373b452cd51ccbc06862d3164c6",
+      "benchmark_divergence_score": 1.2924456045622739,
+      "ewr_divergence_score": 0.7784770531497797,
+      "global_span_rank_left": 8.0,
+      "global_span_rank_right": 8.0,
+      "greek_rank_left": 5.0,
+      "greek_rank_right": 5.0,
+      "jacobian_rank_left": 4.0,
+      "jacobian_rank_right": 4.0,
+      "left_snapshot_id": "2025-04-03",
+      "menu_jaccard": 1.0,
+      "outputs": {
+        "benchmark_divergent_thesis_id": "term_steepening_flat_spot_vol",
+        "divergent_thesis_id": "downside_no_vol_shift",
+        "label_flip_count": 0.0,
+        "max_cost_log_ratio": 0.6932498863667883,
+        "menu_jaccard": 1.0,
+        "partition_topology_distance": 0.0,
+        "tail_eigen_log_ratio": 0.09694199514834027
+      },
+      "right_snapshot_id": "2025-04-04"
+    }
+  ],
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2020-03-02",
+    "2020-03-03",
+    "2020-03-04",
+    "2020-03-05",
+    "2020-03-06",
+    "2020-03-09",
+    "2020-03-10",
+    "2020-03-11",
+    "2020-03-12",
+    "2020-03-13",
+    "2020-03-16",
+    "2020-03-17",
+    "2020-03-18",
+    "2020-03-19",
+    "2020-03-20",
+    "2025-04-02",
+    "2025-04-03",
+    "2025-04-04",
+    "2025-04-07",
+    "2025-04-08",
+    "2025-04-09",
+    "2025-04-10",
+    "2025-04-11",
+    "2025-04-14",
+    "2025-04-15",
+    "2025-04-16",
+    "2025-04-17",
+    "2025-04-18",
+    "2025-04-21",
+    "2025-04-22"
+  ],
+  "summary_metrics": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 6.0,
+    "max_benchmark_divergence": 1.368667647014892,
+    "max_ewr_divergence": 25.851918001246485,
+    "max_excess_divergence": 24.868125489469676,
+    "mean_contamination_improvement": 0.37886211041628437
+  }
+}

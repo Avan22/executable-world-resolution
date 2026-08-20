@@ -1,0 +1,3 @@
+Appendix Figure A6 shows the public-source lineage and validation surface for the study package. Source hashes are abbreviated for display but remain exact
+in the persisted artifacts. The result is a transparent path from source files to validated study package. This matters because reproducibility and
+auditability are part of the empirical claim.

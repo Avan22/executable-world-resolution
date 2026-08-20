@@ -1,0 +1,20 @@
+solver_config_version: ewr-solvers-v1
+lp_solver_order:
+  - highs
+  - gurobi
+  - mosek
+socp_solver_order:
+  - clarabel
+  - mosek
+  - gurobi
+tolerances:
+  primal_feasibility: 1.0e-7
+  dual_feasibility: 1.0e-7
+  relative_gap: 1.0e-7
+instability_thresholds:
+  tensor_disagreement: 0.15
+  key_cost_cv_under_one_tick_perturbation: 0.20
+warm_start:
+  enabled: true
+  cache_neighboring_dates: true
+

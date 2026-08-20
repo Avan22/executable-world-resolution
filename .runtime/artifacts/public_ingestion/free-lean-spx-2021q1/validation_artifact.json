@@ -1,0 +1,20 @@
+{
+  "artifact_id": "acc6ca2bd1d35a2fdcfc09fd2bad9e7a8d900dcae949edbeee775f15cb10586e",
+  "failure_messages": [],
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/free-lean-spx-2021q1/study_manifest.json",
+  "outputs": {
+    "failure_count": 0.0,
+    "snapshot_count": 2.0,
+    "source_count": 2.0
+  },
+  "pass_flag": true,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "source_artifact_ids": [
+    "3160835f4cca116b52acc1b85c535742418dd1dee3ef62197e0557a62642894c",
+    "a463655e0e933bb231625b4af8f3f6775c0efc9aec84c53a86d7f24af9a74dfc"
+  ],
+  "study_id": "free-lean-spx-2021q1"
+}

@@ -1,0 +1,21 @@
+{
+  "artifact_id": "6b1532e979a2ce97c59c6a14ad39db8dc73313bb1b71e1fba1cc67dbfd003bb6",
+  "failure_appendix_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-merged/exports/failure_appendix.md",
+  "flagship_artifact_id": "247a09cae20c0ba0b15309b798247e5a5c9c5f90a139a031c7fb7857bc2115d0",
+  "outputs": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0
+  },
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14",
+    "2023-06-26"
+  ],
+  "snapshot_memo_paths": {
+    "2021-01-04": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-merged/exports/memos/2021-01-04.md",
+    "2021-01-14": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-merged/exports/memos/2021-01-14.md",
+    "2023-06-26": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-merged/exports/memos/2023-06-26.md"
+  },
+  "study_id": "free-lean-merged",
+  "summary_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-merged/exports/study_summary.md"
+}

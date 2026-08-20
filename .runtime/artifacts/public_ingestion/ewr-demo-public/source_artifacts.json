@@ -1,0 +1,152 @@
+[
+  {
+    "artifact_id": "d3f1ee6ad11f0621600d41671c1d5c5b763da9c2bdb9e0c90c5b658fa30e8627",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-04-01"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-04-01.csv",
+    "source_sha256": "1b1f17ac1cb08812a5fcd6add50d0166b4166ed45799a9fa1cb3485eb5a27143",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "f0c92dbfb2f3f14b7b2332d218bb7256987670ac50265c345497fce6a974e1ed",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-04-08"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-04-08.csv",
+    "source_sha256": "cfc59ca073415c90a4428ae90dae02930c6602e64e3dec9f3b124bd180f22ffc",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "f33de7153eaa4c1a47e3293c358a6c8fbfa4223ec146a47875aa2c9aed20fa72",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-04-15"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-04-15.csv",
+    "source_sha256": "d83750c3721f4474aa66ad2529b37717ed494d62768e4965ad6545d7bb3960bb",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "4976fdc7339e8218e8e6196f73d7b8507ab34845fa6cd75315a2441b075a767a",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-04-22"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-04-22.csv",
+    "source_sha256": "4eb4d030bc75c99a21bf8bf191811c413f1605d401d0b0788ee46fd05ccd0c00",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "9e3568351a7abda01ae7858237b7067d196adeda8396e8e7b2201854a88d5750",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-04-29"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-04-29.csv",
+    "source_sha256": "ba37525efe0e2328363331810855fa5682b626686d50bb980d45d3b5a33e4367",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "86efee5039d3ab696d0c27b137d96420e54c40ba9436aab384fc88f2fb850aa6",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-05-06"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-05-06.csv",
+    "source_sha256": "6fb0b6341e9580c799218298ab6a407c0857f1950d71b577141f70f52adbdae8",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "fbc701498d43449995fa6772e10eaf1740edaf4216fb9e130d27d8b1196566ba",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 18,
+    "selected_row_count": 18,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2026-05-13"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/spx_2026-05-13.csv",
+    "source_sha256": "3f7ce70a3c570a745cc2f9662c0bc5066d4f599c33f4faf1a4d549e6fe2ea830",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-demo-public"
+  },
+  {
+    "artifact_id": "dd6014c62cb1c02ab6639990cf8a594a7c03a2ef600f082609022082c9fec4dd",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 7.0
+    },
+    "raw_row_count": 7,
+    "selected_row_count": 7,
+    "selector": "exact_snapshot_ts",
+    "snapshot_ids": [
+      "2026-04-01",
+      "2026-04-08",
+      "2026-04-15",
+      "2026-04-22",
+      "2026-04-29",
+      "2026-05-06",
+      "2026-05-13"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-demo-public/es_sidecar.csv",
+    "source_sha256": "068b40f062c79164c86af75a191b28f0078bd36402476a66373659c511fb3318",
+    "source_type": "future_sidecar_csv",
+    "study_id": "ewr-demo-public"
+  }
+]

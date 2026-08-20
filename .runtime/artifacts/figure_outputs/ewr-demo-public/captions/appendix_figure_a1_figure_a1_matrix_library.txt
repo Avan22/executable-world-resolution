@@ -1,0 +1,3 @@
+Appendix Figure A1 shows the full pairwise capital-separation matrix library across snapshots. All heatmaps use the same ordering and color normalization.
+The result is a library view of how separability deforms through time. This matters because the flagship pair is not isolated from the broader matrix
+behavior.

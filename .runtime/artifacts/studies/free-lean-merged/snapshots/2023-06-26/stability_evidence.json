@@ -1,0 +1,7 @@
+{
+  "chart_label_agreement": 1.0,
+  "chart_partition_edit_distance": 0.0,
+  "duplication_cost_rel_error": 0.0,
+  "quote_pairwise_cv": Infinity,
+  "snapshot_id": "2023-06-26"
+}

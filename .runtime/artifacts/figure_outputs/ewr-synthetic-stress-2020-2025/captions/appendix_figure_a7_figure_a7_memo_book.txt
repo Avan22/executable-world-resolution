@@ -1,0 +1,3 @@
+Appendix Figure A7 presents reduced memo pages for all snapshots in the study. The reader should scan the headlines and state summaries first, then the key
+findings lines. The result is a compact archive of how the system would communicate changing market states to an institutional user. This matters because
+memo output is the primary artifact.

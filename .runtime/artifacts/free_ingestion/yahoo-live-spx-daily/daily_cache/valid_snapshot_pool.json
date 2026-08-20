@@ -1,0 +1,13 @@
+{
+  "artifact_id": "16d25473f49e5f86cadfa848fd5721b41583377d855041ea69ac6333fc432777",
+  "as_of_event_ts": "2026-04-23T20:28:42.893919Z",
+  "cache_id": "yahoo-live-spx-daily",
+  "invalid_snapshot_ids": [],
+  "outputs": {
+    "invalid_snapshot_count": 0.0,
+    "valid_snapshot_count": 1.0
+  },
+  "valid_snapshot_ids": [
+    "2026-04-23"
+  ]
+}

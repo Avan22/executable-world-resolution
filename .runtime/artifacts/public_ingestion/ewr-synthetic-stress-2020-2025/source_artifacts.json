@@ -1,0 +1,589 @@
+[
+  {
+    "artifact_id": "6e434f242531f7fd29eed4d7966e99ae1c94fd193dfa481605f991339e152220",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-02"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-02.csv",
+    "source_sha256": "f497104c1d7909a748746dc8c8a427c7aa8dbf2bacab51916a4ef4bad8975923",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "593ac1cb047158def950e6bb26b4d6cf5ba3e258c794b783438fda94c21dcfd8",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-03"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-03.csv",
+    "source_sha256": "743b0496b8758ab7ee9114e5a7cb32db9b45cbcfc06e731938137ed940621936",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "0884c3322fb22b69c3e5bb94895263fd241ecb751ed6ca846a8400d0a64697f5",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-04"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-04.csv",
+    "source_sha256": "eccf9b4d621c438a4d813ba735787d300d53c99e460e8b739db7806171f645a6",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "f4c74ecfc551d2824dc4596210870a1dce29c0b45f85cc46b142ef1a1f3f2aa7",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-05"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-05.csv",
+    "source_sha256": "9975798ebd7b56aa76e0d4421ba5d9e2f6473ada464f9068948f5f75def21a7d",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "e2cae585aabce6b12907e182a2a30ed5e05b19fa7e9ba203b0c0c63b9e4ffbd6",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-06"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-06.csv",
+    "source_sha256": "e7e8f2ff01b3cfe4b2eff2edb9e1253f41f88415755a3e8c39715569929b3f19",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "e326350eecf9035ec228678e76c859a7a3b4227d9aa3fd37d8bd4ec8ae5fe03d",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-09"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-09.csv",
+    "source_sha256": "417f6672e0d9cd1935bd4a3d51fe61dbc64e40b6073f9d882ff48d227ec5bf93",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "46c8441e8063295429e25094c0bb24f398d2812747574087b57d32fc92db3e9a",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-10"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-10.csv",
+    "source_sha256": "1b5868b3a42d596230815fb4e1675e572f77b336ba7d311a7c064744c93889a7",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "517daa31ed00b3b0b307be0b1e821d4eb62518f1dbfb8f42d27b152e23db775d",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-11"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-11.csv",
+    "source_sha256": "c8a5a5da9925a4ff680664e85928d97a3afcf2c3df8b9e5819fd7a3251ec59f8",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "715a281c945dd4dad98beb499f9b1b057ff5696594acf2aac648b9f97e5d99c5",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-12"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-12.csv",
+    "source_sha256": "28dab65891a784bd386730df78eb93aca8a8f36b21e12b7f1058f69e249b9b90",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "a87ead12ea0b36af710463d8585a8febd445c73c8d19d77ca27e8c5fac96eccb",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-13"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-13.csv",
+    "source_sha256": "dc90f3f112025012cf652499ec6b6a24c838479688cbf072220bb7e4496ef3eb",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "7702fa2cdbf648a32c5b15a4f41258e3e586a13b6651aca5b13a36dfd86eafb9",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-16"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-16.csv",
+    "source_sha256": "795d23b8c0b0bea7ed7f0e8c7709a03ff962d384d5f5887bbb2066092087b46e",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "f1c525412256cedcdde565b14e795f7690d928ec082ccebef6ff35ec9e8144be",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-17"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-17.csv",
+    "source_sha256": "27438dcc28bb16ac3b16a83f25f23b363403f061536ecc2744468f06cfa0802b",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "13ae924fa5f4a6ebe21b9c5397613e81dc50755343a7e3406bb5521db816155d",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-18"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-18.csv",
+    "source_sha256": "3d569c98c90993cb5e1ef9f9b39274ca0813d964f641bcbebb2b84a15892f570",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "8af36731ed23820d211da63c20c9ec070991ab16c6b72abd3c65a4dc732e1e20",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-19"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-19.csv",
+    "source_sha256": "865e07b1ce57c3294926208abf17057e1ac994d2d4fe816783c42fae8eb2992b",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "bc7882b072a83705f35bcc750030156b92871c5bfecc312537ec108209f79762",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2020-03-20"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2020-03-20.csv",
+    "source_sha256": "451f74b473bf720295acbb1859b05bd2fd7b2086fc366193e9de6e9f72a50ed0",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "b4531740ceaa4649377ed2c0c24ff2d70d8f05f39b38140e4ed1d67d056a9274",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-02"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-02.csv",
+    "source_sha256": "ca575b77086c568986a411cd4d4c3741a1c5b63af9954b146d897c05e55dbd94",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "023f871221d9963bb4631b9c568d4adb6a695e303251b5a0a70bc75c92e5ab7c",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-03"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-03.csv",
+    "source_sha256": "0e91427a08edf576ccfdc83b8a693995f973d119486b12a8ae84575155fa7a96",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "a8094289b678a7767dedc10d062124949323f1a48db2d021ea743e8336e88be6",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-04"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-04.csv",
+    "source_sha256": "b9aaf171f1b45372278a246082a89f89ef1af2240e9627e73cc75dcf68f53a15",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "f5c407b25e1a1fcc7eb841b66fbe6bf3fa3750506c09b97d8de0337d127d1323",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-07"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-07.csv",
+    "source_sha256": "6ce350a30b8c0d1ecdd9c7e0c34b3867dc0b9bbdb85771339e19dd33eff9e44c",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "307299c1bd11f98a1c46d54647ae5a6df4fc7a0dbc8bdc3ba0ee574660d57817",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-08"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-08.csv",
+    "source_sha256": "9dc24b93e15f039a05dc65634c34967a78deba046bb9777594903a2fc85e639d",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "f3cf31e5cb7355b99ad3ef5f34c60de8b126fa36c1edbd8847c9b9f1b534eee9",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-09"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-09.csv",
+    "source_sha256": "85512ce69b1850aadfb66748f5ef216b27762ebb46150bed6f1d67ae8d053505",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "b12f1f0ea482b6f01a38ed8c6a8a343280bbb206f4f0f1e27ca780838ac80888",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-10"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-10.csv",
+    "source_sha256": "902c7a08b266e90a669bd4b8cd2e5e74686d5a0966605ef61cf4834393ede59f",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "0ecea51373cc422970e444b2471b160dfe0f4296f1d59372c080225b8b45e9af",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-11"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-11.csv",
+    "source_sha256": "f9fcf095c85c3dcdd6be62e5379ff67f5172b45c1079961b9d1fde2ba360e240",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "03b932ce1b022da898b1c50e9fb627edceee1021ca6fe335f38522fa588a0844",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-14"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-14.csv",
+    "source_sha256": "74321f8c74de36e97337d80168d8324a3e5086af6c0d60f208bc277c436fd179",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "e451b54ff296735ba89c51067d0bcc0d7fd29dbd0aa0ab0f662d59bcf258975a",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-15"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-15.csv",
+    "source_sha256": "5da90ec1c393b0c086b681b2c0034726768a0b31a85ea6c7c2a5bbc15bf87dbb",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "edfd58ace0fc893beaccd8c03d2ea850808cdaf8227767cb13a2f8f693f2abb2",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-16"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-16.csv",
+    "source_sha256": "41a060c4c23660574b4d20ee0275ae9984875166d7f6cb75d60b431c61a3dad7",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "2ccebc0ae6cf82c1be22294c21b0ecd7abdce475b816dd3a1970f289ec873d68",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-17"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-17.csv",
+    "source_sha256": "7994728ba4e12cc7a64697cc543bb6a1621445b46c1f1b5aa0f38a28bf5d2708",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "4cdc4f83035cba2d8444b8b57ec930ced6aab02c2c67e7061ac0f6a21a9ffc25",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-18"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-18.csv",
+    "source_sha256": "8df9a4fc154553ae4004f67d1b5eea438c0a3951862f6ebc1d9c65b85d4c443a",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "c9acf47564251f451f34e9f13f61ce6fd42aa38b2a5a475f4c28bbd495180a14",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-21"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-21.csv",
+    "source_sha256": "c721a172cfde88173fda044c32434492efb776278e72db779227b88d2ca4cbdf",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "26b42ea883c89129b82404130e6c6b8de7680f943619aa1af06bd6671b129b94",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 40,
+    "selected_row_count": 40,
+    "selector": "1545",
+    "snapshot_ids": [
+      "2025-04-22"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/spx_2025-04-22.csv",
+    "source_sha256": "9a59d97840a1c637aa59bebd84a3d6fe2124669c8d243c2f039647256d0d1b19",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  },
+  {
+    "artifact_id": "e8e66cb9fffffbf0d11cdd0f941bd291872680ca08b93a0311c96084341552f1",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 30.0
+    },
+    "raw_row_count": 30,
+    "selected_row_count": 30,
+    "selector": "exact_snapshot_ts",
+    "snapshot_ids": [
+      "2020-03-02",
+      "2020-03-03",
+      "2020-03-04",
+      "2020-03-05",
+      "2020-03-06",
+      "2020-03-09",
+      "2020-03-10",
+      "2020-03-11",
+      "2020-03-12",
+      "2020-03-13",
+      "2020-03-16",
+      "2020-03-17",
+      "2020-03-18",
+      "2020-03-19",
+      "2020-03-20",
+      "2025-04-02",
+      "2025-04-03",
+      "2025-04-04",
+      "2025-04-07",
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-10",
+      "2025-04-11",
+      "2025-04-14",
+      "2025-04-15",
+      "2025-04-16",
+      "2025-04-17",
+      "2025-04-18",
+      "2025-04-21",
+      "2025-04-22"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/demo_inputs/ewr-synthetic-stress-2020-2025/es_sidecar.csv",
+    "source_sha256": "13338ea25317dabcf5b40b14e5206351dd5a23284419591172582c62e8a64274",
+    "source_type": "future_sidecar_csv",
+    "study_id": "ewr-synthetic-stress-2020-2025"
+  }
+]

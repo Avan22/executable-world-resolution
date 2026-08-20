@@ -1,0 +1,63 @@
+{
+  "artifact_id": "afe380e028ad2885cdfcc15c822b9f77c30e91adb6772cd28c68ed6a1269f33f",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 1 accept, 0 reroute, 3 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: term_steepening_flat_spot_vol",
+    "Killed theses: downside_no_vol_shift, skew_steepening_flat_atm, vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2025-04-18T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 300566120005.1803,
+      "status": "KILL",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:user_limit"
+      ],
+      "resolution_score": 23150794.895737626,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:user_limit"
+      ],
+      "resolution_score": 570715044078.8668,
+      "status": "KILL",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.34999990606057574,
+      "minimum_capital_to_isolation": 0.19299734714120034,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 76062918.56163791,
+      "status": "ACCEPT",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

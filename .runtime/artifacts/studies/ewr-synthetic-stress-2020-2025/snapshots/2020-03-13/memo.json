@@ -1,0 +1,66 @@
+{
+  "artifact_id": "fb520875a8af5612c538ac9fddab7dc75a1052fd3c3b3b38fc742c42aaf7249d",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 1 accept, 1 reroute, 2 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: downside_no_vol_shift",
+    "Budget-rerouted theses: term_steepening_flat_spot_vol",
+    "Killed theses: skew_steepening_flat_atm, vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2020-03-13T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": 0.03711163544230146,
+      "minimum_capital_to_isolation": 8.54845555722645e-09,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.037112"
+      ],
+      "resolution_score": 90287937507.5377,
+      "status": "ACCEPT",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 55623542.34075776,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 40594192.15817819,
+      "status": "KILL",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3499993571050029,
+      "minimum_capital_to_isolation": 0.2683743822712835,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.349999"
+      ],
+      "resolution_score": 28142034.959187847,
+      "status": "REROUTE",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

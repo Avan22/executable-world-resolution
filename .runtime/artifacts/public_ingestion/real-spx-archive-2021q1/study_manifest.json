@@ -1,0 +1,11 @@
+{
+  "code_commit": "real-local-archive",
+  "horizon_trading_days": 5,
+  "market": "SPX",
+  "primary_budget": 0.25,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "study_id": "real-spx-archive-2021q1"
+}

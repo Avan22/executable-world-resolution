@@ -1,0 +1,15 @@
+{
+  "artifact_id": "69f5bc24dc23755df54666d04252ef45dd9f60e898899409351d657f87a68f96",
+  "cache_id": "yahoo-live-spx-daily",
+  "canonical_csv_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23/canonical_chain.csv",
+  "outputs": {
+    "expiration_count": 51.0,
+    "option_quote_count": 19145.0,
+    "price_hint": 7108.39990234375
+  },
+  "raw_payload_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23/raw_payload.json",
+  "snapshot_id": "2026-04-23",
+  "snapshot_input_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23/snapshot_input.json",
+  "snapshot_ts": "2026-04-23T20:28:24Z",
+  "source_artifact_id": "df127da9122f2ea92576cccb048856ed0782afe97efdae65c63d8892be097584"
+}

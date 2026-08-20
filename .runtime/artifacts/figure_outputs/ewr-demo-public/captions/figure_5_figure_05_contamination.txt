@@ -1,0 +1,4 @@
+Figure 5 contrasts solve-time contamination control against no-cone or post-hoc alternatives. Lower nuisance ratios and positive improvement bars indicate
+cleaner realized expression for similar or slightly higher capital costs. The result is that putting the contamination cap inside the feasible set changes
+actual realized outcomes, not just tidy portfolio summaries. This matters because the implementation choice is central to whether EWR is operationally
+real.

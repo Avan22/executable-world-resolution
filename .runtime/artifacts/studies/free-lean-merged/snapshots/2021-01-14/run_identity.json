@@ -1,0 +1,12 @@
+{
+  "chart_version": "ewr-spx-v1",
+  "code_commit": "free-lean-ingestion",
+  "constraint_hash": "e5f61ce2182be69b3b003624188839d0dbc7ae882fef4380a56994715b1d1d27",
+  "horizon_trading_days": 5,
+  "market": "SPX",
+  "menu_manifest_hash": "722070c6294e87955d6aa0ab0758f56cbfe57534fad0668788e6401329336041",
+  "payoff_engine_version": "ewr-payoff-v1",
+  "quote_snapshot_hash": "4ae345780704b60460ac884762bbd69a9e951586f9b38a5ba8dd14fb5500812d",
+  "solver_config_version": "ewr-solvers-v1",
+  "timestamp": "2021-01-14T20:59:00Z"
+}

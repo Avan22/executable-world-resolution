@@ -1,0 +1,53 @@
+{
+  "artifact_id": "79e9c3f5ef0d12e4a08cd7aa4978f7129905537c7f76f707b0f3f22f1746ed54",
+  "budgets": [
+    250000,
+    500000
+  ],
+  "components_by_budget": {
+    "250000": [
+      [
+        "1d3e45f0f67d57ccf66f73f04cef2cdb6a10a58a6d5c31868908a9444ce686ab"
+      ],
+      [
+        "593c6c1a94356e6a9119200510dbb41542592f1c203dec229fd5810d89d4ff74"
+      ],
+      [
+        "8ba0f9cec0adeea24b17d62b5906015384e4b3a16fbc6041914d67a636af7b26"
+      ],
+      [
+        "16122ea6567d18610e5b620b959ab2b7f09da8cb539cf398be6c12c8a4d3e136",
+        "953a1bd4d8c70501b1f705978d0408053d80cf72040462a26d08c4d4f5cf1ad2",
+        "beba832ff9c9d435b827ec4d7db42f8ccf2bbcd584a8d6fcefde24eac49abe30",
+        "c438500a1187fe8c3ede38452fbbb9b2cd84b30a51fdb7819c746d16e12a8ef6",
+        "eaab80ed6299591f812c73c28a287310304f712b652966336b5de583448ce53d",
+        "eed4e7eecb48233e0dfb0275420ef0c92a831575dc907dc1526a2e21d749c933"
+      ]
+    ],
+    "500000": [
+      [
+        "1d3e45f0f67d57ccf66f73f04cef2cdb6a10a58a6d5c31868908a9444ce686ab"
+      ],
+      [
+        "593c6c1a94356e6a9119200510dbb41542592f1c203dec229fd5810d89d4ff74"
+      ],
+      [
+        "8ba0f9cec0adeea24b17d62b5906015384e4b3a16fbc6041914d67a636af7b26"
+      ],
+      [
+        "16122ea6567d18610e5b620b959ab2b7f09da8cb539cf398be6c12c8a4d3e136",
+        "953a1bd4d8c70501b1f705978d0408053d80cf72040462a26d08c4d4f5cf1ad2",
+        "beba832ff9c9d435b827ec4d7db42f8ccf2bbcd584a8d6fcefde24eac49abe30",
+        "c438500a1187fe8c3ede38452fbbb9b2cd84b30a51fdb7819c746d16e12a8ef6",
+        "eaab80ed6299591f812c73c28a287310304f712b652966336b5de583448ce53d",
+        "eed4e7eecb48233e0dfb0275420ef0c92a831575dc907dc1526a2e21d749c933"
+      ]
+    ]
+  },
+  "topology_summary": {
+    "budget_count": 2.0,
+    "max_component_count": 4.0,
+    "mean_component_count": 4.0,
+    "min_component_count": 4.0
+  }
+}

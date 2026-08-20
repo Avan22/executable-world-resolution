@@ -1,0 +1,63 @@
+{
+  "artifact_id": "3b54544523498aec086cd96e9d7f2ab50b3c6a4c964931fbefa0f9c3695d96f3",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 1 accept, 0 reroute, 3 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: term_steepening_flat_spot_vol",
+    "Killed theses: downside_no_vol_shift, skew_steepening_flat_atm, vol_repricing_no_spot_crash"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2025-04-21T19:45:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 301509829347.63965,
+      "status": "KILL",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:user_limit"
+      ],
+      "resolution_score": 26828897.83092774,
+      "status": "KILL",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_exception:Solver 'CLARABEL' failed. Try another solver, or solve with verbose=True for more information."
+      ],
+      "resolution_score": 563679255490.1298,
+      "status": "KILL",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.35000000697649725,
+      "minimum_capital_to_isolation": 0.19826415304739442,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 493497536.66482335,
+      "status": "ACCEPT",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

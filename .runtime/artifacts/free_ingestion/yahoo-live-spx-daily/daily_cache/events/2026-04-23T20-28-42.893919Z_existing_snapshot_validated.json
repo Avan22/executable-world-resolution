@@ -1,0 +1,25 @@
+{
+  "artifact_id": "9d60bec6e061b2fa22bf57b55c3de1cb2b95f0affd9fe3e877a9990bed5aa4e6",
+  "audit_artifact_id": "a478e42e64653b05f876a39833d5896a6f2580e39ad3877411507628c1430449",
+  "cache_artifact_id": "69f5bc24dc23755df54666d04252ef45dd9f60e898899409351d657f87a68f96",
+  "cache_id": "yahoo-live-spx-daily",
+  "event_ts": "2026-04-23T20:28:42.893919Z",
+  "fit_status": "SUCCESS",
+  "menu_instrument_count": 16973,
+  "message": "Yahoo daily cache snapshot passed quality gates.",
+  "outputs": {
+    "menu_instrument_count": 16973.0,
+    "raw_quote_count": 19145.0,
+    "root_count_total": 19145.0
+  },
+  "raw_quote_count": 19145,
+  "root_counts": {
+    "SPX": 6158,
+    "SPXW": 12987
+  },
+  "snapshot_id": "2026-04-23",
+  "snapshot_ts": "2026-04-23T20:28:24Z",
+  "status": "existing_snapshot_validated",
+  "under_resolved": false,
+  "valid_for_matched_pair_pool": true
+}

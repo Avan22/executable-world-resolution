@@ -1,0 +1,19 @@
+{
+  "artifact_id": "0a2272fa7105ccfc5dccc95c6ead69e9680a93f1246842acfeebb06db9829baf",
+  "failure_appendix_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/real-spx-archive-2021q1/exports/failure_appendix.md",
+  "flagship_artifact_id": "a5e2e20b7d0393f57fbab237fdd1eee3a12fcfc65b52f6bca2761ab7727e315c",
+  "outputs": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0
+  },
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "snapshot_memo_paths": {
+    "2021-01-04": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/real-spx-archive-2021q1/exports/memos/2021-01-04.md",
+    "2021-01-14": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/real-spx-archive-2021q1/exports/memos/2021-01-14.md"
+  },
+  "study_id": "real-spx-archive-2021q1",
+  "summary_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/real-spx-archive-2021q1/exports/study_summary.md"
+}

@@ -1,0 +1,2808 @@
+{
+  "artifact_id": "8ca81003bd4a4cb82679cc66fe163facf7b511d1cd1e77c6af16762482d6ff48",
+  "benchmark_artifact_ids": [
+    "01df2ad30f4e8c5d6fccf1fa423a5e60d1f08012a8dbef62d30c68dd6751ed3c",
+    "12c753b04b884236959f9636e676892eed25326171a4e47a47f6ea9dd3677bd2",
+    "4d104ddcc8839327d99721ca7425dd03fdfa8827c02162f6744531fab69c88bb",
+    "d43ba66ff579c3b66e3e8e7d9502ad61dabd30371465c2506c9112a3e3dce05f"
+  ],
+  "jacobian_cube": {
+    "artifact_id": "e72d89b96c293bcd9cbb8072fe54d77f7ba4fc0294d592cc6d170032bcc73e17",
+    "center_world_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+    "records": [
+      {
+        "derivatives": {
+          "a": -622.9093311927281,
+          "s": -76934.47511298186,
+          "tau": -3149.8613044135273,
+          "x": 271600.1009816914,
+          "xx": 271614.9730582436
+        },
+        "instrument_id": "ES:2025-06",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 438249.1665485203,
+          "s": -75796.85469137551,
+          "tau": -208986.12720656488,
+          "x": 403149.76746390807,
+          "xx": 7892830.452046784
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:C:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 496332.8892320185,
+          "s": -93275.11397590116,
+          "tau": -234943.96616709232,
+          "x": 351765.2073555666,
+          "xx": 6562992.690177423
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:C:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 525556.7021390656,
+          "s": -99728.22361020138,
+          "tau": -247574.91371164285,
+          "x": 296864.59354200267,
+          "xx": 5502846.803039599
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:C:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 523634.8698095045,
+          "s": -91402.53977706726,
+          "tau": -245910.63132907823,
+          "x": 241657.7605313588,
+          "xx": 4972783.162411695
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:C:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 495028.80289586866,
+          "s": -70428.95963962656,
+          "tau": -232085.24073406635,
+          "x": 191777.11439261716,
+          "xx": 4998864.955659708
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:C:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 439494.9852109053,
+          "s": 78072.09553429193,
+          "tau": -202686.4045977687,
+          "x": -140050.4344994739,
+          "xx": 7349600.506395152
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:P:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 497578.7078944023,
+          "s": 60593.8362495614,
+          "tau": -228644.2435583833,
+          "x": -191434.99460785027,
+          "xx": 6019762.744589595
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:P:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 526802.5208014701,
+          "s": 54140.72661526571,
+          "tau": -241275.19110294268,
+          "x": -246335.6084214012,
+          "xx": 4959616.857406197
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:P:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 524880.6884718905,
+          "s": 62466.41044888063,
+          "tau": -239610.9087202968,
+          "x": -301542.4414320193,
+          "xx": 4429553.2167623425
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:P:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 496274.62155826343,
+          "s": 83439.99058610015,
+          "tau": -225785.51812529936,
+          "x": -351423.08757081494,
+          "xx": 4455635.010092389
+        },
+        "instrument_id": "SPX:SPXW:2025-04-30:P:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 411919.08213527687,
+          "s": -76380.83635731414,
+          "tau": 10491.512483204715,
+          "x": 398302.1268877629,
+          "xx": 10046365.558289085
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:C:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 459922.5553592574,
+          "s": -98772.30347810825,
+          "tau": 13197.2741244426,
+          "x": 349937.4635560181,
+          "xx": 8647356.18307539
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:C:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 484782.4499757639,
+          "s": -108455.73216769751,
+          "tau": 14953.082430534996,
+          "x": 298736.1046759199,
+          "xx": 7557547.146586901
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:C:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 485058.6600115178,
+          "s": -101888.8317355467,
+          "tau": 15634.18443159014,
+          "x": 247251.14560082916,
+          "xx": 7014084.170534581
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:C:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 463952.26584622695,
+          "s": -81072.64148824802,
+          "tau": 15310.438883480616,
+          "x": 200353.9722318448,
+          "xx": 7042062.950978162
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:C:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 413164.9007976663,
+          "s": 77488.11386827548,
+          "tau": 16791.23509198171,
+          "x": -144898.07507562038,
+          "xx": 9503135.612662518
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:P:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 461168.37402161583,
+          "s": 55096.64674734534,
+          "tau": 19496.996733156033,
+          "x": -193262.73840737145,
+          "xx": 8104126.237467055
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:P:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 486028.26863810886,
+          "s": 45413.21805790602,
+          "tau": 21252.805039196275,
+          "x": -244464.09728749763,
+          "xx": 7014317.200999072
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:P:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 486304.4786738786,
+          "s": 51980.11848988128,
+          "tau": 21933.907040399965,
+          "x": -295949.05636256037,
+          "xx": 6470854.224976376
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:P:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 465198.08450861555,
+          "s": 72796.30873737205,
+          "tau": 21610.16149221221,
+          "x": -342846.22973154014,
+          "xx": 6498833.005362989
+        },
+        "instrument_id": "SPX:SPXW:2025-05-16:P:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 375979.56048822263,
+          "s": -79038.51095819287,
+          "tau": 371180.14076489024,
+          "x": 392565.2318007509,
+          "xx": 13647304.082280131
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:C:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 412973.93782433076,
+          "s": -108516.86503174854,
+          "tau": 408827.57957232185,
+          "x": 348132.79902346845,
+          "xx": 12122145.323901348
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:C:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 433015.34227870265,
+          "s": -122809.28107915446,
+          "tau": 429469.3948170552,
+          "x": 301588.5238670876,
+          "xx": 10982572.76809775
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:C:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 435384.9618431567,
+          "s": -118723.04203892732,
+          "tau": 432342.4494461119,
+          "x": 254784.83376308496,
+          "xx": 10436673.793310218
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:C:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 422091.435940156,
+          "s": -98125.32643415639,
+          "tau": 419418.35912098037,
+          "x": 211745.62797351758,
+          "xx": 10504553.887548465
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:C:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 377225.37915065535,
+          "s": 74830.43926749812,
+          "tau": 377479.8633736239,
+          "x": -150634.97016262496,
+          "xx": 13104074.136619385
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:P:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 414219.75648673973,
+          "s": 45352.085194088286,
+          "tau": 415127.3021811168,
+          "x": -195067.4029399129,
+          "xx": 11578915.378277062
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:P:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 434261.1609410709,
+          "s": 31059.66914646211,
+          "tau": 435769.11742577516,
+          "x": -241611.67809629842,
+          "xx": 10439342.822446119
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:P:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 436630.78050553915,
+          "s": 35145.90818665782,
+          "tau": 438642.1720549525,
+          "x": -288415.3682003334,
+          "xx": 9893443.847754292
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:P:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 423337.25460254913,
+          "s": 55743.62379135401,
+          "tau": 425718.0817296901,
+          "x": -331454.5739898769,
+          "xx": 9961323.941978868
+        },
+        "instrument_id": "SPX:SPXW:2025-06-20:P:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 375979.5604882152,
+          "s": -79038.5109577165,
+          "tau": 371180.14076487813,
+          "x": 392565.231800759,
+          "xx": 13647304.082179869
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:C:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 412973.9378243382,
+          "s": -108516.86503137834,
+          "tau": 408827.5795723107,
+          "x": 348132.7990234765,
+          "xx": 12122145.3238102
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:C:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 433015.34227870265,
+          "s": -122809.28107915446,
+          "tau": 429469.3948170552,
+          "x": 301588.5238670876,
+          "xx": 10982572.76809775
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:C:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 435384.9618431567,
+          "s": -118723.042038952,
+          "tau": 432342.4494461119,
+          "x": 254784.83376308496,
+          "xx": 10436673.793310218
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:C:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 422091.43594017136,
+          "s": -98125.32643415639,
+          "tau": 419418.35912102927,
+          "x": 211745.62797351758,
+          "xx": 10504553.887548465
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:C:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 377225.37915065984,
+          "s": 74830.43926782388,
+          "tau": 377479.8633736423,
+          "x": -150634.9701626189,
+          "xx": 13104074.136544187
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:P:4890.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 414219.756486746,
+          "s": 45352.08519443165,
+          "tau": 415127.30218111794,
+          "x": -195067.4029399048,
+          "xx": 11578915.378181355
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:P:5160.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 434261.1609410709,
+          "s": 31059.66914646211,
+          "tau": 435769.11742577516,
+          "x": -241611.67809629842,
+          "xx": 10439342.822446119
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:P:5430.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 436630.78050553915,
+          "s": 35145.90818665805,
+          "tau": 438642.1720549525,
+          "x": -288415.3682003334,
+          "xx": 9893443.847754292
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:P:5705.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      },
+      {
+        "derivatives": {
+          "a": 423337.25460254913,
+          "s": 55743.62379135401,
+          "tau": 425718.0817296901,
+          "x": -331454.5739898769,
+          "xx": 9961323.941978868
+        },
+        "instrument_id": "SPX:SPXW:2025-07-18:P:5975.0000",
+        "node_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca"
+      }
+    ]
+  },
+  "market": "SPX",
+  "menu_instrument_ids": [
+    "ES:2025-06",
+    "SPX:SPXW:2025-04-30:C:4890.0000",
+    "SPX:SPXW:2025-04-30:C:5160.0000",
+    "SPX:SPXW:2025-04-30:C:5430.0000",
+    "SPX:SPXW:2025-04-30:C:5705.0000",
+    "SPX:SPXW:2025-04-30:C:5975.0000",
+    "SPX:SPXW:2025-04-30:P:4890.0000",
+    "SPX:SPXW:2025-04-30:P:5160.0000",
+    "SPX:SPXW:2025-04-30:P:5430.0000",
+    "SPX:SPXW:2025-04-30:P:5705.0000",
+    "SPX:SPXW:2025-04-30:P:5975.0000",
+    "SPX:SPXW:2025-05-16:C:4890.0000",
+    "SPX:SPXW:2025-05-16:C:5160.0000",
+    "SPX:SPXW:2025-05-16:C:5430.0000",
+    "SPX:SPXW:2025-05-16:C:5705.0000",
+    "SPX:SPXW:2025-05-16:C:5975.0000",
+    "SPX:SPXW:2025-05-16:P:4890.0000",
+    "SPX:SPXW:2025-05-16:P:5160.0000",
+    "SPX:SPXW:2025-05-16:P:5430.0000",
+    "SPX:SPXW:2025-05-16:P:5705.0000",
+    "SPX:SPXW:2025-05-16:P:5975.0000",
+    "SPX:SPXW:2025-06-20:C:4890.0000",
+    "SPX:SPXW:2025-06-20:C:5160.0000",
+    "SPX:SPXW:2025-06-20:C:5430.0000",
+    "SPX:SPXW:2025-06-20:C:5705.0000",
+    "SPX:SPXW:2025-06-20:C:5975.0000",
+    "SPX:SPXW:2025-06-20:P:4890.0000",
+    "SPX:SPXW:2025-06-20:P:5160.0000",
+    "SPX:SPXW:2025-06-20:P:5430.0000",
+    "SPX:SPXW:2025-06-20:P:5705.0000",
+    "SPX:SPXW:2025-06-20:P:5975.0000",
+    "SPX:SPXW:2025-07-18:C:4890.0000",
+    "SPX:SPXW:2025-07-18:C:5160.0000",
+    "SPX:SPXW:2025-07-18:C:5430.0000",
+    "SPX:SPXW:2025-07-18:C:5705.0000",
+    "SPX:SPXW:2025-07-18:C:5975.0000",
+    "SPX:SPXW:2025-07-18:P:4890.0000",
+    "SPX:SPXW:2025-07-18:P:5160.0000",
+    "SPX:SPXW:2025-07-18:P:5430.0000",
+    "SPX:SPXW:2025-07-18:P:5705.0000",
+    "SPX:SPXW:2025-07-18:P:5975.0000"
+  ],
+  "no_cone_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 4.426885591138875e-09,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 295065280174.4744,
+        "status": "ACCEPT",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=120227.83154850",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 7.092869925253687e-20,
+          "gross_notional_future": 1.7159517624175885e-17,
+          "gross_notional_near_atm": 7.077249408049007e-20,
+          "gross_notional_upside_wing": 7.078639047150211e-20,
+          "gross_vega_17-24": 1.4340906727969279e-18,
+          "gross_vega_2025-06": 6.612320741902436e-18,
+          "gross_vega_36-45": 1.4164408960692005e-18,
+          "gross_vega_46-60": 1.3933153028567716e-18,
+          "long_cap_ES:2025-06": 3.626634346627411e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 1.1606129236150261e-14,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 1.1608367207845538e-14,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 1.1611306689721283e-14,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 1.161116559153458e-14,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 1.1611823419167066e-14,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 1.1606718583950102e-14,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 1.1612825551969768e-14,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 1.1616096416277958e-14,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 1.1614543184665975e-14,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 1.1614371607291245e-14,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 1.1580165369652803e-14,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 1.1582306914673404e-14,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 1.1584720013723693e-14,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 1.1584342883704311e-14,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 1.1589685648379598e-14,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 1.1588479447646453e-14,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 1.1593171449897706e-14,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 1.159261144713163e-14,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 1.1589675945743e-14,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 1.1591966940749041e-14,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 1.1579199774079126e-14,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 1.1581566274413472e-14,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 1.1583770979734765e-14,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 1.1582178490102481e-14,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 1.1587364767253394e-14,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 1.1586548509525496e-14,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 1.1591794400421984e-14,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 1.1590905892252733e-14,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 1.1587568967462446e-14,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 1.1589471549652393e-14,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 1.1579084964721816e-14,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 1.1581566627306321e-14,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 1.1583704179832503e-14,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 1.1582271050491472e-14,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 1.1586416830188165e-14,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 1.1587552188736559e-14,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 1.159087871034432e-14,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 1.1590082766127069e-14,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 1.1587013547159884e-14,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 1.1589059887955561e-14,
+          "nearest_expiry_gross_gamma": 5.814406986484289e-19,
+          "short_cap_ES:2025-06": 5.117375609394645e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 1.1607803525615607e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 1.1609455404950745e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 1.1610622067333382e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 1.1609456935178555e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 1.1609275534000632e-14,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 1.16077505762715e-14,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 1.1608914157426064e-14,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 1.1608241762966003e-14,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 1.1605951904845255e-14,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 1.1605129048822766e-14,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 1.1579612364780196e-14,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 1.1579722927078658e-14,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 1.15822340208088e-14,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 1.1579253423081663e-14,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 1.1581342900225924e-14,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 1.1576133528970997e-14,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 1.1577540674169599e-14,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 1.1579948495487289e-14,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 1.1578034653859568e-14,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 1.1580252893995819e-14,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 1.1576194522976429e-14,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 1.1577385569583417e-14,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 1.1579443574075275e-14,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 1.1578378760859489e-14,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 1.1580690579598298e-14,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 1.1575260618007272e-14,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 1.1576976551088838e-14,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 1.1577923431768081e-14,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 1.1576975944373576e-14,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 1.1578736211693918e-14,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 1.1576282639185007e-14,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 1.1577364458417901e-14,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 1.157946119520352e-14,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 1.1578210411047418e-14,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 1.1580503651753903e-14,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 1.1575112916373164e-14,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 1.1576804142099216e-14,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 1.157794179548307e-14,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 1.157690455176596e-14,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 1.1578745487569837e-14,
+          "target_separation": 3.11934556454609e-18,
+          "total_gross_margin": 1.0688597445103795e-19,
+          "total_gross_premium": 2.0216923264536673e-19
+        },
+        "feasible": true,
+        "objective_value": 4.426885591138875e-09,
+        "portfolio_weights": {
+          "ES:2025-06": -0.442664900027436
+        },
+        "request_id": "e4c5981ad8340233ffd1800ad2ab5dae6c51fb1f57f2842ff6a7b042c6bf5b4b",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 3.600485543702236e-09,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 23675559268.246307,
+        "status": "ACCEPT",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=27694.89000753",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 3.153778560971623e-20,
+          "gross_notional_future": 1.8409481344431933e-17,
+          "gross_notional_near_atm": 3.1674171755730685e-20,
+          "gross_notional_upside_wing": 3.1161793001289304e-20,
+          "gross_vega_17-24": 5.778716152640998e-19,
+          "gross_vega_2025-06": 2.8939122221240494e-18,
+          "gross_vega_36-45": 6.413961830892957e-19,
+          "gross_vega_46-60": 7.423676111244373e-19,
+          "long_cap_ES:2025-06": 9.94955913137967e-16,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.610768747177262e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.602578644956118e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.593953850004713e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.593794572628589e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.592541844303546e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.6166849225897245e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.596832043577747e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.584843935230399e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.5886623607492714e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.58940009276208e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.6747566341176276e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.672345326268917e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.667787064237248e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.667916506948044e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.655155761019199e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.638410496685024e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.634971011221251e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.646392597534486e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.656380467762536e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.6499768727382976e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.6792595932893586e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.6737527299534495e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.669742772009481e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.671356000299359e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.662917540995146e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.643874125768483e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.642844726134914e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.654914526262636e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.664487625862952e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.6584021092194534e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.679161116183592e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.674138761535214e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.6701702643316974e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.670475395263681e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.663790983566508e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.638542151270194e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.647913683531441e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.657133597029242e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.665359908108852e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.659301237036158e-15,
+          "nearest_expiry_gross_gamma": 8.306815977435729e-18,
+          "short_cap_ES:2025-06": 2.7925036039070007e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.608642233170016e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.603261726888936e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.598553088274825e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.599821283159139e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.6002200092819224e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.604891880618113e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.600843059046858e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.600997521602803e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.6056811887137174e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.6081074747445916e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.6843850208522085e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.682234425035088e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.674229380649223e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.680597756116054e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.674338806043934e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.689739446491943e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.6848669591901346e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.674579611306819e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.680655855359568e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.672638282167151e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.692378147772315e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.6869839624744724e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.680753250664659e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.681984067886909e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.675463597946274e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.6940806716379015e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.688234951844895e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.682785927911579e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.686446300572736e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.679802981956035e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.69217150173106e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.687190663221607e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.680888586797322e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.682538738555998e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.676025178073718e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.69425263453768e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.6885102409813636e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.682482045306589e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.686341458253419e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.679479353215399e-15,
+          "target_separation": 1.050839508279602e-17,
+          "total_gross_margin": 4.9139846432783567e-20,
+          "total_gross_premium": 2.1541535918424513e-20
+        },
+        "feasible": true,
+        "objective_value": 3.600485543702236e-09,
+        "portfolio_weights": {
+          "ES:2025-06": -0.35998022949860886
+        },
+        "request_id": "8ad13c4400790019d569039023375b4213d68208413b280f2c330b26472fcc11",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 3.084758946648176e-09,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 39687912.92093719,
+        "status": "ACCEPT",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=971.62061837",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 3.142190251938353e-20,
+          "gross_notional_future": 1.4749991382226764e-17,
+          "gross_notional_near_atm": 3.131506969474308e-20,
+          "gross_notional_upside_wing": 3.1653077523503105e-20,
+          "gross_vega_17-24": 5.810029374285435e-19,
+          "gross_vega_2025-06": 2.3218444815550054e-18,
+          "gross_vega_36-45": 6.253227175805963e-19,
+          "gross_vega_46-60": 6.429511128378055e-19,
+          "long_cap_ES:2025-06": 1.289782321683519e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.693012338212157e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.678802703728176e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.667872093058764e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.669057987877103e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.666957580324072e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.6793209845593576e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.6701871901284344e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.666321458541264e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.6724594043959474e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.6740249575651714e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.701775450733374e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.7011369045718705e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.694036375649199e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.696648871666358e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.688909942592022e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.696762580305257e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.6953469929246385e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.693815730472628e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.702714191171562e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.699506415367192e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.6954587681576305e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.6957875858222725e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.690105267163919e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.697471562285808e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.69330436470748e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.698753785376775e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.696108571633139e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.689991268878514e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.697651685059033e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.692892198284161e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.6946718161415e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.695437714356952e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.6899272142195576e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.6976424189225595e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.692697651659941e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.698683247525615e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.696048026828218e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.689802109845237e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.6973349363052114e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.692422257041931e-15,
+          "nearest_expiry_gross_gamma": 6.743075185754359e-18,
+          "short_cap_ES:2025-06": 2.2098106055076813e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.687802937724259e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.675857211666339e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.668424400628703e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.668830404698239e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.669200016270016e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.679389530715421e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.670330078175644e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.6672721987281994e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.6715869104577795e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.674447498965478e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.715962003703504e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.714116961792335e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.708070112779152e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.7139915089998155e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.711207473136893e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.7157044791960305e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.7142524630819786e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.708293420418187e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.714108221079374e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.711782806786346e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.727821617550795e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.7234943949920386e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.721767535002082e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.7179308810649145e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.7157237895329756e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.724224875692238e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.720965914798622e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.721678197479367e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.720724457425684e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.720349337149109e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.727993727183122e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.723846605461406e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.72208476570525e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.7185401429382934e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.7162146200213104e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.724576449601824e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.721411697942986e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.722008919583084e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.721194533527577e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.720694667706101e-15,
+          "target_separation": 3.728303391992975e-16,
+          "total_gross_margin": 4.0799678988037844e-20,
+          "total_gross_premium": 9.896535225681332e-20
+        },
+        "feasible": true,
+        "objective_value": 3.084758946648176e-09,
+        "portfolio_weights": {
+          "ES:2025-06": -0.30846457175945374
+        },
+        "request_id": "165dd560af78f890adbcc6775feb318a0ae2bd6b954be2e8ed283187e04dfb78",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": 0.0,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": 0.0,
+        "minimum_capital_to_isolation": 2.2720845684321e-09,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.000000"
+        ],
+        "resolution_score": 1556040.2272584145,
+        "status": "ACCEPT",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=141.51528150",
+            "nuisance_norm=0.00000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "gross_notional_downside_wing": 2.5808259722294172e-20,
+          "gross_notional_future": 9.539810802713656e-18,
+          "gross_notional_near_atm": 2.5107907697819973e-20,
+          "gross_notional_upside_wing": 2.5727444596250072e-20,
+          "gross_vega_17-24": 4.038415030085435e-19,
+          "gross_vega_2025-06": 1.2639245598275218e-18,
+          "gross_vega_36-45": 4.276279991096312e-19,
+          "gross_vega_46-60": 8.255909265075761e-19,
+          "long_cap_ES:2025-06": 9.387506191168606e-16,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 3.4154915402514947e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 3.3667811243945335e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 3.332010562831618e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 3.318381504632799e-15,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 3.3167286179363533e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 3.3811724171865185e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 3.342796349277228e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 3.320017170108989e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 3.3166820786268986e-15,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 3.3197124178595017e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 3.3156518318117408e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 3.3118100528327475e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 3.302787451817804e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 3.305383991991976e-15,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 3.3000301548689442e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 3.289239502302271e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 3.3044010600083375e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 3.302780202453541e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 3.3114840977956994e-15,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 3.3105959927345013e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 3.318640198409894e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 3.3156294506269794e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 3.306993063357638e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 3.310386632236971e-15,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 3.30451256461034e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 3.299405633316889e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 3.309720959278799e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 3.3070072702528494e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 3.3151619572792515e-15,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 3.313434274426362e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 3.3187477910646894e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 3.316003287319802e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 3.3078374424676025e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 3.3120093566746453e-15,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 3.307006569148269e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 3.3047158084850267e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 3.311670963034812e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 3.3078588232842984e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 3.3154745880439115e-15,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 3.3137372780652454e-15,
+          "nearest_expiry_gross_gamma": 5.050123733866858e-18,
+          "short_cap_ES:2025-06": 1.4012629022318631e-14,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 3.4145713612520437e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 3.3715702269364287e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 3.3432722631856755e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 3.3324040184913587e-15,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 3.3338603834297274e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 3.4023439981274005e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 3.3586599265496242e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 3.3320946525276886e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 3.322931952692558e-15,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 3.3202117949209428e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 3.3496066596361373e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 3.3455841611122882e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 3.339577153670987e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 3.3435695270918447e-15,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 3.336562512038753e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 3.35207953945508e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 3.3472919236261704e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 3.339669625796767e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 3.3418350914814263e-15,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 3.332626173235872e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 3.350635851778818e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 3.3461086110253994e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 3.3397324841614948e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 3.343961665487784e-15,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 3.337789697449657e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 3.3533480340451836e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 3.3478124455373336e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 3.3398216965623126e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 3.3422974006272785e-15,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 3.3343166618461474e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 3.350419422064878e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 3.3458275921666726e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 3.3394970241239527e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 3.343633894649291e-15,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 3.337463829044461e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 3.3531646226273452e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 3.347536671931523e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 3.339585822610184e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 3.341977485623751e-15,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 3.3339949238741885e-15,
+          "target_separation": 1.4494753393116075e-15,
+          "total_gross_margin": 2.873993173235877e-20,
+          "total_gross_premium": 4.683209939650581e-20
+        },
+        "feasible": true,
+        "objective_value": 2.2720845684321e-09,
+        "portfolio_weights": {
+          "ES:2025-06": -0.22718439812783395
+        },
+        "request_id": "d947666db4d888851cfa93303886d91ee9114e455c1cfa4c176fee36bd01cb00",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  },
+  "pairwise": {
+    "artifact_id": "871918fc10f00eb774123a4489734964f15a63288b228b8ca8a45a84fe258f53",
+    "feasibility_mask": [
+      [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    ],
+    "values": [
+      [
+        0.0,
+        1.3034560745354131,
+        1.8405190263654351e-07,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        1.3034560745354131,
+        0.0,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        1.8405190263654351e-07
+      ],
+      [
+        1.8405190263654351e-07,
+        1.8405190263654351e-07,
+        0.0,
+        1.229753102630784,
+        1.229753102630784,
+        1.229753102630784,
+        1.229753102630784,
+        1.229753102630784,
+        1.229753102630784
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        0.0,
+        143671.8013328227,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        143671.8013328227,
+        0.0,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        null,
+        null,
+        0.0,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        null,
+        null,
+        null,
+        0.0,
+        null,
+        null
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        null,
+        null,
+        null,
+        null,
+        0.0,
+        null
+      ],
+      [
+        null,
+        1.8405190263654351e-07,
+        1.229753102630784,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0
+      ]
+    ],
+    "world_ids": [
+      "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+      "7168cd6b34ec36c67c8b2f228f84552c0df40db5bbbed69db2b755533ca50ccb",
+      "5efe5f952aed79acebaa1709b56a5c93e831f888cd31ea30b6e7587ffd0a8b49",
+      "aae9a6ccec7f1a3c72869ff71460c372c0122b9bd5c49b6369c6d9f2f4cecb60",
+      "a403f081840ad9075fde67d94c13cff67e6e6b0bded5aa0c18813bef2d4eeb6d",
+      "fba8b4d18b50d642b3db0b36ffebf04f2ae9d8c9f860eef7b921a78a55b24aef",
+      "defbd3937b2d7fa61db3e191a8c03c2c83cdbd16ecf7a4eee14c47fa589508d5",
+      "81ded9c3ca8b95c382498b45ab19c95e8f82b3ea88f860fbae868234ef245ca0",
+      "56baff2907a672ba9ddd3e311d1a7323fb4d1bea9d3b695b3d8c80fef31fd210"
+    ]
+  },
+  "partition": {
+    "artifact_id": "462dda96b601a6aa4a6d99de412a039902d48d7615474fc2128d4bc1d393c550",
+    "budgets": [
+      250000,
+      500000
+    ],
+    "components_by_budget": {
+      "250000": [
+        [
+          "5efe5f952aed79acebaa1709b56a5c93e831f888cd31ea30b6e7587ffd0a8b49"
+        ],
+        [
+          "7168cd6b34ec36c67c8b2f228f84552c0df40db5bbbed69db2b755533ca50ccb"
+        ],
+        [
+          "56baff2907a672ba9ddd3e311d1a7323fb4d1bea9d3b695b3d8c80fef31fd210",
+          "81ded9c3ca8b95c382498b45ab19c95e8f82b3ea88f860fbae868234ef245ca0",
+          "a403f081840ad9075fde67d94c13cff67e6e6b0bded5aa0c18813bef2d4eeb6d",
+          "aae9a6ccec7f1a3c72869ff71460c372c0122b9bd5c49b6369c6d9f2f4cecb60",
+          "defbd3937b2d7fa61db3e191a8c03c2c83cdbd16ecf7a4eee14c47fa589508d5",
+          "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+          "fba8b4d18b50d642b3db0b36ffebf04f2ae9d8c9f860eef7b921a78a55b24aef"
+        ]
+      ],
+      "500000": [
+        [
+          "5efe5f952aed79acebaa1709b56a5c93e831f888cd31ea30b6e7587ffd0a8b49"
+        ],
+        [
+          "7168cd6b34ec36c67c8b2f228f84552c0df40db5bbbed69db2b755533ca50ccb"
+        ],
+        [
+          "56baff2907a672ba9ddd3e311d1a7323fb4d1bea9d3b695b3d8c80fef31fd210",
+          "81ded9c3ca8b95c382498b45ab19c95e8f82b3ea88f860fbae868234ef245ca0",
+          "a403f081840ad9075fde67d94c13cff67e6e6b0bded5aa0c18813bef2d4eeb6d",
+          "aae9a6ccec7f1a3c72869ff71460c372c0122b9bd5c49b6369c6d9f2f4cecb60",
+          "defbd3937b2d7fa61db3e191a8c03c2c83cdbd16ecf7a4eee14c47fa589508d5",
+          "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+          "fba8b4d18b50d642b3db0b36ffebf04f2ae9d8c9f860eef7b921a78a55b24aef"
+        ]
+      ]
+    },
+    "topology_summary": {
+      "budget_count": 2.0,
+      "max_component_count": 3.0,
+      "mean_component_count": 3.0,
+      "min_component_count": 3.0
+    }
+  },
+  "payoff_cube": {
+    "artifact_id": "7f8fe295df0f0788ce3254d548a614550fd0b13a9f16b582a9334a1d41c3e855",
+    "center_world_id": "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+    "instrument_ids": [
+      "ES:2025-06",
+      "SPX:SPXW:2025-04-30:C:4890.0000",
+      "SPX:SPXW:2025-04-30:C:5160.0000",
+      "SPX:SPXW:2025-04-30:C:5430.0000",
+      "SPX:SPXW:2025-04-30:C:5705.0000",
+      "SPX:SPXW:2025-04-30:C:5975.0000",
+      "SPX:SPXW:2025-04-30:P:4890.0000",
+      "SPX:SPXW:2025-04-30:P:5160.0000",
+      "SPX:SPXW:2025-04-30:P:5430.0000",
+      "SPX:SPXW:2025-04-30:P:5705.0000",
+      "SPX:SPXW:2025-04-30:P:5975.0000",
+      "SPX:SPXW:2025-05-16:C:4890.0000",
+      "SPX:SPXW:2025-05-16:C:5160.0000",
+      "SPX:SPXW:2025-05-16:C:5430.0000",
+      "SPX:SPXW:2025-05-16:C:5705.0000",
+      "SPX:SPXW:2025-05-16:C:5975.0000",
+      "SPX:SPXW:2025-05-16:P:4890.0000",
+      "SPX:SPXW:2025-05-16:P:5160.0000",
+      "SPX:SPXW:2025-05-16:P:5430.0000",
+      "SPX:SPXW:2025-05-16:P:5705.0000",
+      "SPX:SPXW:2025-05-16:P:5975.0000",
+      "SPX:SPXW:2025-06-20:C:4890.0000",
+      "SPX:SPXW:2025-06-20:C:5160.0000",
+      "SPX:SPXW:2025-06-20:C:5430.0000",
+      "SPX:SPXW:2025-06-20:C:5705.0000",
+      "SPX:SPXW:2025-06-20:C:5975.0000",
+      "SPX:SPXW:2025-06-20:P:4890.0000",
+      "SPX:SPXW:2025-06-20:P:5160.0000",
+      "SPX:SPXW:2025-06-20:P:5430.0000",
+      "SPX:SPXW:2025-06-20:P:5705.0000",
+      "SPX:SPXW:2025-06-20:P:5975.0000",
+      "SPX:SPXW:2025-07-18:C:4890.0000",
+      "SPX:SPXW:2025-07-18:C:5160.0000",
+      "SPX:SPXW:2025-07-18:C:5430.0000",
+      "SPX:SPXW:2025-07-18:C:5705.0000",
+      "SPX:SPXW:2025-07-18:C:5975.0000",
+      "SPX:SPXW:2025-07-18:P:4890.0000",
+      "SPX:SPXW:2025-07-18:P:5160.0000",
+      "SPX:SPXW:2025-07-18:P:5430.0000",
+      "SPX:SPXW:2025-07-18:P:5705.0000",
+      "SPX:SPXW:2025-07-18:P:5975.0000"
+    ],
+    "values": [
+      [
+        271600.0,
+        75140.39435137606,
+        58372.1284036998,
+        44407.64949554341,
+        32993.66065993013,
+        24288.761185280873,
+        20940.394351376017,
+        31172.128403699753,
+        44207.64949554341,
+        60293.660659930174,
+        78588.76118528088,
+        78263.912120452,
+        61848.85283620679,
+        48059.13940365299,
+        36632.1741346092,
+        27753.657815283783,
+        24063.912120452005,
+        34648.85283620679,
+        47859.13940365299,
+        63932.17413460916,
+        82053.6578152838,
+        83146.82783895568,
+        67200.49546211393,
+        53651.94879603005,
+        42230.830647879746,
+        33153.41483559039,
+        28946.827838955687,
+        40000.49546211394,
+        53451.94879603005,
+        69530.8306478797,
+        87453.4148355904,
+        83146.82783895578,
+        67200.49546211404,
+        53651.94879603005,
+        42230.830647879746,
+        33153.41483559039,
+        28946.827838955778,
+        40000.495462114035,
+        53451.94879603005,
+        69530.8306478797,
+        87453.4148355904
+      ],
+      [
+        271216.38538393745,
+        74578.45706461908,
+        57881.49090253096,
+        43993.55084298295,
+        32657.06316338278,
+        24022.692211904134,
+        21145.686296744134,
+        31448.720134656105,
+        44560.78007510805,
+        60724.29239550784,
+        79089.92144402929,
+        77710.97773130541,
+        61362.88074566164,
+        47644.44791836518,
+        36289.709837401504,
+        27477.507026004787,
+        24278.20696343051,
+        34930.10997778674,
+        48211.67715049032,
+        64356.93906952656,
+        82544.73625812988,
+        82605.59902689588,
+        66720.54503367998,
+        53236.64683400061,
+        41881.136825730166,
+        32864.62143660265,
+        29172.828259020935,
+        40287.77426580509,
+        53803.87606612567,
+        69948.36605785531,
+        87931.85066872774,
+        82605.59902689588,
+        66720.54503367998,
+        53236.64683400061,
+        41881.136825730166,
+        32864.62143660265,
+        29172.828259020935,
+        40287.77426580509,
+        53803.87606612567,
+        69948.36605785531,
+        87931.85066872774
+      ],
+      [
+        272028.9893175233,
+        75786.49270903252,
+        58935.47320887337,
+        44883.02744127513,
+        33381.24863601606,
+        24597.657848460265,
+        20728.514073985843,
+        30877.494573826698,
+        43825.04880622846,
+        59823.27000096939,
+        78039.67921341355,
+        78905.04179036083,
+        62411.908937380715,
+        48540.030026463224,
+        37031.13212251656,
+        28078.635498768108,
+        23847.06315531421,
+        34353.93030233408,
+        47482.05139141655,
+        63473.153487469885,
+        81520.65686372144,
+        83783.38799493767,
+        67765.03095619241,
+        54141.60684617645,
+        42645.941210682664,
+        33500.68359960812,
+        28725.409359891,
+        39707.052321145784,
+        53083.62821112978,
+        69087.96257563599,
+        86942.70496456148,
+        83783.38799493767,
+        67765.03095619241,
+        54141.60684617645,
+        42645.941210682664,
+        33500.68359960812,
+        28725.409359891,
+        39707.052321145784,
+        53083.62821112978,
+        69087.96257563599,
+        86942.70496456148
+      ],
+      [
+        271622.3834707744,
+        74741.13333872714,
+        57908.49022215657,
+        43908.94893622153,
+        32492.121612178835,
+        23812.514948659533,
+        20496.366397178463,
+        30663.723280607883,
+        43664.1819946728,
+        59747.3546706301,
+        78067.74800711081,
+        77893.21351328513,
+        61424.25524755777,
+        47604.204621308556,
+        36172.415227271995,
+        27311.73469900273,
+        23648.44657173635,
+        34179.48830600908,
+        47359.43767975987,
+        63427.64828572326,
+        81566.96775745404,
+        82815.8613669783,
+        66827.02441390707,
+        53253.36391147462,
+        41825.63966204006,
+        32758.42372426023,
+        28571.09442542951,
+        39582.25747235829,
+        53008.59696992593,
+        69080.87272049133,
+        87013.65678271149,
+        82815.8613669783,
+        66827.02441390707,
+        53253.36391147462,
+        41825.63966204006,
+        32758.423724260207,
+        28571.09442542951,
+        39582.25747235829,
+        53008.59696992593,
+        69080.87272049133,
+        87013.65678271149
+      ],
+      [
+        271622.3834707744,
+        75617.0063601799,
+        58899.79380311702,
+        44958.17690664931,
+        33537.246768722165,
+        24800.42494107361,
+        21372.239418631216,
+        31655.02686156833,
+        44713.40996510062,
+        60792.47982717343,
+        79055.65799952492,
+        78716.72499228248,
+        62343.12505283661,
+        48572.319976057996,
+        37140.821678750806,
+        28237.878991376194,
+        24471.9580507337,
+        35098.358111287875,
+        48327.55303450922,
+        64396.05473720203,
+        82493.1120498275,
+        83567.94396261734,
+        67652.5407298871,
+        54118.543237629,
+        42695.30106135426,
+        33601.40798742177,
+        29323.17702106866,
+        40407.77378833837,
+        53873.776296080265,
+        69950.53411980552,
+        87856.64104587304,
+        83567.94396261734,
+        67652.5407298871,
+        54118.543237629,
+        42695.30106135426,
+        33601.40798742177,
+        29323.17702106866,
+        40407.77378833837,
+        53873.776296080265,
+        69950.53411980552,
+        87856.64104587304
+      ],
+      [
+        271622.3834707744,
+        75165.66709611348,
+        58400.59432730577,
+        44436.67283685168,
+        33019.80117720509,
+        24309.173765853528,
+        20920.900154564697,
+        31155.82738575704,
+        44191.90589530299,
+        60275.03423565631,
+        78564.40682430475,
+        78289.68411460501,
+        61879.03331649482,
+        48090.70261522302,
+        36661.32650510472,
+        27777.159345417,
+        24044.917173056274,
+        34634.26637494613,
+        47845.935673674285,
+        63916.55956355599,
+        82032.39240386829,
+        83173.86962409846,
+        67233.68624754463,
+        53687.68908373895,
+        42264.82138220349,
+        33181.86601567129,
+        28929.10268254973,
+        39988.91930599584,
+        53442.92214219022,
+        69520.05444065471,
+        87437.09907412258,
+        83173.86962409846,
+        67233.68624754463,
+        53687.68908373895,
+        42264.82138220349,
+        33181.86601567129,
+        28929.10268254973,
+        39988.91930599584,
+        53442.92214219022,
+        69520.05444065471,
+        87437.09907412258
+      ],
+      [
+        271622.3834707744,
+        75232.53962264085,
+        58428.17756491645,
+        44436.843359609746,
+        33010.40817467692,
+        24307.550627250133,
+        20987.772681092065,
+        31183.410623367672,
+        44192.07641806097,
+        60265.64123312819,
+        78562.78368570138,
+        78363.3958830355,
+        61909.008683689084,
+        48090.88708012423,
+        36651.12258942799,
+        27775.3753802906,
+        24118.628941486713,
+        34664.24174214035,
+        47846.1201385755,
+        63906.35564787926,
+        82030.60843874191,
+        83257.89310285085,
+        67267.29991468109,
+        53687.89485016655,
+        42253.38363875935,
+        33179.83924207592,
+        29013.12616130217,
+        40022.532973132365,
+        53443.12790861786,
+        69508.61669721061,
+        87435.07230052719,
+        83257.89310285085,
+        67267.29991468109,
+        53687.89485016655,
+        42253.383638759304,
+        33179.83924207592,
+        29013.12616130217,
+        40022.532973132365,
+        53443.12790861786,
+        69508.61669721053,
+        87435.07230052719
+      ],
+      [
+        271622.3834707744,
+        75261.93188392872,
+        58498.46295865746,
+        44533.58132183562,
+        33114.14017979668,
+        24400.033197396828,
+        21017.164942379986,
+        31253.696017108723,
+        44288.81438028693,
+        60369.37323824795,
+        78655.26625584808,
+        78300.05933427774,
+        61878.58922171249,
+        48083.017845151655,
+        36651.25233961594,
+        27769.35720757849,
+        24055.292392729007,
+        34633.822280163804,
+        47838.250903602966,
+        63906.48539806716,
+        82024.59026602973,
+        83042.56996088088,
+        67076.05281002924,
+        53514.4201151295,
+        42087.98975133272,
+        33012.56928106482,
+        28797.80301933215,
+        39831.28586848052,
+        53269.65317358081,
+        69343.22280978394,
+        87267.80233951613,
+        83042.56996088088,
+        67076.05281002924,
+        53514.4201151295,
+        42087.98975133272,
+        33012.56928106482,
+        28797.80301933215,
+        39831.28586848052,
+        53269.65317358081,
+        69343.22280978394,
+        87267.80233951613
+      ],
+      [
+        271622.3834707744,
+        75100.01808155826,
+        58315.21515790141,
+        44339.62751572599,
+        32920.94329214942,
+        24217.409047275214,
+        20855.25114000957,
+        31070.448216352634,
+        44094.860574177255,
+        60176.17635060069,
+        78472.64210572648,
+        78313.20449134882,
+        61893.25629451187,
+        48098.470900381515,
+        36666.7101202147,
+        27784.14059343945,
+        24068.43754980009,
+        34648.48935296314,
+        47853.70395883274,
+        63921.94317866597,
+        82039.37365189067,
+        83343.39736825714,
+        67406.2508747123,
+        53860.482168444105,
+        42435.84533826197,
+        33349.75626059095,
+        29098.630426708405,
+        40161.48393316362,
+        53615.71522689537,
+        69691.07839671324,
+        87604.98931904222,
+        83343.39736825714,
+        67406.2508747123,
+        53860.482168444105,
+        42435.84533826197,
+        33349.75626059099,
+        29098.630426708405,
+        40161.48393316362,
+        53615.71522689537,
+        69691.07839671324,
+        87604.98931904222
+      ]
+    ],
+    "world_ids": [
+      "e7d41da73a3ffe5f38e5f8a5dfc4a9b6fb0456a7f2578cb849922bfbbe70c3ca",
+      "7168cd6b34ec36c67c8b2f228f84552c0df40db5bbbed69db2b755533ca50ccb",
+      "5efe5f952aed79acebaa1709b56a5c93e831f888cd31ea30b6e7587ffd0a8b49",
+      "aae9a6ccec7f1a3c72869ff71460c372c0122b9bd5c49b6369c6d9f2f4cecb60",
+      "a403f081840ad9075fde67d94c13cff67e6e6b0bded5aa0c18813bef2d4eeb6d",
+      "fba8b4d18b50d642b3db0b36ffebf04f2ae9d8c9f860eef7b921a78a55b24aef",
+      "defbd3937b2d7fa61db3e191a8c03c2c83cdbd16ecf7a4eee14c47fa589508d5",
+      "81ded9c3ca8b95c382498b45ab19c95e8f82b3ea88f860fbae868234ef245ca0",
+      "56baff2907a672ba9ddd3e311d1a7323fb4d1bea9d3b695b3d8c80fef31fd210"
+    ]
+  },
+  "snapshot_id": "2025-04-10",
+  "snapshot_ts": "2025-04-10T19:45:00Z",
+  "tensor": {
+    "artifact_id": "bb654c8ff2b2948b6988024026df36b3f2d3a555f8bee8b286d641237a694be2",
+    "chart_point": {
+      "a": 0.048687458070207475,
+      "s": 0.010428025183552125,
+      "tau": 0.012712482270717654,
+      "x": 0.0
+    },
+    "eigenvalues": [
+      318782077829.2402,
+      4064.864040706252,
+      1487.9921133562234,
+      13.77259697448036
+    ],
+    "eigenvectors": [
+      [
+        0.9620820377973668,
+        -0.0022065150548738898,
+        -0.27252300854383854,
+        -0.011157672391400282
+      ],
+      [
+        -6.302973096426947e-05,
+        0.984047555564885,
+        -0.015446299758523468,
+        0.17723378977440354
+      ],
+      [
+        -0.0027800597805459357,
+        0.17762062242492932,
+        0.029020915257024014,
+        -0.9836671043776151
+      ],
+      [
+        0.2727460720936891,
+        0.009821108260675228,
+        0.9615874417418468,
+        0.029372059416507116
+      ]
+    ],
+    "identified": true,
+    "matrix": [
+      [
+        295065280174.4744,
+        -676726056.8317194,
+        -83581310852.06783,
+        -3421996874.416296
+      ],
+      [
+        -676726056.8317194,
+        1556040.2272584145,
+        191691936.36840582,
+        7848727.31342557
+      ],
+      [
+        -83581310852.06783,
+        191691936.36840582,
+        23675559268.246307,
+        969327767.0026035
+      ],
+      [
+        -3421996874.416296,
+        7848727.31342557,
+        969327767.0026035,
+        39687912.92093719
+      ]
+    ],
+    "probe_disagreement": 0.0
+  },
+  "thesis_records": {
+    "downside_no_vol_shift": {
+      "contamination_score": 0.28351038320682775,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": 0.28351038320682775,
+        "minimum_capital_to_isolation": 2.1847322601521285e-08,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.283510"
+        ],
+        "resolution_score": 295065280174.4744,
+        "status": "ACCEPT",
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "definition": {
+        "label": "Pure downside without volatility regime shift",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "a",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": -1.0
+        },
+        "thesis_id": "downside_no_vol_shift"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=593021.44074586",
+            "nuisance_norm=168127.73591573"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 8.736527134633819e-16,
+          "gross_notional_downside_wing": 2.5176572968147765e-18,
+          "gross_notional_future": 9.085743618365667e-18,
+          "gross_notional_near_atm": 2.519622614143829e-18,
+          "gross_notional_upside_wing": 2.5166369203818456e-18,
+          "gross_vega_17-24": 5.0310879495720974e-17,
+          "gross_vega_2025-06": 5.630757102354825e-17,
+          "gross_vega_36-45": 4.944155912379667e-17,
+          "gross_vega_46-60": 4.7498934779796155e-17,
+          "long_cap_ES:2025-06": 1.2608851050893352e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.0698043283880943e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.0697575890476945e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.0698434020604825e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.0699179285152145e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.0698726176707304e-13,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.0693966319171266e-13,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.06966138014422e-13,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.0699515748825213e-13,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.070097206367207e-13,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.0701617783244e-13,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.0705632089089264e-13,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.070498072927728e-13,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.070496765186264e-13,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.070461391123709e-13,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.070467652344234e-13,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.0703777085713964e-13,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.070422413722336e-13,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.070479281078626e-13,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.0705021576650265e-13,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.070545396467905e-13,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.0705382842520053e-13,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.070515659892403e-13,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.0705419682974353e-13,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.0705274956323414e-13,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.0705329877578133e-13,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.0704291913160806e-13,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.0704692161715513e-13,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.0705097179909504e-13,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.0705122141193064e-13,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.0705286754203737e-13,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.070551669042377e-13,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.0705213916959464e-13,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.070540169883653e-13,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.0705255223498403e-13,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.070528931070328e-13,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.0704329037689734e-13,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.070472600721432e-13,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.0705126861269755e-13,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.0705194920476654e-13,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.0705385617759794e-13,
+          "nearest_expiry_gross_gamma": 1.1224574311056015e-16,
+          "nuisance_pair_a_0_neg": 8.029825497302848e-12,
+          "nuisance_pair_a_0_pos": 2.037839834885565e-11,
+          "nuisance_pair_s_1_neg": 3.406383316407114e-11,
+          "nuisance_pair_s_1_pos": 3.7120420131137014e-11,
+          "nuisance_pair_tau_2_neg": 3.476781944870295e-11,
+          "nuisance_pair_tau_2_pos": 3.472797876109993e-11,
+          "short_cap_ES:2025-06": 1.9319841823558175e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 4.069753457203211e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 4.0697240850403805e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 4.0698291880472334e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 4.069924588532542e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 4.069924169318113e-13,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 4.0695507268305963e-13,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 4.069702529326099e-13,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 4.069942889794541e-13,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 4.070072924654188e-13,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 4.0701340722232026e-13,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 4.070518493093111e-13,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 4.070477101654426e-13,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 4.070474806709453e-13,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 4.070451616584185e-13,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 4.070460557054283e-13,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 4.070478682633465e-13,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 4.0704663991071894e-13,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 4.070490182971311e-13,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 4.0704846621680905e-13,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 4.0705170039805607e-13,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 4.070526641693026e-13,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 4.070496499596341e-13,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 4.070493808009301e-13,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 4.0704746472669106e-13,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 4.0704792750375614e-13,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 4.0705388652858536e-13,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 4.0705180553765436e-13,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 4.070523143883905e-13,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 4.070505532874061e-13,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 4.070517522606924e-13,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 4.070530357889649e-13,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 4.0704994187400313e-13,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 4.0704956103369364e-13,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 4.0704769404946927e-13,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 4.070480766321902e-13,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 4.0705370643644803e-13,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 4.0705169488977823e-13,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 4.0705225215880685e-13,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 4.070507346405032e-13,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 4.070520127929094e-13,
+          "target_separation": 4.366087874097361e-17,
+          "total_gross_margin": 1.3384433762110594e-18,
+          "total_gross_premium": 6.312537616455187e-18
+        },
+        "feasible": true,
+        "objective_value": 2.1847322601521285e-08,
+        "portfolio_weights": {
+          "ES:2025-06": -2.183436009789408
+        },
+        "request_id": "5d7fa84eb822efb570549abe272ac97dd06a610c20783bffc311fc0cc7171627",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": -1.0
+      }
+    },
+    "skew_steepening_flat_atm": {
+      "contamination_score": null,
+      "decision": {
+        "blocking_constraints": [],
+        "contamination_score": null,
+        "minimum_capital_to_isolation": null,
+        "rationale": [
+          "solver_status:infeasible"
+        ],
+        "resolution_score": 23675559268.246307,
+        "status": "KILL",
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "definition": {
+        "label": "Pure skew steepening at flat ATM volatility",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "skew_steepening_flat_atm"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [],
+          "dual_feasibility": null,
+          "instability_score": null,
+          "notes": [
+            "solver_status:infeasible"
+          ],
+          "primal_feasibility": null,
+          "relative_gap": null
+        },
+        "dual_values": {},
+        "feasible": false,
+        "objective_value": null,
+        "portfolio_weights": {},
+        "request_id": "8228ca8f1215283465c58b0ef18392e3bf5793c9b4e6a043ea450dd74a80bc4f",
+        "solver_name": "clarabel",
+        "status": "INFEASIBLE"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 1.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    },
+    "term_steepening_flat_spot_vol": {
+      "contamination_score": 0.3500000703078284,
+      "decision": {
+        "blocking_constraints": [
+          "target_separation",
+          "contamination_cone"
+        ],
+        "contamination_score": 0.3500000703078284,
+        "minimum_capital_to_isolation": 0.1763290250345287,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.350000"
+        ],
+        "resolution_score": 39687912.92093719,
+        "status": "ACCEPT",
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "definition": {
+        "label": "Pure term steepening at flat spot and ATM vol",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "a",
+          "s",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        "thesis_id": "term_steepening_flat_spot_vol"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "target_separation",
+            "contamination_cone"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=0.99999996",
+            "nuisance_norm=0.34999997"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 0.13937455974525054,
+          "gross_notional_downside_wing": 5.006812133537358e-17,
+          "gross_notional_future": 5.0142185207761995e-17,
+          "gross_notional_near_atm": 5.004917063360738e-17,
+          "gross_notional_upside_wing": 5.007560296465879e-17,
+          "gross_vega_17-24": 1.0013589889131593e-15,
+          "gross_vega_2025-06": 1.0008316665578534e-15,
+          "gross_vega_36-45": 1.0021983206220126e-15,
+          "gross_vega_46-60": 1.0044961956386803e-15,
+          "long_cap_ES:2025-06": 2.502142702667067e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 8.084039114823842e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 8.084051045954953e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 8.084022633746584e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 8.084001068553334e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 8.08402016880362e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 8.084198086749376e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 8.084091244412061e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 8.083986588182116e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 8.083936453153276e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 8.083913217744228e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 8.083883415918907e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 8.083920408033188e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 8.083927719785445e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 8.083958164729074e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 8.083946424017652e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 8.083989013934741e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 8.083969486465852e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 8.083931603213211e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 8.083916034135186e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 8.08387447182686e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 8.083872512228123e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 8.083872127331384e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 8.083849918289208e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 8.083856289733287e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 8.08382012671469e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 8.083830035349097e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 8.083862627063333e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 8.083865759594125e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 8.083887540893523e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 8.083875441107591e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 8.083869406371374e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 8.083873586623833e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 8.083854866630211e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 8.083861379976556e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 8.083827252731364e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 8.083840499032321e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 8.083869427225028e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 8.083869829009275e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 8.083886801449565e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 8.083872032285477e-12,
+          "nearest_expiry_gross_gamma": 2.5048295114467912e-15,
+          "nuisance_pair_a_1_neg": 7.142293401110245e-10,
+          "nuisance_pair_a_1_pos": 7.163706606007961e-10,
+          "nuisance_pair_s_2_neg": 7.1533162472181e-10,
+          "nuisance_pair_s_2_pos": 7.151924620890899e-10,
+          "nuisance_pair_x_0_neg": 7.15408618332328e-10,
+          "nuisance_pair_x_0_pos": 7.151480611291227e-10,
+          "short_cap_ES:2025-06": 2.5022003486965138e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 8.084132755761186e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 8.084141531678577e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 8.084067957180809e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 8.084008619600718e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 8.084015143742693e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 8.084215926581578e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 8.08412093457209e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 8.083997156828264e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 8.083947957462058e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 8.083941372792679e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 8.083913762786418e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 8.083917868658777e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 8.083892396308324e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 8.083904708937565e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 8.083887917859622e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 8.083921021578995e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 8.083901248803953e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 8.08387791577159e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 8.083898333594184e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 8.08388259031244e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 8.083930966344168e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 8.083937986088226e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 8.083927200207477e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 8.083939106752142e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 8.083924690321408e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 8.08395694943612e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 8.0839406644604e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 8.083917459425247e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 8.083922878336029e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 8.08390081907003e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 8.083927558039315e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 8.083935561704332e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 8.083925885579984e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 8.083937698160846e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 8.083923662068631e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 8.083955395445308e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 8.083939525715566e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 8.083916717877002e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 8.083921185298341e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 8.083898741572344e-12,
+          "target_separation": 0.17632902465107556,
+          "total_gross_margin": 2.5025604975631063e-17,
+          "total_gross_premium": 1.2530641058612988e-16
+        },
+        "feasible": true,
+        "objective_value": 0.1763290250345287,
+        "portfolio_weights": {
+          "ES:2025-06": -1.059736160013562e-06,
+          "SPX:SPXW:2025-04-30:P:5160.0000": -8.9630565805982e-07,
+          "SPX:SPXW:2025-06-20:C:5975.0000": 1.1118136525546203e-06,
+          "SPX:SPXW:2025-06-20:P:4890.0000": 8.620635148419402e-07
+        },
+        "request_id": "027a96706e7522bd428263f67898d5424570f67f79a424884fa04f12b6f8a31b",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "target_direction": {
+        "a": 0.0,
+        "s": 0.0,
+        "tau": 1.0,
+        "x": 0.0
+      }
+    },
+    "vol_repricing_no_spot_crash": {
+      "contamination_score": 0.35000019314382597,
+      "decision": {
+        "blocking_constraints": [
+          "target_separation",
+          "contamination_cone"
+        ],
+        "contamination_score": 0.35000019314382597,
+        "minimum_capital_to_isolation": 0.05301020552691655,
+        "rationale": [
+          "primary_budget=0.25",
+          "max_budget=10000000.00",
+          "contamination=0.350000"
+        ],
+        "resolution_score": 1556040.2272584145,
+        "status": "ACCEPT",
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "definition": {
+        "label": "Pure short-end vol repricing without spot crash",
+        "normalization_rule": "local_axis_standardization",
+        "nuisance_basis_ids": [
+          "x",
+          "s",
+          "tau",
+          "blind"
+        ],
+        "target_direction": {
+          "a": 1.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        "thesis_id": "vol_repricing_no_spot_crash"
+      },
+      "evaluation_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "request_threshold_unit": 1.0,
+      "result": {
+        "diagnostics": {
+          "active_constraints": [
+            "target_separation",
+            "contamination_cone"
+          ],
+          "dual_feasibility": 0.0,
+          "instability_score": null,
+          "notes": [
+            "target_exposure=0.99999999",
+            "nuisance_norm=0.35000000"
+          ],
+          "primal_feasibility": 0.0,
+          "relative_gap": 0.0
+        },
+        "dual_values": {
+          "contamination_cone": 0.0239027785934862,
+          "gross_notional_downside_wing": 1.2098489287503343e-17,
+          "gross_notional_future": 1.2555116019604909e-17,
+          "gross_notional_near_atm": 1.2086046406540508e-17,
+          "gross_notional_upside_wing": 1.2088207266187011e-17,
+          "gross_vega_17-24": 2.414333828145761e-16,
+          "gross_vega_2025-06": 2.4160595933960596e-16,
+          "gross_vega_36-45": 2.442027901203768e-16,
+          "gross_vega_46-60": 2.4461830346433757e-16,
+          "long_cap_ES:2025-06": 6.036447271527229e-13,
+          "long_cap_SPX:SPXW:2025-04-30:C:4890.0000": 1.951992774317364e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5160.0000": 1.9518109516981288e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5430.0000": 1.951599760814461e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5705.0000": 1.95145826369039e-12,
+          "long_cap_SPX:SPXW:2025-04-30:C:5975.0000": 1.9514547005936314e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:4890.0000": 1.9519816419006595e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5160.0000": 1.951713342162434e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5430.0000": 1.951490566191037e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5705.0000": 1.9514269327690566e-12,
+          "long_cap_SPX:SPXW:2025-04-30:P:5975.0000": 1.951460451007575e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:4890.0000": 1.951434085007024e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5160.0000": 1.9512809338487653e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5430.0000": 1.9511837433818736e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5705.0000": 1.951162999834753e-12,
+          "long_cap_SPX:SPXW:2025-05-16:C:5975.0000": 1.9510596188093784e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:4890.0000": 1.9510529424992126e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5160.0000": 1.9511231775278604e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5430.0000": 1.9511857656269873e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5705.0000": 1.9512577140152937e-12,
+          "long_cap_SPX:SPXW:2025-05-16:P:5975.0000": 1.9513002112738607e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:4890.0000": 1.9515125949940386e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5160.0000": 1.951378937776425e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5430.0000": 1.9512570053982095e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5705.0000": 1.951205719195901e-12,
+          "long_cap_SPX:SPXW:2025-06-20:C:5975.0000": 1.9511361049024566e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:4890.0000": 1.9514292127394525e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5160.0000": 1.9512881424151888e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5430.0000": 1.9512563814279247e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5705.0000": 1.951306689318031e-12,
+          "long_cap_SPX:SPXW:2025-06-20:P:5975.0000": 1.951341309335951e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:4890.0000": 1.9515176515013744e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5160.0000": 1.951392013398961e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5430.0000": 1.9512753538475647e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5705.0000": 1.9512262380297226e-12,
+          "long_cap_SPX:SPXW:2025-07-18:C:5975.0000": 1.9511600841145327e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:4890.0000": 1.9514396175145456e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5160.0000": 1.9513062199260325e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5430.0000": 1.9512744384762724e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5705.0000": 1.951323425043881e-12,
+          "long_cap_SPX:SPXW:2025-07-18:P:5975.0000": 1.9513560166753856e-12,
+          "nearest_expiry_gross_gamma": 6.480732587600403e-16,
+          "nuisance_pair_s_1_neg": 1.7265144758018467e-10,
+          "nuisance_pair_s_1_pos": 1.7198359065524712e-10,
+          "nuisance_pair_tau_2_neg": 1.7320658816112787e-10,
+          "nuisance_pair_tau_2_pos": 1.755995273801837e-10,
+          "nuisance_pair_x_0_neg": 1.7267025013300577e-10,
+          "nuisance_pair_x_0_pos": 1.723780248636799e-10,
+          "short_cap_ES:2025-06": 6.036664508045292e-13,
+          "short_cap_SPX:SPXW:2025-04-30:C:4890.0000": 1.952029288570284e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5160.0000": 1.9519205630082047e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5430.0000": 1.9517989103264077e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5705.0000": 1.9517351059913454e-12,
+          "short_cap_SPX:SPXW:2025-04-30:C:5975.0000": 1.9517333840971003e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:4890.0000": 1.9520116113801445e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5160.0000": 1.951880833910349e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5430.0000": 1.9517198405061165e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5705.0000": 1.9516437759321814e-12,
+          "short_cap_SPX:SPXW:2025-04-30:P:5975.0000": 1.9516114980328583e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:4890.0000": 1.9514829291325606e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5160.0000": 1.9514980500722474e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5430.0000": 1.9515367330931934e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5705.0000": 1.95158593891461e-12,
+          "short_cap_SPX:SPXW:2025-05-16:C:5975.0000": 1.951541257894074e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:4890.0000": 1.951402466729997e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5160.0000": 1.951498806106571e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5430.0000": 1.9515442680754514e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5705.0000": 1.9515658981207236e-12,
+          "short_cap_SPX:SPXW:2025-05-16:P:5975.0000": 1.951513721721954e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:4890.0000": 1.9513806148393403e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5160.0000": 1.9513471092734884e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5430.0000": 1.951354695159984e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5705.0000": 1.9513896969039652e-12,
+          "short_cap_SPX:SPXW:2025-06-20:C:5975.0000": 1.9513522207446213e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:4890.0000": 1.9512560635859165e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5160.0000": 1.9512995593720154e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5430.0000": 1.9513568293912277e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5705.0000": 1.951410901524238e-12,
+          "short_cap_SPX:SPXW:2025-06-20:P:5975.0000": 1.9513951872051343e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:4890.0000": 1.9513892243450682e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5160.0000": 1.951354511476726e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5430.0000": 1.9513595797426316e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5705.0000": 1.951393149330329e-12,
+          "short_cap_SPX:SPXW:2025-07-18:C:5975.0000": 1.951356304733382e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:4890.0000": 1.951267711665613e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5160.0000": 1.9513090376960005e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5430.0000": 1.951361771998577e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5705.0000": 1.9514139599575492e-12,
+          "short_cap_SPX:SPXW:2025-07-18:P:5975.0000": 1.951398654755949e-12,
+          "target_separation": 0.05301020462164087,
+          "total_gross_margin": 6.05341525172533e-18,
+          "total_gross_premium": 3.1118767385656535e-17
+        },
+        "feasible": true,
+        "objective_value": 0.05301020552691655,
+        "portfolio_weights": {
+          "ES:2025-06": -4.1549175214470623e-07,
+          "SPX:SPXW:2025-04-30:C:5975.0000": 1.0427268039664442e-06,
+          "SPX:SPXW:2025-04-30:P:4890.0000": 9.218352733518593e-07,
+          "SPX:SPXW:2025-06-20:C:5975.0000": 1.8578726764326799e-07
+        },
+        "request_id": "5e32d5964d4d2440849a950dfb222d6f89c70b5b34592761744c95dbb6caa420",
+        "solver_name": "clarabel",
+        "status": "SUCCESS"
+      },
+      "solve_nuisance_basis": [
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 0.0,
+          "x": 1.0
+        },
+        {
+          "a": 0.0,
+          "s": 1.0,
+          "tau": 0.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.0,
+          "s": 0.0,
+          "tau": 1.0,
+          "x": 0.0
+        },
+        {
+          "a": 0.009821108260675228,
+          "s": 0.9615874417418468,
+          "tau": 0.029372059416507116,
+          "x": 0.2727460720936891
+        }
+      ],
+      "target_direction": {
+        "a": 1.0,
+        "s": 0.0,
+        "tau": 0.0,
+        "x": 0.0
+      }
+    }
+  }
+}

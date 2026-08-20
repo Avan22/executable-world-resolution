@@ -1,0 +1,20 @@
+{
+  "artifact_id": "825997defcec6b559339b014ce80028dc37ad77039bdde17b8ebfe85a58e0a8b",
+  "audit_artifact_id": "a478e42e64653b05f876a39833d5896a6f2580e39ad3877411507628c1430449",
+  "audit_json_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/yahoo-live-spx-daily-2026-04-23/yahoo_cache_audit.json",
+  "cache_artifact_id": "69f5bc24dc23755df54666d04252ef45dd9f60e898899409351d657f87a68f96",
+  "cache_artifact_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23/cache_artifact.json",
+  "cache_id": "yahoo-live-spx-daily",
+  "fit_status": "SUCCESS",
+  "menu_instrument_count": 16973,
+  "message": "Yahoo daily cache snapshot passed quality gates.",
+  "raw_quote_count": 19145,
+  "root_counts": {
+    "SPX": 6158,
+    "SPXW": 12987
+  },
+  "snapshot_id": "2026-04-23",
+  "snapshot_ts": "2026-04-23T20:28:24Z",
+  "under_resolved": false,
+  "valid_for_matched_pair_pool": true
+}

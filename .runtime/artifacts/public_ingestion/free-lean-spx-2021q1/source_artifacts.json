@@ -1,0 +1,38 @@
+[
+  {
+    "artifact_id": "3160835f4cca116b52acc1b85c535742418dd1dee3ef62197e0557a62642894c",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 5,
+    "selected_row_count": 5,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2021-01-04"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210104_quote_european.zip",
+    "source_sha256": "d2be3c003b8ed81ed7b2b3d0f3e944a97b73f5704d7562fed3ba21f702586e33",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-spx-2021q1"
+  },
+  {
+    "artifact_id": "a463655e0e933bb231625b4af8f3f6775c0efc9aec84c53a86d7f24af9a74dfc",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 4,
+    "selected_row_count": 4,
+    "selector": "15:59",
+    "snapshot_ids": [
+      "2021-01-14"
+    ],
+    "source_path": "/Users/avan22/projects/lean-runtime/Data/indexoption/usa/minute/spx/20210114_quote_european.zip",
+    "source_sha256": "c8c15e40e4143450a69d2ecb0bd6c56518eddea573b746499d000ba99dc8b12a",
+    "source_type": "lean_indexoption_minute",
+    "study_id": "free-lean-spx-2021q1"
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "artifact_id": "dd08e4139f15e1b491fd46d1799a2fc2ef1264c3f82012ca44fd9b3704bdf647",
+  "failure_artifacts": [],
+  "headline": "SPX 5d EWR memo: 2 accept, 0 reroute, 2 kill, 0 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Executable theses: skew_steepening_flat_atm, vol_repricing_no_spot_crash",
+    "Killed theses: downside_no_vol_shift, term_steepening_flat_spot_vol"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2021-01-04T20:59:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 74697.97526808537,
+      "status": "KILL",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:SPX:2021-01-15:C:3200.0000",
+        "short_cap_SPX:SPX:2021-01-15:P:4200.0000",
+        "short_cap_SPX:SPXW:2021-01-06:C:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-06:C:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-06:P:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-06:P:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-08:C:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-08:C:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-08:P:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-08:P:3800.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3499826880775426,
+      "minimum_capital_to_isolation": 0.0012194269934489384,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.349983"
+      ],
+      "resolution_score": 56857443.61962363,
+      "status": "ACCEPT",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [
+        "short_cap_SPX:SPX:2021-01-15:C:3200.0000",
+        "short_cap_SPX:SPX:2021-01-15:P:4200.0000",
+        "short_cap_SPX:SPXW:2021-01-06:C:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-06:C:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-06:P:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-06:P:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-08:C:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-08:C:3800.0000",
+        "short_cap_SPX:SPXW:2021-01-08:P:3700.0000",
+        "short_cap_SPX:SPXW:2021-01-08:P:3800.0000",
+        "target_separation",
+        "contamination_cone"
+      ],
+      "contamination_score": 0.3500004451840962,
+      "minimum_capital_to_isolation": 0.027322033608622447,
+      "rationale": [
+        "primary_budget=0.25",
+        "max_budget=10000000.00",
+        "contamination=0.350000"
+      ],
+      "resolution_score": 40788024.03047858,
+      "status": "ACCEPT",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "solver_status:infeasible"
+      ],
+      "resolution_score": 5226647.155544558,
+      "status": "KILL",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"""Hashing and manifest utilities."""
+

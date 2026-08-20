@@ -1,0 +1,3 @@
+Figure 3 shows how EWR changes thesis governance rather than merely changing a latent geometry object. The scatter and transition matrix should be read
+thesis by thesis: movement away from the diagonal or off the neutral state indicates a real change in capital-to-isolation or gate state. The result is
+that materially different EWR states translate into materially different ACCEPT, REROUTE, and KILL outcomes. This matters because the memo is the product.

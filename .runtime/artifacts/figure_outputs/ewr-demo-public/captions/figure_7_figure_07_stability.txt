@@ -1,0 +1,4 @@
+Figure 7 summarizes stability and identification diagnostics across snapshots. Higher chart-label agreement and lower partition edit distance or quote-
+instability are better; the dashed thresholds mark the registered pass boundaries. The result is that the synthetic study remains stably identified while
+making the thresholds explicit. This matters because a hostile reader must see both the object and the conditions under which the system would refuse to
+identify it.

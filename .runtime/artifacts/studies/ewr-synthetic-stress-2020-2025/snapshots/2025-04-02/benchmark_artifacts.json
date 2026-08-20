@@ -1,0 +1,40 @@
+[
+  {
+    "artifact_id": "006fd6b2d5664ef02903e38821a9c1dc3053f37a5cf0c889eb3d17073d5a7496",
+    "benchmark_name": "rank_stack",
+    "outputs": {
+      "global_span_rank": 8.0,
+      "greek_rank": 5.0,
+      "local_jacobian_rank": 4.0,
+      "snapshot_id": "2025-04-02"
+    }
+  },
+  {
+    "artifact_id": "6b7f8d7a2934f7855a378391af851faf1d936706648ad0c49caabde0af225427",
+    "benchmark_name": "naive_friction",
+    "outputs": {
+      "instrument_count": 41.0,
+      "max_relative_friction": 1.0340000026429703,
+      "mean_relative_friction": 1.0087805327937018,
+      "snapshot_id": "2025-04-02"
+    }
+  },
+  {
+    "artifact_id": "cb5b1b217802d394b37de7f96a6612c708231f654a499e5a8351a3ca5a76c842",
+    "benchmark_name": "pairwise_proxy",
+    "outputs": {
+      "mean_pairwise_cost": 14357.658170836423,
+      "mean_partition_component_count": 3.0,
+      "median_pairwise_cost": 1.2283962584571,
+      "snapshot_id": "2025-04-02"
+    }
+  },
+  {
+    "artifact_id": "93edefde7391185b15e0fa7f2c5c05bdecb54876ed871cae3929ee4b75b8c39b",
+    "benchmark_name": "no_cone_labels",
+    "outputs": {
+      "no_cone_label_agreement": 0.75,
+      "snapshot_id": "2025-04-02"
+    }
+  }
+]

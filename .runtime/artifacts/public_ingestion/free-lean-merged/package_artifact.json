@@ -1,0 +1,23 @@
+{
+  "artifact_id": "2c078a3b473acabf6d15ded7bcc107bc726e9656fc21ec9bbe993c5656c976c4",
+  "manifest_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/public_ingestion/free-lean-merged/study_manifest.json",
+  "market": "SPX",
+  "outputs": {
+    "future_quote_count": 0.0,
+    "option_quote_count": 25.0,
+    "snapshot_count": 3.0,
+    "source_count": 4.0
+  },
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14",
+    "2023-06-26"
+  ],
+  "source_artifact_ids": [
+    "1a27f02c58ddd58d27a5e65d9ed0711b0d510c296db43404cb4551f91901ea47",
+    "0ab5d269f7444225aa6dcb7bea2c3b8bfca3688c903876f5a2bb7866b2dd9b41",
+    "8be008e4cb1e58ed262b5e694b9a514b29d44bbf23681556ac81c8a4821311ec",
+    "0a3da461ce3875932ff1ad9700de0b0a39a889f4bbc68b9e12dc1836c5902198"
+  ],
+  "study_id": "free-lean-merged"
+}

@@ -1,0 +1,48 @@
+{
+  "lean_audit_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/free-data-gap-20260423/lean_filter_audit.json",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-synthetic-stress-2020-2025-free-data-upgrade/EWR_free_data_advancement_report.md",
+  "paper_skeleton_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/paper_skeleton/EWR_ssrn_skeleton.md",
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/ewr-synthetic-stress-2020-2025-free-data-upgrade/EWR_free_data_advancement_report.pdf",
+  "real_study_ids": [
+    "free-lean-merged",
+    "free-lean-spx-2021q1",
+    "real-spx-archive-2021q1"
+  ],
+  "real_study_metrics": {
+    "free-lean-merged": {
+      "hard_fail_count": 4.0,
+      "matched_pair_count": 0.0,
+      "max_benchmark_divergence": 0.0,
+      "max_ewr_divergence": 0.0,
+      "max_excess_divergence": 0.0,
+      "mean_contamination_improvement": 0.0
+    },
+    "free-lean-spx-2021q1": {
+      "hard_fail_count": 4.0,
+      "matched_pair_count": 0.0,
+      "max_benchmark_divergence": 0.0,
+      "max_ewr_divergence": 0.0,
+      "max_excess_divergence": 0.0,
+      "mean_contamination_improvement": 0.0
+    },
+    "real-spx-archive-2021q1": {
+      "hard_fail_count": 4.0,
+      "matched_pair_count": 0.0,
+      "max_benchmark_divergence": 0.0,
+      "max_ewr_divergence": 0.0,
+      "max_excess_divergence": 0.0,
+      "mean_contamination_improvement": 0.0
+    }
+  },
+  "study_id": "ewr-synthetic-stress-2020-2025",
+  "summary_metrics": {
+    "hard_fail_count": 0.0,
+    "matched_pair_count": 6.0,
+    "max_benchmark_divergence": 1.368667647014892,
+    "max_ewr_divergence": 25.851918001246485,
+    "max_excess_divergence": 24.868125489469676,
+    "mean_contamination_improvement": 0.37886211041628437
+  },
+  "template_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_templates/free-data-gap-20260423/generic_spx_chain_template.md",
+  "yahoo_audit_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/audits/free-data-gap-20260423/yahoo_cache_audit.json"
+}

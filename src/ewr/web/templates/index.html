@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ brand }}</title>
+    <meta
+      name="description"
+      content="Feed official SPX files. Run Executable World Resolution. Audit the memo, partition, tensor, and flagship falsification outputs."
+    />
+    <link rel="stylesheet" href="{{ url_for('static', path='app.css') }}" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brandmark" href="#top">
+          <span class="brandmark-dot"></span>
+          <span>Executable World Resolution</span>
+        </a>
+        <nav class="topnav">
+          <a href="#novelty">Novelty</a>
+          <a href="#workspace">Workspace</a>
+          <a href="#outputs">Outputs</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Market Metrology Installed Upstream Of Forecasting</p>
+            <h1>Feed official SPX files. See what the market can actually separate.</h1>
+            <p class="hero-text">
+              EWR is not a hedge widget and not a pricing demo. It is the institutional pre-commit
+              instrument: capital-indexed world separability, executable partitions, thesis gates,
+              and the memo that says what is clean, aliased, or not executable.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#workspace">Run Public Study</a>
+              <a class="button button-secondary" href="#outputs">Inspect Artifacts</a>
+            </div>
+            <p class="hero-meta">Artifact root: {{ artifact_root }}</p>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-orb hero-orb-a"></div>
+            <div class="hero-orb hero-orb-b"></div>
+            <div class="hero-plane">
+              <div class="signal-strip">
+                <span>κ(ω,ω′)</span>
+                <span>K</span>
+                <span>G(z)</span>
+                <span>Π(B)</span>
+                <span>Memo</span>
+              </div>
+              <div class="hero-grid">
+                <div class="hero-grid-copy">
+                  <p>Executable distinction under actual instrument menus and frictions.</p>
+                  <p>Benchmark substitution must fail or the primitive dies.</p>
+                </div>
+                <svg viewBox="0 0 420 420" class="tensor-svg" role="presentation">
+                  <defs>
+                    <radialGradient id="ewr-core" cx="50%" cy="50%" r="60%">
+                      <stop offset="0%" stop-color="rgba(255,255,255,0.95)" />
+                      <stop offset="45%" stop-color="rgba(146,196,255,0.62)" />
+                      <stop offset="100%" stop-color="rgba(20,32,58,0.0)" />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="210" cy="210" r="186" class="tensor-ring ring-outer" />
+                  <circle cx="210" cy="210" r="140" class="tensor-ring ring-mid" />
+                  <circle cx="210" cy="210" r="94" class="tensor-ring ring-inner" />
+                  <circle cx="210" cy="210" r="66" fill="url(#ewr-core)" />
+                  <path d="M80 280 C120 190 180 110 330 110" class="tensor-path" />
+                  <path d="M72 192 C122 232 176 278 330 318" class="tensor-path tensor-path-alt" />
+                  <path d="M130 72 C188 140 252 260 274 352" class="tensor-path tensor-path-soft" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="novelty" class="proof-band reveal">
+          <div class="section-head">
+            <p class="eyebrow">Why This Is A Different Category</p>
+            <h2>The website proves the instrument by running the real stack, not by illustrating it.</h2>
+          </div>
+          <div class="proof-rows">
+            <div>
+              <span class="proof-kicker">Public inputs</span>
+              <p>Official SPX/SPXW files, optional ES sidecars, deterministic chart history, no scraped shortcuts.</p>
+            </div>
+            <div>
+              <span class="proof-kicker">Production outputs</span>
+              <p>Validation artifacts, flagship study, menu expansion, memos, failure appendix, and lineage on disk.</p>
+            </div>
+            <div>
+              <span class="proof-kicker">Kill logic</span>
+              <p>If flat-rank divergence fails, if substitution defeats EWR, or if stability collapses, the app preserves the failure.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="workspace" class="workspace reveal">
+          <div class="workspace-header">
+            <div>
+              <p class="eyebrow">Live Study Console</p>
+              <h2>Upload files, run the flagship study, and audit the exact outputs.</h2>
+            </div>
+            <div class="status-pill" id="job-status-pill">Idle</div>
+          </div>
+
+          <div class="workspace-grid">
+            <section class="workspace-form-panel">
+              <form id="study-form" class="study-form">
+                <div class="field-group field-group-inline">
+                  <label class="segmented">
+                    <input type="radio" name="mode" value="eod" checked />
+                    <span>EOD Summary</span>
+                  </label>
+                  <label class="segmented">
+                    <input type="radio" name="mode" value="intervals" />
+                    <span>Interval Quotes</span>
+                  </label>
+                </div>
+
+                <div class="field-row">
+                  <label>
+                    <span>Study ID</span>
+                    <input type="text" name="study_id" value="spx-web-study" />
+                  </label>
+                  <label>
+                    <span>Selector</span>
+                    <input type="text" name="selector" value="1545" id="selector-input" />
+                  </label>
+                </div>
+
+                <div class="field-row">
+                  <label>
+                    <span>Horizon (trading days)</span>
+                    <input type="number" name="horizon" value="5" min="1" step="1" />
+                  </label>
+                  <label>
+                    <span>Primary Budget</span>
+                    <input type="number" name="primary_budget" value="0.25" min="0.01" step="0.01" />
+                  </label>
+                </div>
+
+                <label>
+                  <span>Code Commit Label</span>
+                  <input type="text" name="code_commit" value="web-ui" />
+                </label>
+
+                <label class="upload-zone">
+                  <span>Official SPX source files</span>
+                  <input type="file" name="option_files" id="option-files" multiple required />
+                  <strong id="option-files-label">Choose CSV or ZIP files</strong>
+                  <small>Upload one or more official SPX/SPXW files. Directories can be flattened before upload.</small>
+                </label>
+
+                <label class="upload-zone">
+                  <span>Optional ES sidecars</span>
+                  <input type="file" name="future_files" id="future-files" multiple />
+                  <strong id="future-files-label">Add ES sidecar CSVs</strong>
+                  <small>Optional. Sidecars improve anchoring when you have them, but they are never fabricated.</small>
+                </label>
+
+                <label class="upload-zone">
+                  <span>Optional chart history</span>
+                  <input type="file" name="chart_history_file" id="chart-history-file" />
+                  <strong id="chart-history-label">Add chart history CSV or JSON</strong>
+                  <small>Improves quantile normalization and atlas stability if you have a preserved history file.</small>
+                </label>
+
+                <label class="checkline">
+                  <input type="checkbox" name="blocking" value="true" checked />
+                  <span>Run inline and wait for the flagship study to finish.</span>
+                </label>
+
+                <button type="submit" class="button button-primary button-block">Run EWR Public Study</button>
+              </form>
+            </section>
+
+            <section class="workspace-monitor">
+              <div class="monitor-head">
+                <h3>Execution</h3>
+                <p>Queued, running, succeeded, or failed. No friendly suppression.</p>
+              </div>
+              <div id="job-log" class="job-log">
+                <p>No active run.</p>
+              </div>
+              <div class="monitor-head monitor-head-divider">
+                <h3>Studies</h3>
+                <p>Every package and flagship run discovered in the artifact registry.</p>
+              </div>
+              <div id="study-list" class="study-list">
+                <p class="empty-state">No studies yet. Upload official files to create the first run.</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section id="outputs" class="outputs reveal">
+          <div class="section-head">
+            <p class="eyebrow">Institutional Outputs</p>
+            <h2>The memo is the product. The rest exists to support, validate, or kill it.</h2>
+          </div>
+          <div class="detail-grid">
+            <aside class="detail-summary" id="detail-summary">
+              <p class="empty-state">Select a study to load validation, flagship metrics, memos, and failure artifacts.</p>
+            </aside>
+            <div class="detail-main">
+              <section class="detail-panel">
+                <div class="detail-panel-head">
+                  <h3>Summary Markdown</h3>
+                  <p>Flagship study output</p>
+                </div>
+                <pre id="summary-markdown" class="markdown-panel">No study selected.</pre>
+              </section>
+              <section class="detail-panel">
+                <div class="detail-panel-head">
+                  <h3>Institutional Memo</h3>
+                  <p>Snapshot memo output</p>
+                </div>
+                <div id="memo-tabs" class="memo-tabs"></div>
+                <pre id="memo-content" class="markdown-panel">No memo selected.</pre>
+              </section>
+              <section class="detail-panel">
+                <div class="detail-panel-head">
+                  <h3>Failure Appendix</h3>
+                  <p>Kill criteria and triggered rules</p>
+                </div>
+                <pre id="failure-markdown" class="markdown-panel">No study selected.</pre>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      window.__EWR_CONFIG__ = {
+        artifactRoot: {{ artifact_root|tojson }}
+      };
+    </script>
+    <script src="{{ url_for('static', path='app.js') }}" defer></script>
+  </body>
+</html>

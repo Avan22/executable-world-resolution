@@ -1,0 +1,3 @@
+Appendix Figure A4 ranks executable menu blocks by marginal contribution to resolution. Larger upward steps indicate stronger blind-subspace reduction,
+acceptance gain, or pairwise-cost improvement. The result is an interpretable expansion path rather than a generic larger-is-better menu argument. This
+matters because it turns menu growth into a measured intervention.

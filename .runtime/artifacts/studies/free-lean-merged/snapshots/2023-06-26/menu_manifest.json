@@ -1,0 +1,80 @@
+{
+  "chart_version": "ewr-spx-v1",
+  "dropped_instruments": {
+    "SPX:SPXW:2023-06-30:C:4445.0000": "ineligible_after_normalization"
+  },
+  "instruments": [
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 4445.0,
+      "current_mid": 11075.0,
+      "days_to_expiry": 4,
+      "entry_cost": 11200.0,
+      "exit_cost_reserve": 125.0,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "near_atm",
+      "instrument_id": "SPX:SPXW:2023-06-30:P:4445.0000",
+      "long_eligible": true,
+      "metadata": {
+        "contract_root": "SPXW",
+        "expiry": "2023-06-30",
+        "option_type": "P",
+        "strike": "4445.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 0.0,
+      "short_eligible": false,
+      "strike_bucket": "near_atm"
+    },
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 4445.0,
+      "current_mid": 100.0,
+      "days_to_expiry": 7,
+      "entry_cost": 105.0,
+      "exit_cost_reserve": 5.000000000000004,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "near_atm",
+      "instrument_id": "SPX:SPXW:2023-07-03:C:4445.0000",
+      "long_eligible": true,
+      "metadata": {
+        "contract_root": "SPXW",
+        "expiry": "2023-07-03",
+        "option_type": "C",
+        "strike": "4445.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 0.0,
+      "short_eligible": false,
+      "strike_bucket": "near_atm"
+    },
+    {
+      "asset_class": "option",
+      "average_daily_volume": 0.0,
+      "current_forward": 4445.0,
+      "current_mid": 11085.0,
+      "days_to_expiry": 7,
+      "entry_cost": 11240.0,
+      "exit_cost_reserve": 155.00000000000043,
+      "expiry_bucket": "10-16",
+      "impact_bucket": "near_atm",
+      "instrument_id": "SPX:SPXW:2023-07-03:P:4445.0000",
+      "long_eligible": true,
+      "metadata": {
+        "contract_root": "SPXW",
+        "expiry": "2023-07-03",
+        "option_type": "P",
+        "strike": "4445.0"
+      },
+      "multiplier": 100.0,
+      "open_interest": 0.0,
+      "short_eligible": false,
+      "strike_bucket": "near_atm"
+    }
+  ],
+  "manifest_id": "c72432dfb5ff766f49ff16f81ea1e06a789473cb808c8efe625c2eab215d8e6e",
+  "market": "SPX",
+  "snapshot_ts": "2023-06-26T19:59:00Z"
+}

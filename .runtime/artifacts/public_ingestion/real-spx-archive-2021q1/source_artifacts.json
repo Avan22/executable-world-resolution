@@ -1,0 +1,38 @@
+[
+  {
+    "artifact_id": "a5e083a39d00dd3b42975c89003a5aa44a325cb600755562682ac675ea700682",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 5,
+    "selected_row_count": 5,
+    "selector": "eod",
+    "snapshot_ids": [
+      "2021-01-04"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/real_spx_from_archives/spx_20210104.csv",
+    "source_sha256": "edf256756a3b4c1c9a64954588cd36c636a79bc9e051d84f0bd4216c42407cfc",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "real-spx-archive-2021q1"
+  },
+  {
+    "artifact_id": "0c9847b4f17a6d8aa2c4b8c8f80ce95e41da07739d927aee59bd6992c5688e8e",
+    "market": "SPX",
+    "outputs": {
+      "selection_ratio": 1.0,
+      "snapshot_count": 1.0
+    },
+    "raw_row_count": 4,
+    "selected_row_count": 4,
+    "selector": "eod",
+    "snapshot_ids": [
+      "2021-01-14"
+    ],
+    "source_path": "/Users/avan22/Executable World Resolution/.runtime/real_spx_from_archives/spx_20210114.csv",
+    "source_sha256": "a1ecb0bad9773eba17ff8a21da8476a446338f681a1e82aa464acc51a33442f2",
+    "source_type": "datashop_option_eod_summary",
+    "study_id": "real-spx-archive-2021q1"
+  }
+]

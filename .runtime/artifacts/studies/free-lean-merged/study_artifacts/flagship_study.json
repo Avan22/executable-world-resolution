@@ -1,0 +1,234 @@
+{
+  "artifact_id": "247a09cae20c0ba0b15309b798247e5a5c9c5f90a139a031c7fb7857bc2115d0",
+  "benchmark_artifacts": [
+    {
+      "artifact_id": "b4b3245aaae2a852b3389091c87dfab2284c71118d686f8b5a8de6e86963e5cc",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 4.0,
+        "greek_rank": 4.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "255227c89472dc113d75c4ece686addac2c7ecc3c14b44fbe2a612ef22ed4925",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 12.0,
+        "max_relative_friction": 1.1587301587301588,
+        "mean_relative_friction": 1.069302029796394,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "e24337961f7adc4fe7dc2b6fb166015e3210ee984ecc807e551afd21e8bcec86",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.0,
+        "mean_partition_component_count": 1.0,
+        "median_pairwise_cost": 0.0,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "9aee7bf60b3321d41b02034870513fed875b5462076485efe274902f30b890d0",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "39ba083060f3cca556f659df499caec6af41cdaa3b7344949ac0fa24e36ecf64",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 0.0,
+        "greek_rank": 0.0,
+        "local_jacobian_rank": 0.0,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "bdd83fc2c941be83586d6aa87af2167c37a1255b535fe29acf9a85f91177908b",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 4.0,
+        "max_relative_friction": 1.146916890080429,
+        "mean_relative_friction": 1.083591446752225,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "e3b4557949692f6fe7678c5b2d1b295a34769ee0ebb387b961ecd2898f6bd3f7",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.0,
+        "mean_partition_component_count": 1.0,
+        "median_pairwise_cost": 0.0,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "e64f24e258579061cfb16628b71a289041611e49c5f2c65c079cfc92d789a490",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 1.0,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "addbb840475102a8bad29d98d3b179c2f6c304c8d15b047cda37698c6b89652c",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 3.0,
+        "greek_rank": 3.0,
+        "local_jacobian_rank": 3.0,
+        "snapshot_id": "2023-06-26"
+      }
+    },
+    {
+      "artifact_id": "bae13027d10635feb121e40d9d212739f48cb9da97f69048a819cf6b043f1775",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 3.0,
+        "max_relative_friction": 1.1,
+        "mean_relative_friction": 1.0501796942906123,
+        "snapshot_id": "2023-06-26"
+      }
+    },
+    {
+      "artifact_id": "449fe5730af00c4c12a5c5a8d888bcfefb384b52cbaf24a9ada02bce8f0b96f7",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.0,
+        "mean_partition_component_count": 1.0,
+        "median_pairwise_cost": 0.0,
+        "snapshot_id": "2023-06-26"
+      }
+    },
+    {
+      "artifact_id": "386f0a7c68e556e9cb665cabb1db278d88070c4c316e9fa07c0c7a563be9dc70",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.25,
+        "snapshot_id": "2023-06-26"
+      }
+    }
+  ],
+  "failure_artifacts": [
+    {
+      "artifact_id": "6a9e6cdad6117920dedd1b9210bd9cbd8ed0f75ee42e2d1d3120bb399d2466fc",
+      "message": "benchmark stack matches EWR too closely to justify a new primitive",
+      "metric_value": 0.0,
+      "rule_id": "benchmark_equivalence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.25,
+      "triggered": false
+    },
+    {
+      "artifact_id": "4b58144743fcfce83e45e98a94e9ec1df6caf1a4fa7c7302e6e08bf6aa885e0b",
+      "message": "flat classical-rank dates do not show material EWR movement and thesis-label divergence",
+      "metric_value": 0.0,
+      "rule_id": "no_flat_rank_divergence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.75,
+      "triggered": true
+    },
+    {
+      "artifact_id": "a6b6649fe785b649d4b6049153f75507812e0ee1d44911a34f10224a8e788e83",
+      "message": "chart perturbations destabilize labels or partition topology",
+      "metric_value": 0.0,
+      "rule_id": "chart_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.9,
+      "triggered": true
+    },
+    {
+      "artifact_id": "5c23c8cbbc860b06b482d8d369d660e022b80ba3beb77074acbbd79e951a3314",
+      "message": "one-tick quote perturbations move key pairwise costs too much",
+      "metric_value": Infinity,
+      "rule_id": "quote_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.2,
+      "triggered": true
+    },
+    {
+      "artifact_id": "917117526d27b4dc8d819a190d417e38c064e91c5aa61bf85b314a48f6dbb9d9",
+      "message": "contamination-constrained portfolios do not improve realized nuisance control enough",
+      "metric_value": 0.0,
+      "rule_id": "contamination_cap_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.05,
+      "triggered": true
+    },
+    {
+      "artifact_id": "82ef0687688f72ef882f373868328d429889c9e981eaeffeefbc16cfe59db466",
+      "message": "duplicating economically collinear contracts changes materially relevant results",
+      "metric_value": 0.0,
+      "rule_id": "duplication_invariance_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 1e-06,
+      "triggered": false
+    },
+    {
+      "artifact_id": "1ed826a08290d4d03b34f9ea3edd706c6f1992d8422905bb3e1bec9f613515a1",
+      "message": "friendly thesis outputs were emitted where first-class failure states were required",
+      "metric_value": 0.0,
+      "rule_id": "failure_state_suppression",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "c5a1e654a2f7702ce89b889c48a6fdfd8d1a80910bfcf399e752a51453f332e5",
+        "78be84e6758be18f7d37c400b903643702c6c9366f598c8b9e4ed47caa347d54",
+        "55be7a4927f2390a720c669724379a8f15d98461c714d750560a3ebfb5faa269"
+      ],
+      "threshold_value": 0.0,
+      "triggered": false
+    }
+  ],
+  "matched_pairs": [],
+  "pass_flag": false,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14",
+    "2023-06-26"
+  ],
+  "summary_metrics": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0,
+    "max_benchmark_divergence": 0.0,
+    "max_ewr_divergence": 0.0,
+    "max_excess_divergence": 0.0,
+    "mean_contamination_improvement": 0.0
+  }
+}

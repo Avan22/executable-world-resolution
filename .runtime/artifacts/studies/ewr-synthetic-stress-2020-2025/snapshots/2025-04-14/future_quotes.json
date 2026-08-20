@@ -1,0 +1,13 @@
+[
+  {
+    "ask": 5449.5,
+    "bid": 5449.0,
+    "expiry": "2025-06",
+    "instrument_id": "ES:2025-06",
+    "mid": 5449.25,
+    "snapshot_ts": "2025-04-14T19:45:00Z",
+    "source": "future_sidecar:es_sidecar.csv",
+    "symbol": "ES",
+    "volume": 150000
+  }
+]

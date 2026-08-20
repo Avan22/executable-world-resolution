@@ -1,0 +1,19 @@
+{
+  "artifact_id": "eee065ae6e2a8ae359695c9bf8a07cbe661d918e83c2646451b21b7c26d9cf67",
+  "failure_appendix_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-spx-2021q1/exports/failure_appendix.md",
+  "flagship_artifact_id": "e8fe16fee47a3bc6a36e9a4d12d1482bd5b87546c46dac744aec533206b88532",
+  "outputs": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0
+  },
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "snapshot_memo_paths": {
+    "2021-01-04": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-spx-2021q1/exports/memos/2021-01-04.md",
+    "2021-01-14": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-spx-2021q1/exports/memos/2021-01-14.md"
+  },
+  "study_id": "free-lean-spx-2021q1",
+  "summary_markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/studies/free-lean-spx-2021q1/exports/study_summary.md"
+}

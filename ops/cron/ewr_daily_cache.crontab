@@ -1,0 +1,2 @@
+TZ=America/New_York
+30 16 * * 1-5 cd '/Users/avan22/Executable World Resolution' && /usr/local/bin/python3 '/Users/avan22/Executable World Resolution/ewr_daily_cache.py' --artifact-root '/Users/avan22/Executable World Resolution/.runtime/artifacts' --cache-id yahoo-live-spx-daily >> '/Users/avan22/Executable World Resolution/.runtime/cron_yahoo_cache.log' 2>&1

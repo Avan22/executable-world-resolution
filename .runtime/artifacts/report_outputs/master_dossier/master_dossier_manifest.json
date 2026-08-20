@@ -1,0 +1,16 @@
+{
+  "artifact_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts",
+  "flagship_study_id": "ewr-synthetic-stress-2020-2025",
+  "manifest_sha256": "7931a10b80b81c5269d8be78f8a833e0d5b3d1c9bab5aae57f4517d42c58a8ac",
+  "markdown_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/master_dossier/EWR_master_dossier.md",
+  "output_root": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/master_dossier",
+  "pdf_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/report_outputs/master_dossier/EWR_master_dossier.pdf",
+  "report_hash": "11639f5520c0a3c6e31be7da5b5f03663aeaafa38f1819aba91b227c2c2303fa",
+  "study_ids": [
+    "ewr-demo-public",
+    "ewr-synthetic-stress-2020-2025",
+    "free-lean-merged",
+    "free-lean-spx-2021q1",
+    "real-spx-archive-2021q1"
+  ]
+}

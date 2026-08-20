@@ -1,0 +1,33 @@
+constraint_version: ewr-spx-constraints-v1
+budgets:
+  ladder: [250000, 500000, 1000000, 2500000, 5000000, 10000000]
+eligibility:
+  min_open_interest_for_shorts: 500
+  min_daily_volume_for_shorts: 50
+  max_mid_width_pct_atm: 0.15
+  max_mid_width_pct_wings: 0.25
+  allow_long_only_wings: true
+staleness:
+  max_snapshot_deviation_seconds: 180
+impact:
+  piecewise_adv_ratios: [0.01, 0.025, 0.05]
+  piecewise_oi_ratios: [0.005, 0.01, 0.02]
+  severity_multipliers: [0.5, 1.0, 1.75, 3.0]
+capital:
+  short_credit_haircut: 0.5
+  financing_spread_bps: 50
+margin:
+  methodology: public_rule_plus_stress_reserve
+  stress_spot_moves: [-0.08, -0.05, 0.05, 0.08]
+  stress_vol_shifts: [-0.2, 0.2]
+caps:
+  per_contract_oi_ratio: 0.01
+  per_expiry_gross_vega: 250000
+  per_strike_gross_notional: 5000000
+  nearest_expiry_gross_gamma: 100000
+  total_gross_premium: 2000000
+  total_gross_margin: 10000000
+contamination:
+  rho: 0.35
+  nuisance_pair_cap_unit: 0.35
+

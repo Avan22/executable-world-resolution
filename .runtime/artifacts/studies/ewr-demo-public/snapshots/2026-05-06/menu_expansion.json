@@ -1,0 +1,81 @@
+{
+  "artifact_id": "a856488e248fdbca1e1b98b9633de0e4a35a76a857dc5c41fa47dabb07f5ab0d",
+  "baseline_block_ids": [
+    "future",
+    "10-16:near_atm"
+  ],
+  "ordered_block_ids": [
+    "46-60:near_atm",
+    "46-60:downside_wings",
+    "10-16:downside_wings"
+  ],
+  "outputs": {
+    "baseline_instrument_count": 9.0,
+    "best_block_id": "46-60:near_atm",
+    "best_block_score": 3.098805105564212,
+    "final_accept_count": 2.0,
+    "final_blind_subspace_dimension": 0.0,
+    "final_instrument_count": 19.0,
+    "final_mean_pairwise_cost": 1933.0793925242622
+  },
+  "snapshot_id": "2026-05-06",
+  "steps": [
+    {
+      "accept_count": 2,
+      "added_block_id": "46-60:near_atm",
+      "artifact_id": "f597324c1500ae2dff4e80d6b32c79acc96a625913b6c05c04583746f5511759",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 3.098805105564212,
+      "instrument_count": 13,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 1933.0793925242622,
+      "outputs": {
+        "baseline_accept_count": 1.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 0.477310591906722
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.042534679040046056,
+      "snapshot_id": "2026-05-06",
+      "step_index": 1
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "46-60:downside_wings",
+      "artifact_id": "148c7d183f65c38a0f7b93cb715e392dad8de5a22219711cd7b40e696d1d608c",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.33726946535907953,
+      "instrument_count": 15,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 1933.0793925242622,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 1933.0793925242622
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.16392312731531297,
+      "snapshot_id": "2026-05-06",
+      "step_index": 2
+    },
+    {
+      "accept_count": 2,
+      "added_block_id": "10-16:downside_wings",
+      "artifact_id": "833ef0160a257206e9b352d7dc9df6655a98917bb49de6fbc314fb23bcb7544c",
+      "blind_subspace_dimension": 0,
+      "expansion_score": 0.11404793708589979,
+      "instrument_count": 19,
+      "mean_component_count": 4.0,
+      "mean_pairwise_cost": 1933.0793925242622,
+      "outputs": {
+        "baseline_accept_count": 2.0,
+        "baseline_blind_subspace_dimension": 0.0,
+        "baseline_mean_pairwise_cost": 1933.0793925242622
+      },
+      "reroute_count": 1,
+      "smallest_positive_eigenvalue": 0.2586793672219389,
+      "snapshot_id": "2026-05-06",
+      "step_index": 3
+    }
+  ]
+}

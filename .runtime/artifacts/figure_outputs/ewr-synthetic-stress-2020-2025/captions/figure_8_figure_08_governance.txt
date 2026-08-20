@@ -1,0 +1,4 @@
+Figure 8 renders the institutional surface of the system: gate frequencies across dates and memo-level findings for the selected snapshot. The heatmap
+should be read by thesis and date; the memo excerpt shows the exact language the system would hand to an institutional user. The result is that EWR
+produces an operational governance artifact rather than a hidden optimization output. This matters because the memo, not the chart, is the endpoint
+product.

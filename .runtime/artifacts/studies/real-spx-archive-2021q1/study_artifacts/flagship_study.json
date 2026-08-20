@@ -1,0 +1,188 @@
+{
+  "artifact_id": "a5e2e20b7d0393f57fbab237fdd1eee3a12fcfc65b52f6bca2761ab7727e315c",
+  "benchmark_artifacts": [
+    {
+      "artifact_id": "a72b081cdca721e1e7bac9008bc0a73553d23eee57831cf8a599520ac1bb1d25",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 5.0,
+        "greek_rank": 5.0,
+        "local_jacobian_rank": 4.0,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "2dd797766c35183bb23532bae074824c8d7322522bb146948695225e00b33b72",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 5.0,
+        "max_relative_friction": 1.0845070422535212,
+        "mean_relative_friction": 1.0346943914378222,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "e24337961f7adc4fe7dc2b6fb166015e3210ee984ecc807e551afd21e8bcec86",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.0,
+        "mean_partition_component_count": 1.0,
+        "median_pairwise_cost": 0.0,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "9aee7bf60b3321d41b02034870513fed875b5462076485efe274902f30b890d0",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 0.5,
+        "snapshot_id": "2021-01-04"
+      }
+    },
+    {
+      "artifact_id": "39ba083060f3cca556f659df499caec6af41cdaa3b7344949ac0fa24e36ecf64",
+      "benchmark_name": "rank_stack",
+      "outputs": {
+        "global_span_rank": 0.0,
+        "greek_rank": 0.0,
+        "local_jacobian_rank": 0.0,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "bdd83fc2c941be83586d6aa87af2167c37a1255b535fe29acf9a85f91177908b",
+      "benchmark_name": "naive_friction",
+      "outputs": {
+        "instrument_count": 4.0,
+        "max_relative_friction": 1.08,
+        "mean_relative_friction": 1.0532237744981208,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "e3b4557949692f6fe7678c5b2d1b295a34769ee0ebb387b961ecd2898f6bd3f7",
+      "benchmark_name": "pairwise_proxy",
+      "outputs": {
+        "mean_pairwise_cost": 0.0,
+        "mean_partition_component_count": 1.0,
+        "median_pairwise_cost": 0.0,
+        "snapshot_id": "2021-01-14"
+      }
+    },
+    {
+      "artifact_id": "e64f24e258579061cfb16628b71a289041611e49c5f2c65c079cfc92d789a490",
+      "benchmark_name": "no_cone_labels",
+      "outputs": {
+        "no_cone_label_agreement": 1.0,
+        "snapshot_id": "2021-01-14"
+      }
+    }
+  ],
+  "failure_artifacts": [
+    {
+      "artifact_id": "19d59d04349bf26b0db758b290784abfa7dec8e32d5c6e34c4449ab3d7be9267",
+      "message": "benchmark stack matches EWR too closely to justify a new primitive",
+      "metric_value": 0.0,
+      "rule_id": "benchmark_equivalence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.25,
+      "triggered": false
+    },
+    {
+      "artifact_id": "968cc166b0a5dca7ed129aaebbe7dc11acb6d74007e7644b45e93d10978d1873",
+      "message": "flat classical-rank dates do not show material EWR movement and thesis-label divergence",
+      "metric_value": 0.0,
+      "rule_id": "no_flat_rank_divergence",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.75,
+      "triggered": true
+    },
+    {
+      "artifact_id": "8e1e331f3de043d54a4733f5a82743dc3138fe7393f2ae994da4517dbec700d9",
+      "message": "chart perturbations destabilize labels or partition topology",
+      "metric_value": 0.0,
+      "rule_id": "chart_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.9,
+      "triggered": true
+    },
+    {
+      "artifact_id": "b69adb2d9ecf99dd0488af797f807a7cff8c8a009091c27aed60ce5fd60792c8",
+      "message": "one-tick quote perturbations move key pairwise costs too much",
+      "metric_value": Infinity,
+      "rule_id": "quote_instability",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.2,
+      "triggered": true
+    },
+    {
+      "artifact_id": "96e65a467cb757b92d0056079882e3b398ab39c03d6debda090f124f9c5264be",
+      "message": "contamination-constrained portfolios do not improve realized nuisance control enough",
+      "metric_value": 0.0,
+      "rule_id": "contamination_cap_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.05,
+      "triggered": true
+    },
+    {
+      "artifact_id": "a8034a8bf6b1b9de5252de37a5734fa8ea845a440adf23a75e28844606148f39",
+      "message": "duplicating economically collinear contracts changes materially relevant results",
+      "metric_value": 0.0,
+      "rule_id": "duplication_invariance_failure",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 1e-06,
+      "triggered": false
+    },
+    {
+      "artifact_id": "5c00b0d9bb05bd41772cb1c0b28cfa0cdc00a667e025cb78eca390789323a61d",
+      "message": "friendly thesis outputs were emitted where first-class failure states were required",
+      "metric_value": 0.0,
+      "rule_id": "failure_state_suppression",
+      "severity": "HARD_KILL",
+      "source_artifact_ids": [
+        "5d636e02d82c99e8fc00c28453aa7fb7c5535b3fd179ad0ca9a39af444122e38",
+        "27e466a05479f0bae9b8b5df7d881eb64c37417cb6cef03a811bf8c49a30d1a2"
+      ],
+      "threshold_value": 0.0,
+      "triggered": false
+    }
+  ],
+  "matched_pairs": [],
+  "pass_flag": false,
+  "snapshot_ids": [
+    "2021-01-04",
+    "2021-01-14"
+  ],
+  "summary_metrics": {
+    "hard_fail_count": 4.0,
+    "matched_pair_count": 0.0,
+    "max_benchmark_divergence": 0.0,
+    "max_ewr_divergence": 0.0,
+    "max_excess_divergence": 0.0,
+    "mean_contamination_improvement": 0.0
+  }
+}

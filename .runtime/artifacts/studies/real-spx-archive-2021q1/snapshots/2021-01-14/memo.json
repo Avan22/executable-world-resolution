@@ -1,0 +1,60 @@
+{
+  "artifact_id": "032388bf2dd5e4bae9de30d6f64f94ae8c4b0a6550dac8835a4418f9f25a2688",
+  "failure_artifacts": [
+    "chart_under_resolved"
+  ],
+  "headline": "SPX 5d EWR memo: 0 accept, 0 reroute, 0 kill, 4 unidentified",
+  "horizon_trading_days": 5,
+  "key_findings": [
+    "Unidentified theses: downside_no_vol_shift, skew_steepening_flat_atm, term_steepening_flat_spot_vol, vol_repricing_no_spot_crash",
+    "Failure artifacts: chart_under_resolved"
+  ],
+  "market": "SPX",
+  "snapshot_ts": "2021-01-14T21:00:00Z",
+  "thesis_decisions": [
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "tensor_not_identified"
+      ],
+      "resolution_score": 0.0,
+      "status": "UNIDENTIFIED",
+      "thesis_id": "downside_no_vol_shift"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "tensor_not_identified"
+      ],
+      "resolution_score": 0.0,
+      "status": "UNIDENTIFIED",
+      "thesis_id": "vol_repricing_no_spot_crash"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "tensor_not_identified"
+      ],
+      "resolution_score": 0.0,
+      "status": "UNIDENTIFIED",
+      "thesis_id": "skew_steepening_flat_atm"
+    },
+    {
+      "blocking_constraints": [],
+      "contamination_score": null,
+      "minimum_capital_to_isolation": null,
+      "rationale": [
+        "tensor_not_identified"
+      ],
+      "resolution_score": 0.0,
+      "status": "UNIDENTIFIED",
+      "thesis_id": "term_steepening_flat_spot_vol"
+    }
+  ]
+}

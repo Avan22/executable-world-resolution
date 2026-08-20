@@ -1,0 +1,18 @@
+{
+  "artifact_id": "df127da9122f2ea92576cccb048856ed0782afe97efdae65c63d8892be097584",
+  "market": "SPX",
+  "outputs": {
+    "selection_ratio": 1.0,
+    "snapshot_count": 1.0
+  },
+  "raw_row_count": 19145,
+  "selected_row_count": 19145,
+  "selector": "live",
+  "snapshot_ids": [
+    "2026-04-23"
+  ],
+  "source_path": "/Users/avan22/Executable World Resolution/.runtime/artifacts/free_ingestion/yahoo-live-spx-daily/yahoo_cache/2026-04-23/raw_payload.json",
+  "source_sha256": "76c5a3c14d80a2858a978bca9fbe3138ac81ac157e98a79468555e6695274da4",
+  "source_type": "yahoo_finance_live_chain",
+  "study_id": "yahoo-live-spx-daily"
+}
